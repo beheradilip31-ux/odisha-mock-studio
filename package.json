@@ -1,0 +1,11 @@
+{
+  "name": "odisha-mock-studio",
+  "version": "1.0.0",
+  "description": "Separated PYQ-backed Mock Test Studio for OPSC OCS, OPSC ASO, OSSC CGL, Other OSSC Exams, and OSSSC Exams",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "verify-data": "node -e \"const d=require('./data/pyq-bank.json'); console.log(d.exams.map(e=>e.id+':'+e.questions.length).join(', '))\""
+  },
+  "license": "MIT"
+}

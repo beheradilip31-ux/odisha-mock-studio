@@ -1,0 +1,1601 @@
+'use strict';
+
+(function () {
+  const STORAGE_KEY = 'odisha_mock_studio_attempts_v1';
+
+  const EXAM_STYLE = {
+    opsc: { crestClass: 'crest-opsc', badge: 'OPSC', short: 'OPSC OCS' },
+    aso: { crestClass: 'crest-aso', badge: 'ASO', short: 'OPSC ASO' },
+    ossc_cgl: { crestClass: 'crest-cgl', badge: 'CGL', short: 'OSSC CGL' },
+    ossc_other: { crestClass: 'crest-other', badge: 'OSSC', short: 'Other OSSC' },
+    osssc: { crestClass: 'crest-osssc', badge: 'OSSSC', short: 'OSSSC Exams' }
+  };
+
+  const POPULAR_TILES = [
+    // OPSC (OCS / OAS)
+    { id: 'pop-opsc-full', examId: 'opsc', category: 'opsc', title: 'OPSC OCS Full Mock (100 Qs)', sub: '100 Qs • 120 Mins • +2.00 / -0.66', crest: 'crest-opsc', badge: 'OPSC', showInAll: true, targetTab: 'series' },
+    { id: 'pop-opsc-polity', examId: 'opsc', category: 'opsc', title: 'OPSC OAS Polity Mock Test', sub: '20 Qs Sectional • Blind CBT Mode', crest: 'crest-opsc', badge: 'OAS', showInAll: true, targetTab: 'series', focusSubject: 'Polity' },
+    { id: 'pop-opsc-odisha', examId: 'opsc', category: 'opsc', title: 'OPSC Odisha Heritage Test', sub: '15 Qs Sectional • +2.00 / -0.66', crest: 'crest-opsc', badge: 'GEO', showInAll: false, targetTab: 'series', focusSubject: 'Odisha Heritage' },
+
+    // OPSC ASO
+    { id: 'pop-aso-full', examId: 'aso', category: 'aso', title: 'OPSC ASO Full Mock (100 Qs)', sub: '100 Qs • 90 Mins • +1.00 / -0.25', crest: 'crest-aso', badge: 'ASO', showInAll: true, targetTab: 'series' },
+    { id: 'pop-aso-eng', examId: 'aso', category: 'aso', title: 'OPSC ASO English & Odia Mocks', sub: 'Secretariat Sectional Tests', crest: 'crest-aso', badge: 'ENG', showInAll: true, targetTab: 'series', focusSubject: 'English' },
+    { id: 'pop-aso-quant', examId: 'aso', category: 'aso', title: 'OPSC ASO Reasoning & Maths', sub: '20 Qs Logical & Quantitative Tests', crest: 'crest-aso', badge: 'MAT', showInAll: false, targetTab: 'series', focusSubject: 'Reasoning' },
+
+    // OSSC CGL
+    { id: 'pop-cgl-full', examId: 'ossc_cgl', category: 'ossc_cgl', title: 'OSSC CGL Full Mock (150 Qs)', sub: '150 Qs • 150 Mins • +1.00 / -0.25', crest: 'crest-cgl', badge: 'CGL', showInAll: true, targetTab: 'series' },
+    { id: 'pop-cgl-comp', examId: 'ossc_cgl', category: 'ossc_cgl', title: 'OSSC CGL Computer & Quant', sub: '30 IT & 30 Arithmetic Mocks', crest: 'crest-cgl', badge: 'CMP', showInAll: true, targetTab: 'series', focusSubject: 'Computer Awareness' },
+    { id: 'pop-cgl-di', examId: 'ossc_cgl', category: 'ossc_cgl', title: 'OSSC CGL Data Interpretation', sub: '25 Qs Caselet Sectional Mock', crest: 'crest-cgl', badge: 'DI', showInAll: false, targetTab: 'series', focusSubject: 'Data Interpretation' },
+
+    // Other OSSC Exams
+    { id: 'pop-oth-chsl', examId: 'ossc_other', category: 'ossc_other', title: 'OSSC CHSL (10+2) Mock', sub: '25 Qs Cadre Set • Full Track 100 Qs', crest: 'crest-other', badge: 'CHSL', showInAll: true, targetTab: 'series', focusTag: 'CHSL' },
+    { id: 'pop-oth-tsi', examId: 'ossc_other', category: 'ossc_other', title: 'OSSC Traffic SI Mock', sub: '25 Qs Cadre Set • Full Track 100 Qs', crest: 'crest-other', badge: 'TSI', showInAll: true, targetTab: 'series', focusTag: 'Traffic SI' },
+    { id: 'pop-oth-jeo', examId: 'ossc_other', category: 'ossc_other', title: 'OSSC JEO & JE Combined', sub: '25 Qs Each • Enforcement & Engg.', crest: 'crest-other', badge: 'JEO', showInAll: true, targetTab: 'series', focusTag: 'JEO' },
+
+    // OSSSC Exams
+    { id: 'pop-osssc-peo', examId: 'osssc', category: 'osssc', title: 'OSSSC PEO & Jr. Assistant', sub: 'Full 100Q CRE Mock • 90 Mins', crest: 'crest-osssc', badge: 'PEO', showInAll: true, targetTab: 'series', focusTag: 'PEO' },
+    { id: 'pop-osssc-fg', examId: 'osssc', category: 'osssc', title: 'OSSSC Forest Guard & RI/ARI', sub: '25 Forest + 25 RI Cadre Sets', crest: 'crest-osssc', badge: 'FG', showInAll: true, targetTab: 'series', focusTag: 'Forest' },
+    { id: 'pop-osssc-full', examId: 'osssc', category: 'osssc', title: 'OSSSC All-Cadre Full Mock', sub: '100 Qs (5×20) • Odia + Eng + Maths', crest: 'crest-osssc', badge: 'CRE', showInAll: false, targetTab: 'series' }
+  ];
+
+  const state = {
+    exams: [],
+    screen: 'home',
+    popularCat: 'all',
+    currentExamId: 'opsc',
+    wsTab: 'series',
+    wsFocusTag: '',
+    wsFocusSubject: '',
+    homeSearch: '',
+    testSearch: '',
+    attempts: [],
+    cbt: null,
+    lastResult: null,
+    resultTab: 'perf',
+    resultSolFilter: 'all'
+  };
+
+  const dom = {};
+
+  function $(id) {
+    return document.getElementById(id);
+  }
+
+  function escapeHtml(str) {
+    return String(str == null ? '' : str)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;');
+  }
+
+  function setVisible(el, show) {
+    if (!el) return;
+    el.hidden = !show;
+    el.classList.toggle('hidden', !show);
+    el.classList.toggle('is-hidden', !show);
+    el.style.display = show ? '' : 'none';
+  }
+
+  function formatHms(sec) {
+    const s = Math.max(0, Math.floor(sec));
+    const h = Math.floor(s / 3600);
+    const m = Math.floor((s % 3600) / 60);
+    const r = s % 60;
+    return [h, m, r].map((v) => String(v).padStart(2, '0')).join(':');
+  }
+
+  function formatMmSs(sec) {
+    const s = Math.max(0, Math.floor(sec));
+    const m = Math.floor(s / 60);
+    const r = s % 60;
+    return String(m).padStart(2, '0') + ':' + String(r).padStart(2, '0');
+  }
+
+  function loadAttempts() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEY);
+      state.attempts = raw ? JSON.parse(raw) : [];
+      if (!Array.isArray(state.attempts)) state.attempts = [];
+    } catch (_) {
+      state.attempts = [];
+    }
+    updateAttemptBadge();
+  }
+
+  function saveAttempt(attempt) {
+    state.attempts.unshift(attempt);
+    if (state.attempts.length > 30) state.attempts.length = 30;
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(state.attempts));
+    } catch (_) {
+      // Ignore storage quota errors
+    }
+    updateAttemptBadge();
+  }
+
+  function updateAttemptBadge() {
+    if (dom.attemptCountBadge) {
+      dom.attemptCountBadge.textContent = String(state.attempts.length);
+    }
+  }
+
+  function getExamById(id) {
+    return state.exams.find((e) => e.id === id) || state.exams[0] || null;
+  }
+
+  function getMarkingScheme(exam) {
+    const override = dom.markingOverride ? dom.markingOverride.value : 'default';
+    if (override === '2_0.66' || override === 'opsc_2') {
+      return { correct: 2, wrong: 0.66, unanswered: 0, label: '+2.00 / -0.66 (OPSC Pattern)' };
+    }
+    if (override === '1_0.25' || override === 'ssc_1') {
+      return { correct: 1, wrong: 0.25, unanswered: 0, label: '+1.00 / -0.25 (OSSC / OSSSC Pattern)' };
+    }
+    if (override === '1_0.50') {
+      return { correct: 1, wrong: 0.5, unanswered: 0, label: '+1.00 / -0.50 (Strict Negative)' };
+    }
+    if (override === '1_0' || override === 'none') {
+      return { correct: 1, wrong: 0, unanswered: 0, label: '+1.00 / 0.00 (Practice Mode)' };
+    }
+    return exam && exam.marking
+      ? exam.marking
+      : { correct: 1, wrong: 0.25, unanswered: 0, label: '+1.00 / -0.25' };
+  }
+
+  function setScreen(screen) {
+    if (state.screen === 'cbt' && screen !== 'cbt') {
+      stopCbtTimer();
+      closeMobilePalette();
+    }
+    state.screen = screen;
+
+    const inCbt = screen === 'cbt';
+    setVisible(dom.mainHeader, !inCbt);
+    setVisible(dom.mainFooter, !inCbt);
+
+    setVisible(dom.homeView, screen === 'home');
+    setVisible(dom.examWorkspaceView, screen === 'workspace');
+    setVisible(dom.cbtView, screen === 'cbt');
+    setVisible(dom.resultView, screen === 'result');
+
+    toggleMobileDrawer(false);
+    updateNavActiveState();
+    window.scrollTo({ top: 0, behavior: 'auto' });
+  }
+
+  function setActiveState(el, on) {
+    if (!el) return;
+    el.classList.toggle('is-active', Boolean(on));
+    el.classList.toggle('active', Boolean(on));
+  }
+
+  function updateNavActiveState() {
+    setActiveState(dom.navHomeBtn, state.screen === 'home');
+    document.querySelectorAll('[data-jumpexam]').forEach((btn) => {
+      const match = state.screen === 'workspace' && btn.dataset.jumpexam === state.currentExamId;
+      setActiveState(btn, match);
+    });
+  }
+
+  function toggleMobileDrawer(forceState) {
+    if (!dom.mobileDrawer) return;
+    const isOpen = typeof forceState === 'boolean'
+      ? forceState
+      : !(dom.mobileDrawer.classList.contains('open') || dom.mobileDrawer.classList.contains('is-open'));
+    dom.mobileDrawer.classList.toggle('open', isOpen);
+    dom.mobileDrawer.classList.toggle('is-open', isOpen);
+    setVisible(dom.mobileDrawer, isOpen);
+    if (dom.mobileMenuBtn) {
+      dom.mobileMenuBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    }
+  }
+
+  function renderPopularExams() {
+    if (!dom.popularExamGrid) return;
+    const cat = state.popularCat || 'all';
+    const qStr = (state.homeSearch || '').trim().toLowerCase();
+
+    if (dom.popularCategoryTabs) {
+      dom.popularCategoryTabs.querySelectorAll('[data-popcat]').forEach((btn) => {
+        setActiveState(btn, btn.dataset.popcat === cat);
+      });
+    }
+
+    const filtered = POPULAR_TILES.filter((t) => {
+      if (qStr) {
+        const hay = `${t.title} ${t.sub} ${t.badge} ${t.category}`.toLowerCase();
+        return hay.includes(qStr);
+      }
+      return cat === 'all' ? t.showInAll : t.category === cat;
+    });
+
+    const cardsHtml = filtered.map((tile) => `
+      <button type="button" class="tb-exam-tile" data-popid="${escapeHtml(tile.id)}">
+        <span class="tb-crest ${escapeHtml(tile.crest)}" aria-hidden="true">${escapeHtml(tile.badge)}</span>
+        <span class="tb-tile-text">
+          <strong>${escapeHtml(tile.title)}</strong>
+          <small>${escapeHtml(tile.sub)}</small>
+        </span>
+        <span class="tb-tile-arrow" aria-hidden="true">&#8250;</span>
+      </button>
+    `).join('');
+
+    const totalQ = state.exams.reduce((s, e) => s + e.questions.length, 0);
+    const exploreHtml = `
+      <button type="button" class="tb-exam-tile tb-tile-explore" id="exploreAllTilesBtn">
+        <span class="tb-tile-text">
+          <strong>Explore All Mock Tests</strong>
+          <small>${totalQ} Blind CBT Questions Across 5 Separated Tracks</small>
+        </span>
+        <span class="tb-tile-arrow" aria-hidden="true">&#8594;</span>
+      </button>
+    `;
+
+    dom.popularExamGrid.innerHTML = (cardsHtml || `<div class="tb-qa-card"><p class="tb-qa-stem">No matching exam track found for "${escapeHtml(state.homeSearch)}".</p></div>`) + exploreHtml;
+
+    dom.popularExamGrid.querySelectorAll('[data-popid]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const tile = POPULAR_TILES.find((t) => t.id === btn.dataset.popid);
+        if (!tile) return;
+        openExamWorkspace(tile.examId, {
+          tab: 'series',
+          focusTag: tile.focusTag || '',
+          focusSubject: tile.focusSubject || ''
+        });
+      });
+    });
+
+    const expBtn = $('exploreAllTilesBtn');
+    if (expBtn) {
+      expBtn.addEventListener('click', () => {
+        openExamWorkspace(state.popularCat === 'all' ? 'opsc' : state.popularCat, { tab: 'series' });
+      });
+    }
+  }
+
+  function openExamWorkspace(examId, opts) {
+    const options = opts || {};
+    const exam = getExamById(examId);
+    if (!exam) return;
+
+    state.currentExamId = exam.id;
+    state.wsTab = options.tab === 'explorer' ? 'explorer' : 'series';
+    state.wsFocusTag = options.focusTag || '';
+    state.wsFocusSubject = options.focusSubject || '';
+    state.testSearch = options.testSearch != null ? options.testSearch : '';
+    if (dom.globalSearchInput && options.testSearch == null) {
+      dom.globalSearchInput.value = '';
+      state.homeSearch = '';
+    }
+
+    setScreen('workspace');
+    renderWorkspace();
+  }
+
+  function buildInterleavedQuestions(qs) {
+    // Deterministic interleaved spread across subjects so Full Mock 2 feels like a real mixed CBT paper
+    const buckets = {};
+    const order = [];
+    qs.forEach((q) => {
+      const k = q.subject || 'General';
+      if (!buckets[k]) {
+        buckets[k] = [];
+        order.push(k);
+      }
+      buckets[k].push(q);
+    });
+    const out = [];
+    let added = true;
+    let pass = 0;
+    while (added) {
+      added = false;
+      order.forEach((k) => {
+        const list = buckets[k];
+        const idx = list.length - 1 - pass;
+        if (idx >= 0) {
+          out.push(list[idx]);
+          added = true;
+        }
+      });
+      pass += 1;
+    }
+    return out;
+  }
+
+  function buildMockTestsForExam(exam) {
+    const qs = exam.questions || [];
+    const marking = getMarkingScheme(exam);
+    const tests = [];
+    const style = EXAM_STYLE[exam.id] || EXAM_STYLE.opsc;
+    const fullDuration = exam.durationMinutes || (qs.length >= 150 ? 150 : 90);
+
+    // 1. Official Full-Length Mock Test 1 (Exact Blueprint Question Count & Timer)
+    tests.push({
+      id: `${exam.id}-full-official-1`,
+      examId: exam.id,
+      badgeLabel: `${style.short} Full Mock`,
+      typeLabel: `OFFICIAL FULL MOCK TEST 1 • ${qs.length} Qs`,
+      title: `${exam.shortLabel} Full-Length Mock Test 01 (${qs.length} Questions • ${fullDuration} Mins)`,
+      durationMinutes: fullDuration,
+      marking,
+      syllabus: (exam.syllabusTags || []).join(' • '),
+      questions: qs.slice(),
+      featured: !state.wsFocusTag && !state.wsFocusSubject
+    });
+
+    // 2. Full-Length Mock Test 2 (Mixed Subject Order Full Paper)
+    if (qs.length >= 60) {
+      tests.push({
+        id: `${exam.id}-full-official-2`,
+        examId: exam.id,
+        badgeLabel: `${style.short} Full Set 2`,
+        typeLabel: `OFFICIAL FULL MOCK TEST 2 • ${qs.length} Qs`,
+        title: `${exam.shortLabel} Full-Length Mock Test 02 — Mixed CBT Paper (${qs.length} Qs)`,
+        durationMinutes: fullDuration,
+        marking,
+        syllabus: 'Complete Syllabus Interleaved Full Paper • High-Yield CBT Simulation',
+        questions: buildInterleavedQuestions(qs),
+        featured: false
+      });
+    }
+
+    // 3. Cadre-specific separated tests when sub-cadres exist (Other OSSC / OSSSC)
+    const cadreBuckets = {};
+    qs.forEach((q) => {
+      const rawTag = String(q.examTag || '');
+      let cadre = '';
+      if (exam.id === 'ossc_other') {
+        if (/CHSL/i.test(rawTag)) cadre = 'OSSC CHSL (10+2)';
+        else if (/Traffic/i.test(rawTag)) cadre = 'OSSC Traffic SI';
+        else if (/JEO|Junior Enforcement/i.test(rawTag)) cadre = 'OSSC Junior Enforcement Officer';
+        else if (/JE|CRE/i.test(rawTag)) cadre = 'OSSC JE & CRE Technical';
+      } else if (exam.id === 'osssc') {
+        if (/PEO|Junior Assistant/i.test(rawTag)) cadre = 'OSSSC PEO & Junior Assistant';
+        else if (/RI|ARI|AMIN/i.test(rawTag)) cadre = 'OSSSC RI / ARI / AMIN';
+        else if (/Forester/i.test(rawTag)) cadre = 'OSSSC Forester';
+        else if (/Forest Guard/i.test(rawTag)) cadre = 'OSSSC Forest Guard';
+      }
+      if (cadre) {
+        if (!cadreBuckets[cadre]) cadreBuckets[cadre] = [];
+        cadreBuckets[cadre].push(q);
+      }
+    });
+
+    Object.entries(cadreBuckets).forEach(([cadreName, cQs]) => {
+      if (cQs.length >= 3) {
+        const focused = Boolean(state.wsFocusTag) && cadreName.toLowerCase().includes(state.wsFocusTag.toLowerCase());
+        tests.push({
+          id: `${exam.id}-cadre-${cadreName.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`,
+          examId: exam.id,
+          badgeLabel: cadreName,
+          typeLabel: 'SEPARATED CADRE MOCK SET',
+          title: `${cadreName} — Verified Cadre Paper (${cQs.length} Qs)`,
+          durationMinutes: Math.max(15, cQs.length),
+          marking,
+          syllabus: Array.from(new Set(cQs.map((x) => x.subject))).join(' • '),
+          questions: cQs.slice(),
+          featured: focused
+        });
+      }
+    });
+
+    // 4. 50-Q Half-Length Marathon Mock
+    if (qs.length >= 50) {
+      tests.push({
+        id: `${exam.id}-half-50`,
+        examId: exam.id,
+        badgeLabel: `${style.short} 50Q`,
+        typeLabel: 'HALF-LENGTH MARATHON MOCK',
+        title: `${exam.shortLabel} 50-Question Balanced Marathon Mock`,
+        durationMinutes: exam.id === 'opsc' ? 60 : 45,
+        marking,
+        syllabus: 'Cross-Sectional 50% Full Paper Drill',
+        questions: buildInterleavedQuestions(qs).slice(0, 50),
+        featured: false
+      });
+    }
+
+    // 5. Original 30-Q Verified PYQ Shift Archive Paper
+    if (qs.length >= 30) {
+      tests.push({
+        id: `${exam.id}-pyq-30`,
+        examId: exam.id,
+        badgeLabel: `${style.short} PYQ 30`,
+        typeLabel: 'VERIFIED PYQ SHIFT ARCHIVE',
+        title: `${exam.shortLabel} 30-Question Solved Shift Paper Archive`,
+        durationMinutes: 30,
+        marking,
+        syllabus: 'Direct Search-Engine PYQ Archive',
+        questions: qs.slice(0, 30),
+        featured: false
+      });
+    }
+
+    // 6. Subject-wise sectional tests (>= 4 questions)
+    const subjBuckets = {};
+    qs.forEach((q) => {
+      const s = q.subject || 'General Studies';
+      if (!subjBuckets[s]) subjBuckets[s] = [];
+      subjBuckets[s].push(q);
+    });
+
+    Object.entries(subjBuckets).forEach(([subj, sQs]) => {
+      if (sQs.length >= 4) {
+        const focusedSubj = Boolean(state.wsFocusSubject) && subj.toLowerCase() === state.wsFocusSubject.toLowerCase();
+        tests.push({
+          id: `${exam.id}-subj-${subj.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`,
+          examId: exam.id,
+          badgeLabel: `${style.short} • ${subj}`,
+          typeLabel: 'SECTIONAL TEST',
+          title: `${exam.shortLabel}: ${subj} (${sQs.length} Qs)`,
+          durationMinutes: Math.max(12, sQs.length),
+          marking,
+          syllabus: `Blind sectional drill for ${exam.shortLabel}`,
+          questions: sQs.slice(),
+          featured: focusedSubj
+        });
+      }
+    });
+
+    // Sort so any focused cadre or subject tile clicked from Home appears at the top
+    if (state.wsFocusTag || state.wsFocusSubject) {
+      tests.sort((a, b) => (b.featured ? 1 : 0) - (a.featured ? 1 : 0));
+    }
+
+    return tests;
+  }
+
+  function renderWorkspace() {
+    const exam = getExamById(state.currentExamId);
+    if (!exam) return;
+
+    const style = EXAM_STYLE[exam.id] || EXAM_STYLE.opsc;
+    const marking = getMarkingScheme(exam);
+    const tests = buildMockTestsForExam(exam);
+    const examAttempts = state.attempts.filter((a) => a.examId === exam.id);
+
+    if (dom.wsExamBreadcrumb) {
+      dom.wsExamBreadcrumb.textContent = exam.shortLabel;
+    }
+
+    if (dom.wsQuickExamSwitch) {
+      dom.wsQuickExamSwitch.innerHTML = state.exams.map((ex) => `
+        <button type="button" class="tb-qpill ${ex.id === exam.id ? 'is-active active' : ''}" data-qex="${escapeHtml(ex.id)}">
+          ${escapeHtml(ex.shortLabel)}
+        </button>
+      `).join('');
+
+      dom.wsQuickExamSwitch.querySelectorAll('[data-qex]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          openExamWorkspace(btn.dataset.qex, { tab: state.wsTab });
+        });
+      });
+    }
+
+    if (dom.wsExamEmblem) {
+      dom.wsExamEmblem.className = `tb-crest ${style.crestClass}`;
+      dom.wsExamEmblem.textContent = style.badge;
+    }
+    if (dom.wsCommissionName) dom.wsCommissionName.textContent = exam.commission || 'Odisha Exam';
+    if (dom.wsExamTitle) dom.wsExamTitle.textContent = exam.title;
+    if (dom.wsExamSub) dom.wsExamSub.textContent = exam.subTitle;
+
+    if (dom.wsCadreTags) {
+      const tags = (exam.subExams && exam.subExams.length ? exam.subExams : exam.syllabusTags || []);
+      dom.wsCadreTags.innerHTML = tags.map((t) => `<span class="tb-cadre-chip">${escapeHtml(t)}</span>`).join('');
+    }
+
+    if (dom.wsQCount) dom.wsQCount.textContent = `${exam.questions.length} Qs`;
+    if (dom.wsMarking) dom.wsMarking.textContent = marking.label;
+    if (dom.wsTimer) dom.wsTimer.textContent = `${exam.durationMinutes} Mins`;
+
+    if (dom.wsStartFullBtn) {
+      const fullOfficialTest = tests.find((t) => t.id.includes('-full-official-1')) || tests[0];
+      dom.wsStartFullBtn.textContent = `Start Full Mock (${fullOfficialTest.questions.length} Qs)`;
+      dom.wsStartFullBtn.onclick = () => startCbt(fullOfficialTest);
+    }
+
+    if (dom.mockCountTab) dom.mockCountTab.textContent = String(tests.length);
+    if (dom.pyqCountTab) dom.pyqCountTab.textContent = String(examAttempts.length);
+
+    setActiveState(dom.tabTestSeries, state.wsTab === 'series');
+    setActiveState(dom.tabPyqExplorer, state.wsTab === 'explorer');
+
+    setVisible(dom.seriesPanel, state.wsTab === 'series');
+    setVisible(dom.explorerPanel, state.wsTab === 'explorer');
+
+    renderSeriesList(exam, tests);
+    renderUnlockedSolutionsList(exam, examAttempts, tests);
+  }
+
+  function renderSeriesList(exam, tests) {
+    if (!dom.mockTestGrid) return;
+
+    const searchQ = (state.testSearch || '').trim().toLowerCase();
+    const visibleTests = searchQ
+      ? tests.filter((t) => `${t.title} ${t.typeLabel} ${t.syllabus}`.toLowerCase().includes(searchQ))
+      : tests;
+
+    if (!visibleTests.length) {
+      dom.mockTestGrid.innerHTML = `<div class="tb-qa-card"><p class="tb-qa-stem">No mock tests match "${escapeHtml(state.testSearch)}" in ${escapeHtml(exam.shortLabel)}.</p></div>`;
+      return;
+    }
+
+    dom.mockTestGrid.innerHTML = visibleTests.map((t, idx) => `
+      <article class="tb-test-row ${t.featured && idx === 0 && (state.wsFocusTag || state.wsFocusSubject) ? 'is-highlighted' : ''}">
+        <div class="tb-row-info">
+          <div class="tb-row-badges">
+            <span class="tb-free-badge">FREE</span>
+            <span class="tb-row-type">${escapeHtml(t.typeLabel)}</span>
+          </div>
+          <h3 class="tb-row-title">${escapeHtml(t.title)}</h3>
+          <div class="tb-row-specs">
+            <span>${t.questions.length} Questions</span>
+            <span>${t.durationMinutes} Mins</span>
+            <span>${escapeHtml(t.marking.label)}</span>
+          </div>
+          <div class="tb-row-syllabus">${escapeHtml(t.syllabus)}</div>
+        </div>
+        <div class="tb-row-cta">
+          <button type="button" class="tb-btn-cyan-sm" data-starttest="${escapeHtml(t.id)}">Start Now</button>
+        </div>
+      </article>
+    `).join('');
+
+    dom.mockTestGrid.querySelectorAll('[data-starttest]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const testObj = tests.find((x) => x.id === btn.dataset.starttest);
+        if (testObj) startCbt(testObj);
+      });
+    });
+  }
+
+  function renderUnlockedSolutionsList(exam, examAttempts, tests) {
+    if (!dom.pyqExplorerList) return;
+
+    if (!examAttempts.length) {
+      const fullT = tests.find((t) => t.id.includes('-full-official-1')) || tests[0];
+      dom.pyqExplorerList.innerHTML = `
+        <article class="tb-qa-card">
+          <div class="tb-qa-head">
+            <span class="tb-qa-title">&#128274; Questions &amp; Solutions Locked Before Exam</span>
+            <span class="tb-pill-cyan">${escapeHtml(exam.shortLabel)}</span>
+          </div>
+          <p class="tb-qa-stem">Questions cannot be previewed before appearing in a mock test. Complete and submit any mock test in this track to unlock detailed answer keys, explanations, and sectional accuracy analysis.</p>
+          <div class="tb-qa-actions-row">
+            <button type="button" class="tb-btn-cyan-sm" id="lockedStartMockBtn">Start Full Mock Now (${fullT.questions.length} Qs)</button>
+          </div>
+        </article>
+      `;
+      const btn = $('lockedStartMockBtn');
+      if (btn) btn.addEventListener('click', () => startCbt(fullT));
+      return;
+    }
+
+    dom.pyqExplorerList.innerHTML = examAttempts.map((att) => `
+      <article class="tb-test-row">
+        <div class="tb-row-info">
+          <div class="tb-row-badges">
+            <span class="tb-free-badge">UNLOCKED</span>
+            <span class="tb-row-type">SUBMITTED ${escapeHtml(new Date(att.dateIso).toLocaleDateString())}</span>
+          </div>
+          <h3 class="tb-row-title">${escapeHtml(att.title)}</h3>
+          <div class="tb-row-specs">
+            <span>Score: ${att.score} / ${att.maxScore}</span>
+            <span>Accuracy: ${att.accuracy}%</span>
+            <span>Correct: ${att.correct} &bull; Wrong: ${att.wrong}</span>
+          </div>
+        </div>
+        <div class="tb-row-cta">
+          <button type="button" class="tb-btn-cyan-sm" data-unlockid="${escapeHtml(att.id)}">View Solutions &amp; Keys</button>
+        </div>
+      </article>
+    `).join('');
+
+    dom.pyqExplorerList.querySelectorAll('[data-unlockid]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const found = state.attempts.find((a) => a.id === btn.dataset.unlockid);
+        if (found) reconstructResultFromAttempt(found);
+      });
+    });
+  }
+
+  // =========================================================================
+  // LIVE CBT SIMULATOR (TESTBOOK / TCS-iON STYLE)
+  // =========================================================================
+
+  function groupQuestionsBySection(questions) {
+    const order = [];
+    const grouped = {};
+    questions.forEach((q) => {
+      const sec = q.subject || 'General Studies';
+      if (!grouped[sec]) {
+        grouped[sec] = [];
+        order.push(sec);
+      }
+      grouped[sec].push(q);
+    });
+    const flat = [];
+    const sections = [];
+    order.forEach((secName) => {
+      const startIdx = flat.length;
+      grouped[secName].forEach((q) => {
+        flat.push(Object.assign({}, q, { sectionName: secName, _flatIdx: flat.length }));
+      });
+      sections.push({
+        name: secName,
+        startIdx,
+        endIdx: flat.length - 1,
+        count: flat.length - startIdx
+      });
+    });
+    return { flat, sections };
+  }
+
+  function startCbt(testConfig) {
+    if (!testConfig || !testConfig.questions || !testConfig.questions.length) return;
+    stopCbtTimer();
+
+    const { flat, sections } = groupQuestionsBySection(testConfig.questions);
+    const n = flat.length;
+
+    state.cbt = {
+      testConfig,
+      questions: flat,
+      sections,
+      answers: new Array(n).fill(null),
+      statuses: new Array(n).fill('not_visited'),
+      qTimeSpent: new Array(n).fill(0),
+      currentIdx: 0,
+      remainingSec: (testConfig.durationMinutes || 30) * 60,
+      totalSec: (testConfig.durationMinutes || 30) * 60,
+      paused: false,
+      timerId: null
+    };
+
+    state.cbt.statuses[0] = 'not_answered';
+
+    setScreen('cbt');
+    renderCbtChrome();
+    renderCbtQuestion();
+    renderCbtPalette();
+    startCbtTimer();
+  }
+
+  function startCbtTimer() {
+    stopCbtTimer();
+    if (!state.cbt) return;
+
+    state.cbt.timerId = setInterval(() => {
+      if (!state.cbt || state.cbt.paused) return;
+      state.cbt.remainingSec -= 1;
+      state.cbt.qTimeSpent[state.cbt.currentIdx] += 1;
+
+      if (dom.cbtTimerDisplay) {
+        dom.cbtTimerDisplay.textContent = formatHms(state.cbt.remainingSec);
+      }
+      if (dom.cbtTimerBox) {
+        dom.cbtTimerBox.classList.toggle('is-urgent', state.cbt.remainingSec <= 300);
+      }
+      if (dom.cbtPerQTimer) {
+        dom.cbtPerQTimer.textContent = '⏱ ' + formatMmSs(state.cbt.qTimeSpent[state.cbt.currentIdx]);
+      }
+
+      if (state.cbt.remainingSec <= 0) {
+        finalizeCbt(true);
+      }
+    }, 1000);
+  }
+
+  function stopCbtTimer() {
+    if (state.cbt && state.cbt.timerId) {
+      clearInterval(state.cbt.timerId);
+      state.cbt.timerId = null;
+    }
+  }
+
+  function renderCbtChrome() {
+    const cbt = state.cbt;
+    if (!cbt) return;
+
+    if (dom.cbtExamBadge) dom.cbtExamBadge.textContent = cbt.testConfig.badgeLabel || 'ODISHA';
+    if (dom.cbtTestTitle) dom.cbtTestTitle.textContent = cbt.testConfig.title;
+    if (dom.cbtTimerDisplay) dom.cbtTimerDisplay.textContent = formatHms(cbt.remainingSec);
+    if (dom.cbtPauseBtn) dom.cbtPauseBtn.textContent = cbt.paused ? 'Resume' : 'Pause';
+    if (dom.paletteTrackLabel) dom.paletteTrackLabel.textContent = cbt.testConfig.badgeLabel || 'Candidate';
+    if (dom.cbtQTotal) dom.cbtQTotal.textContent = String(cbt.questions.length);
+
+    if (dom.cbtSectionsBar) {
+      dom.cbtSectionsBar.innerHTML = cbt.sections.map((sec) => {
+        const curSec = cbt.questions[cbt.currentIdx]?.sectionName;
+        return `
+          <button type="button" class="tb-sec-pill ${sec.name === curSec ? 'is-active' : ''}" data-secstart="${sec.startIdx}">
+            ${escapeHtml(sec.name)} (${sec.count})
+          </button>
+        `;
+      }).join('');
+
+      dom.cbtSectionsBar.querySelectorAll('[data-secstart]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          jumpToQuestion(Number(btn.dataset.secstart));
+        });
+      });
+    }
+  }
+
+  function renderCbtQuestion() {
+    const cbt = state.cbt;
+    if (!cbt) return;
+
+    const idx = cbt.currentIdx;
+    const q = cbt.questions[idx];
+    const m = cbt.testConfig.marking;
+    const letters = ['A', 'B', 'C', 'D'];
+
+    if (dom.cbtQNumber) dom.cbtQNumber.textContent = String(idx + 1);
+    if (dom.cbtPerQTimer) dom.cbtPerQTimer.textContent = '⏱ ' + formatMmSs(cbt.qTimeSpent[idx]);
+    if (dom.cbtQMarks) dom.cbtQMarks.textContent = `+${m.correct} / -${m.wrong}`;
+    if (dom.cbtQSubject) dom.cbtQSubject.textContent = q.subject || 'General Studies';
+    if (dom.cbtQPost) dom.cbtQPost.textContent = q.examTag || cbt.testConfig.badgeLabel;
+    if (dom.cbtQuestionText) dom.cbtQuestionText.textContent = q.question;
+    if (dom.paletteSectionName) dom.paletteSectionName.textContent = q.sectionName || 'Section';
+
+    if (dom.prevQuestionBtn) {
+      dom.prevQuestionBtn.disabled = idx === 0;
+    }
+
+    if (dom.cbtOptionsContainer) {
+      const picked = cbt.answers[idx];
+      dom.cbtOptionsContainer.innerHTML = (q.options || []).map((opt, oi) => `
+        <label class="tb-cbt-choice ${picked === oi ? 'is-selected' : ''}">
+          <input type="radio" name="cbtOpt" value="${oi}" ${picked === oi ? 'checked' : ''} />
+          <span class="tb-choice-letter">${letters[oi]}</span>
+          <span class="tb-choice-text">${escapeHtml(opt)}</span>
+        </label>
+      `).join('');
+
+      dom.cbtOptionsContainer.querySelectorAll('input[name="cbtOpt"]').forEach((input) => {
+        input.addEventListener('change', () => {
+          cbt.answers[idx] = Number(input.value);
+          dom.cbtOptionsContainer.querySelectorAll('.tb-cbt-choice').forEach((lbl, i) => {
+            lbl.classList.toggle('is-selected', i === cbt.answers[idx]);
+          });
+        });
+      });
+    }
+
+    if (dom.cbtSectionsBar) {
+      const curSec = q.sectionName;
+      dom.cbtSectionsBar.querySelectorAll('.tb-sec-pill').forEach((pill) => {
+        pill.classList.toggle('is-active', pill.textContent.trim().startsWith(curSec));
+      });
+    }
+  }
+
+  function renderCbtPalette() {
+    const cbt = state.cbt;
+    if (!cbt) return;
+
+    const counts = {
+      answered: 0,
+      not_answered: 0,
+      not_visited: 0,
+      marked: 0,
+      marked_answered: 0
+    };
+    cbt.statuses.forEach((st) => {
+      if (counts[st] !== undefined) counts[st] += 1;
+    });
+
+    if (dom.cntAnswered) dom.cntAnswered.textContent = String(counts.answered);
+    if (dom.cntNotAnswered) dom.cntNotAnswered.textContent = String(counts.not_answered);
+    if (dom.cntNotVisited) dom.cntNotVisited.textContent = String(counts.not_visited);
+    if (dom.cntMarked) dom.cntMarked.textContent = String(counts.marked);
+    if (dom.cntMarkedAnswered) dom.cntMarkedAnswered.textContent = String(counts.marked_answered);
+
+    const shapeMap = {
+      answered: 'shp-ans',
+      not_answered: 'shp-nans',
+      not_visited: 'shp-nvis',
+      marked: 'shp-mark',
+      marked_answered: 'shp-mkans'
+    };
+
+    if (dom.cbtPaletteGrid) {
+      dom.cbtPaletteGrid.innerHTML = cbt.questions.map((_, i) => {
+        const st = cbt.statuses[i] || 'not_visited';
+        const cur = i === cbt.currentIdx ? 'is-current' : '';
+        return `<button type="button" class="tb-pal-tile ${shapeMap[st]} ${cur}" data-palidx="${i}" aria-label="Question ${i + 1}">${i + 1}</button>`;
+      }).join('');
+
+      dom.cbtPaletteGrid.querySelectorAll('[data-palidx]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          jumpToQuestion(Number(btn.dataset.palidx));
+          closeMobilePalette();
+        });
+      });
+    }
+  }
+
+  function jumpToQuestion(nextIdx) {
+    const cbt = state.cbt;
+    if (!cbt || nextIdx < 0 || nextIdx >= cbt.questions.length) return;
+
+    // Preserve/update status of leaving question cleanly
+    const cur = cbt.currentIdx;
+    if (cbt.statuses[cur] === 'not_visited') {
+      cbt.statuses[cur] = cbt.answers[cur] !== null ? 'answered' : 'not_answered';
+    } else if (cbt.statuses[cur] === 'not_answered' && cbt.answers[cur] !== null) {
+      cbt.statuses[cur] = 'answered';
+    }
+
+    cbt.currentIdx = nextIdx;
+    if (cbt.statuses[nextIdx] === 'not_visited') {
+      cbt.statuses[nextIdx] = 'not_answered';
+    }
+
+    renderCbtQuestion();
+    renderCbtPalette();
+  }
+
+  function cbtSaveAndNext() {
+    const cbt = state.cbt;
+    if (!cbt) return;
+    const idx = cbt.currentIdx;
+    cbt.statuses[idx] = cbt.answers[idx] !== null ? 'answered' : 'not_answered';
+
+    const nextIdx = (idx + 1) % cbt.questions.length;
+    cbt.currentIdx = nextIdx;
+    if (cbt.statuses[nextIdx] === 'not_visited') {
+      cbt.statuses[nextIdx] = 'not_answered';
+    }
+    renderCbtQuestion();
+    renderCbtPalette();
+  }
+
+  function cbtMarkReviewNext() {
+    const cbt = state.cbt;
+    if (!cbt) return;
+    const idx = cbt.currentIdx;
+    cbt.statuses[idx] = cbt.answers[idx] !== null ? 'marked_answered' : 'marked';
+
+    const nextIdx = (idx + 1) % cbt.questions.length;
+    cbt.currentIdx = nextIdx;
+    if (cbt.statuses[nextIdx] === 'not_visited') {
+      cbt.statuses[nextIdx] = 'not_answered';
+    }
+    renderCbtQuestion();
+    renderCbtPalette();
+  }
+
+  function cbtClearResponse() {
+    const cbt = state.cbt;
+    if (!cbt) return;
+    const idx = cbt.currentIdx;
+    cbt.answers[idx] = null;
+    cbt.statuses[idx] = 'not_answered';
+    renderCbtQuestion();
+    renderCbtPalette();
+  }
+
+  function cbtPrevQuestion() {
+    const cbt = state.cbt;
+    if (!cbt || cbt.currentIdx <= 0) return;
+    jumpToQuestion(cbt.currentIdx - 1);
+  }
+
+  function openMobilePalette() {
+    if (!dom.cbtSidebar) return;
+    dom.cbtSidebar.classList.add('open', 'is-open', 'drawer-open');
+  }
+
+  function closeMobilePalette() {
+    if (!dom.cbtSidebar) return;
+    dom.cbtSidebar.classList.remove('open', 'is-open', 'drawer-open');
+  }
+
+  function openModal(title, bodyHtml, footHtml) {
+    if (!dom.modalBackdrop) return;
+    if (dom.modalTitle) dom.modalTitle.textContent = title;
+    if (dom.modalBody) dom.modalBody.innerHTML = bodyHtml;
+    if (dom.modalFoot) dom.modalFoot.innerHTML = footHtml || '';
+    setVisible(dom.modalBackdrop, true);
+  }
+
+  function closeModal() {
+    if (!dom.modalBackdrop) return;
+    setVisible(dom.modalBackdrop, false);
+  }
+
+  function openInstructionsModal() {
+    const cbt = state.cbt;
+    const m = cbt ? cbt.testConfig.marking : { correct: 1, wrong: 0.25, label: '+1.00 / -0.25' };
+    openModal(
+      'General Test Instructions (Testbook / TCS-iON Mode)',
+      `
+        <div class="tb-modal-stack">
+          <p><strong>1. Marking Scheme:</strong> <strong>+${m.correct}</strong> for every correct response, <strong>-${m.wrong}</strong> negative penalty for wrong response, and <strong>0</strong> for unattempted questions.</p>
+          <p><strong>2. Question Palette Status Legend:</strong></p>
+          <ul class="tb-modal-legend">
+            <li><span class="tb-pal-tile shp-nvis">1</span> You have not visited the question yet.</li>
+            <li><span class="tb-pal-tile shp-nans">2</span> You have not answered the question.</li>
+            <li><span class="tb-pal-tile shp-ans">3</span> You have answered the question (counted for evaluation).</li>
+            <li><span class="tb-pal-tile shp-mark">4</span> Marked for review (not answered yet).</li>
+            <li><span class="tb-pal-tile shp-mkans">5</span> Answered and marked for review (counted for evaluation).</li>
+          </ul>
+          <p><strong>3. Navigation:</strong> Click <strong>Save &amp; Next</strong> to confirm an answer, or click any Question number in the ice-blue Question Palette to jump directly.</p>
+        </div>
+      `,
+      `<button type="button" class="tb-btn-cyan-sm" id="modalCloseAckBtn">Back to Test</button>`
+    );
+    const ack = $('modalCloseAckBtn');
+    if (ack) ack.addEventListener('click', closeModal);
+  }
+
+  function openQuestionPaperModal() {
+    const cbt = state.cbt;
+    if (!cbt) return;
+    const rows = cbt.questions.map((q, i) => `
+      <div class="tb-qp-row">
+        <div class="tb-qp-meta"><strong>Q.${i + 1}</strong> &bull; ${escapeHtml(q.sectionName)} &bull; ${escapeHtml(q.examTag)}</div>
+        <p>${escapeHtml(q.question)}</p>
+        <button type="button" class="tb-btn-outline-sm" data-qpjump="${i}">Jump to Q.${i + 1}</button>
+      </div>
+    `).join('');
+
+    openModal(
+      `Complete Question Paper (${cbt.questions.length} Qs)`,
+      `<div class="tb-qp-list">${rows}</div>`,
+      `<button type="button" class="tb-btn-outline-sm" id="qpCloseBtn">Close</button>`
+    );
+
+    if (dom.modalBody) {
+      dom.modalBody.querySelectorAll('[data-qpjump]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          jumpToQuestion(Number(btn.dataset.qpjump));
+          closeModal();
+        });
+      });
+    }
+    const cls = $('qpCloseBtn');
+    if (cls) cls.addEventListener('click', closeModal);
+  }
+
+  function promptSubmitModal() {
+    const cbt = state.cbt;
+    if (!cbt) return;
+    const counts = { ans: 0, nans: 0, mark: 0, mkans: 0, nvis: 0 };
+    cbt.statuses.forEach((s, i) => {
+      if (s === 'answered' || (cbt.answers[i] !== null && s !== 'marked_answered')) counts.ans += 1;
+      else if (s === 'marked_answered') counts.mkans += 1;
+      else if (s === 'marked') counts.mark += 1;
+      else if (s === 'not_visited') counts.nvis += 1;
+      else counts.nans += 1;
+    });
+
+    openModal(
+      'Submit Mock Test?',
+      `
+        <div class="tb-submit-summary">
+          <div class="tb-sum-row"><span>Total Questions</span><strong>${cbt.questions.length}</strong></div>
+          <div class="tb-sum-row"><span>Answered</span><strong class="text-green">${counts.ans + counts.mkans}</strong></div>
+          <div class="tb-sum-row"><span>Marked for Review (Unanswered)</span><strong class="text-purple">${counts.mark}</strong></div>
+          <div class="tb-sum-row"><span>Not Answered / Not Visited</span><strong>${counts.nans + counts.nvis}</strong></div>
+          <div class="tb-sum-row"><span>Time Remaining</span><strong>${formatHms(cbt.remainingSec)}</strong></div>
+        </div>
+      `,
+      `
+        <button type="button" class="tb-btn-outline-sm" id="cancelSubmitBtn">Resume Test</button>
+        <button type="button" class="tb-btn-green-sm" id="confirmSubmitBtn">Confirm &amp; Submit</button>
+      `
+    );
+
+    const cancel = $('cancelSubmitBtn');
+    if (cancel) cancel.addEventListener('click', closeModal);
+    const confirm = $('confirmSubmitBtn');
+    if (confirm) {
+      confirm.addEventListener('click', () => {
+        closeModal();
+        finalizeCbt(false);
+      });
+    }
+  }
+
+  function finalizeCbt(autoSubmitted) {
+    const cbt = state.cbt;
+    if (!cbt) return;
+    stopCbtTimer();
+
+    const m = cbt.testConfig.marking;
+    let correct = 0;
+    let wrong = 0;
+    let skipped = 0;
+    let score = 0;
+    const maxScore = Number((cbt.questions.length * m.correct).toFixed(2));
+    const secStats = {};
+
+    const items = cbt.questions.map((q, i) => {
+      const chosen = cbt.answers[i];
+      const status = cbt.statuses[i];
+      let outcome = 'unattempted';
+      let delta = 0;
+
+      if (chosen !== null && chosen !== undefined) {
+        if (chosen === q.answerIndex) {
+          outcome = 'correct';
+          correct += 1;
+          delta = m.correct;
+        } else {
+          outcome = 'wrong';
+          wrong += 1;
+          delta = -m.wrong;
+        }
+      } else {
+        skipped += 1;
+      }
+      score += delta;
+
+      const sName = q.sectionName || q.subject || 'General';
+      if (!secStats[sName]) {
+        secStats[sName] = { name: sName, total: 0, attempted: 0, correct: 0, wrong: 0, score: 0, maxScore: 0 };
+      }
+      secStats[sName].total += 1;
+      secStats[sName].maxScore += m.correct;
+      if (outcome !== 'unattempted') secStats[sName].attempted += 1;
+      if (outcome === 'correct') secStats[sName].correct += 1;
+      if (outcome === 'wrong') secStats[sName].wrong += 1;
+      secStats[sName].score += delta;
+
+      return {
+        index: i,
+        question: q,
+        chosen,
+        status,
+        outcome,
+        delta,
+        timeSpentSec: cbt.qTimeSpent[i] || 0
+      };
+    });
+
+    const attempted = correct + wrong;
+    const accuracy = attempted ? Math.round((correct / attempted) * 100) : 0;
+    const timeTakenSec = Math.max(1, cbt.totalSec - cbt.remainingSec);
+
+    const result = {
+      id: `att-${Date.now()}`,
+      testConfig: {
+        id: cbt.testConfig.id,
+        examId: cbt.testConfig.examId,
+        badgeLabel: cbt.testConfig.badgeLabel,
+        title: cbt.testConfig.title,
+        durationMinutes: cbt.testConfig.durationMinutes,
+        marking: m,
+        questions: cbt.testConfig.questions
+      },
+      autoSubmitted,
+      score: Number(score.toFixed(2)),
+      maxScore,
+      total: cbt.questions.length,
+      attempted,
+      correct,
+      wrong,
+      skipped,
+      accuracy,
+      timeTakenSec,
+      dateIso: new Date().toISOString(),
+      sections: Object.values(secStats),
+      items
+    };
+
+    state.lastResult = result;
+    state.resultTab = 'perf';
+    state.resultSolFilter = 'all';
+
+    saveAttempt({
+      id: result.id,
+      examId: cbt.testConfig.examId,
+      badgeLabel: cbt.testConfig.badgeLabel,
+      title: cbt.testConfig.title,
+      score: result.score,
+      maxScore: result.maxScore,
+      accuracy: result.accuracy,
+      correct: result.correct,
+      wrong: result.wrong,
+      skipped: result.skipped,
+      timeTakenSec: result.timeTakenSec,
+      dateIso: result.dateIso,
+      answers: cbt.answers.slice(),
+      statuses: cbt.statuses.slice(),
+      qTimeSpent: cbt.qTimeSpent.slice(),
+      testQuestions: cbt.questions,
+      marking: m,
+      durationMinutes: cbt.testConfig.durationMinutes
+    });
+
+    state.cbt = null;
+    setScreen('result');
+    renderResultView();
+  }
+
+  function renderResultView() {
+    const res = state.lastResult;
+    if (!res) return;
+
+    if (dom.resExamBadge) dom.resExamBadge.textContent = res.testConfig.badgeLabel || 'ODISHA';
+    if (dom.resTestTitle) dom.resTestTitle.textContent = res.testConfig.title;
+
+    setActiveState(dom.resTabPerf, state.resultTab === 'perf');
+    setActiveState(dom.resTabSol, state.resultTab === 'sol');
+
+    setVisible(dom.resPerfPanel, state.resultTab === 'perf');
+    setVisible(dom.resSolPanel, state.resultTab === 'sol');
+
+    const pct = res.maxScore > 0 ? Math.max(0, Math.round((res.score / res.maxScore) * 100)) : 0;
+
+    if (dom.resScoreCards) {
+      dom.resScoreCards.innerHTML = `
+        <div class="tb-ana-tile tone-cyan">
+          <span>Your Score</span>
+          <strong>${res.score} / ${res.maxScore}</strong>
+          <small>${pct}% Normalized Score</small>
+        </div>
+        <div class="tb-ana-tile tone-green">
+          <span>Accuracy</span>
+          <strong>${res.accuracy}%</strong>
+          <small>${res.correct} Correct &bull; ${res.wrong} Wrong</small>
+        </div>
+        <div class="tb-ana-tile tone-amber">
+          <span>Attempted</span>
+          <strong>${res.attempted} / ${res.total}</strong>
+          <small>${res.skipped} Unattempted Questions</small>
+        </div>
+        <div class="tb-ana-tile tone-purple">
+          <span>Time Spent</span>
+          <strong>${formatHms(res.timeTakenSec)}</strong>
+          <small>${res.autoSubmitted ? 'Auto-submitted on timer end' : 'Submitted by candidate'}</small>
+        </div>
+      `;
+    }
+
+    if (dom.resSectionTbody) {
+      dom.resSectionTbody.innerHTML = res.sections.map((s) => {
+        const sAcc = s.attempted ? Math.round((s.correct / s.attempted) * 100) : 0;
+        const barColor = sAcc >= 75 ? '#16b364' : sAcc >= 45 ? '#0bc2ea' : '#e11d48';
+        return `
+          <tr>
+            <td><strong>${escapeHtml(s.name)}</strong></td>
+            <td><strong>${Number(s.score.toFixed(2))}</strong> / ${Number(s.maxScore.toFixed(2))}</td>
+            <td>${s.attempted} / ${s.total}</td>
+            <td class="text-green">${s.correct}</td>
+            <td class="text-red">${s.wrong}</td>
+            <td>
+              <div class="tb-acc-bar-wrap">
+                <div class="tb-acc-track">
+                  <div class="tb-acc-fill" style="width:${sAcc}%;background:${barColor}"></div>
+                </div>
+                <span>${sAcc}%</span>
+              </div>
+            </td>
+          </tr>
+        `;
+      }).join('');
+    }
+
+    if (dom.resSolFilters) {
+      dom.resSolFilters.querySelectorAll('[data-solfilter]').forEach((btn) => {
+        setActiveState(btn, btn.dataset.solfilter === state.resultSolFilter);
+      });
+    }
+
+    if (dom.resSolutionsList) {
+      const f = state.resultSolFilter;
+      const items = res.items.filter((it) => {
+        if (f === 'correct') return it.outcome === 'correct';
+        if (f === 'wrong') return it.outcome === 'wrong';
+        if (f === 'skipped' || f === 'unanswered') return it.outcome === 'unattempted';
+        if (f === 'marked') return it.status === 'marked' || it.status === 'marked_answered';
+        return true;
+      });
+
+      const letters = ['A', 'B', 'C', 'D'];
+      if (!items.length) {
+        dom.resSolutionsList.innerHTML = `<div class="tb-qa-card"><p class="tb-qa-stem">No questions match this filter.</p></div>`;
+      } else {
+        dom.resSolutionsList.innerHTML = items.map((it) => {
+          const q = it.question;
+          const badgeCls = it.outcome === 'correct' ? 'tb-pill-green' : it.outcome === 'wrong' ? 'tb-pill-red' : 'tb-pill-gray';
+          const statusLabel = it.outcome === 'correct'
+            ? `Correct (+${it.delta})`
+            : it.outcome === 'wrong'
+              ? `Wrong (${it.delta})`
+              : 'Skipped (0)';
+
+          return `
+            <article class="tb-qa-card">
+              <div class="tb-qa-head">
+                <span class="tb-qa-title">Q.${it.index + 1}</span>
+                <div class="tb-qa-badges">
+                  <span class="${badgeCls}">${escapeHtml(statusLabel)}</span>
+                  <span class="tb-pill-cyan">${escapeHtml(q.subject)}</span>
+                  <span class="tb-pill-gray">Time: ${formatMmSs(it.timeSpentSec)}</span>
+                </div>
+              </div>
+              <p class="tb-qa-stem">${escapeHtml(q.question)}</p>
+              <div class="tb-qa-options">
+                ${(q.options || []).map((opt, oi) => {
+                  let cls = 'tb-opt-btn';
+                  if (oi === q.answerIndex) cls += ' is-correct';
+                  else if (it.chosen === oi) cls += ' is-wrong';
+                  return `<div class="${cls}"><strong>(${letters[oi]})</strong> ${escapeHtml(opt)}${it.chosen === oi ? ' <em>(Your Answer)</em>' : ''}</div>`;
+                }).join('')}
+              </div>
+              <div class="tb-qa-solution">
+                <div class="tb-qa-sol-banner">Answer (Detailed Solution Below)</div>
+                <div class="tb-qa-sol-ans"><strong>Correct Option (${letters[q.answerIndex]}):</strong> ${escapeHtml(q.options[q.answerIndex])}</div>
+                <p class="tb-qa-sol-key">${escapeHtml(q.explanation)}</p>
+                ${q.sourceUrl ? `<a class="tb-qa-sol-link" href="${escapeHtml(q.sourceUrl)}" target="_blank" rel="noopener noreferrer">Official PYQ Source &#8599;</a>` : ''}
+              </div>
+            </article>
+          `;
+        }).join('');
+      }
+    }
+  }
+
+  function openHistoryModal() {
+    if (!state.attempts.length) {
+      openModal(
+        'Saved Test Attempts',
+        `<p>No completed tests yet. Start any Odisha Free PYQ Mock Test to see your Testbook scorecard and detailed question analytics here.</p>`,
+        `<button type="button" class="tb-btn-cyan-sm" id="histStartBtn">Browse Exams</button>`
+      );
+      const b = $('histStartBtn');
+      if (b) b.addEventListener('click', () => { closeModal(); openExamWorkspace(state.currentExamId, { tab: 'series' }); });
+      return;
+    }
+
+    const rows = state.attempts.map((a, idx) => `
+      <div class="tb-hist-row">
+        <div>
+          <strong>${escapeHtml(a.title)}</strong>
+          <div class="tb-hist-meta">${escapeHtml(a.badgeLabel)} &bull; Score: <strong>${a.score}/${a.maxScore}</strong> &bull; Accuracy: ${a.accuracy}% &bull; ${new Date(a.dateIso).toLocaleDateString()}</div>
+        </div>
+        <button type="button" class="tb-btn-outline-sm" data-openhist="${idx}">Analysis</button>
+      </div>
+    `).join('');
+
+    openModal(
+      `Your Attempt History (${state.attempts.length})`,
+      `<div class="tb-hist-list">${rows}</div>`,
+      `<button type="button" class="tb-btn-outline-sm" id="clearHistBtn">Clear History</button>`
+    );
+
+    if (dom.modalBody) {
+      dom.modalBody.querySelectorAll('[data-openhist]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const att = state.attempts[Number(btn.dataset.openhist)];
+          if (!att) return;
+          closeModal();
+          reconstructResultFromAttempt(att);
+        });
+      });
+    }
+
+    const clr = $('clearHistBtn');
+    if (clr) {
+      clr.addEventListener('click', () => {
+        state.attempts = [];
+        try { localStorage.removeItem(STORAGE_KEY); } catch (_) {}
+        updateAttemptBadge();
+        closeModal();
+      });
+    }
+  }
+
+  function reconstructResultFromAttempt(att) {
+    const m = att.marking || { correct: 1, wrong: 0.25, unanswered: 0, label: '+1.00 / -0.25' };
+    const secStats = {};
+    const items = (att.testQuestions || []).map((q, i) => {
+      const chosen = att.answers ? att.answers[i] : null;
+      const status = att.statuses ? att.statuses[i] : 'not_visited';
+      let outcome = 'unattempted';
+      let delta = 0;
+      if (chosen !== null && chosen !== undefined) {
+        if (chosen === q.answerIndex) { outcome = 'correct'; delta = m.correct; }
+        else { outcome = 'wrong'; delta = -m.wrong; }
+      }
+      const sName = q.sectionName || q.subject || 'General';
+      if (!secStats[sName]) secStats[sName] = { name: sName, total: 0, attempted: 0, correct: 0, wrong: 0, score: 0, maxScore: 0 };
+      secStats[sName].total += 1;
+      secStats[sName].maxScore += m.correct;
+      if (outcome !== 'unattempted') secStats[sName].attempted += 1;
+      if (outcome === 'correct') secStats[sName].correct += 1;
+      if (outcome === 'wrong') secStats[sName].wrong += 1;
+      secStats[sName].score += delta;
+      return { index: i, question: q, chosen, status, outcome, delta, timeSpentSec: att.qTimeSpent ? att.qTimeSpent[i] || 0 : 0 };
+    });
+
+    state.lastResult = {
+      id: att.id,
+      testConfig: {
+        id: att.id,
+        examId: att.examId,
+        badgeLabel: att.badgeLabel,
+        title: att.title,
+        durationMinutes: att.durationMinutes || 30,
+        marking: m,
+        questions: att.testQuestions || []
+      },
+      autoSubmitted: false,
+      score: att.score,
+      maxScore: att.maxScore,
+      total: items.length,
+      attempted: att.correct + att.wrong,
+      correct: att.correct,
+      wrong: att.wrong,
+      skipped: att.skipped,
+      accuracy: att.accuracy,
+      timeTakenSec: att.timeTakenSec,
+      dateIso: att.dateIso,
+      sections: Object.values(secStats),
+      items
+    };
+    state.resultTab = 'perf';
+    state.resultSolFilter = 'all';
+    setScreen('result');
+    renderResultView();
+  }
+
+  function cacheDom() {
+    const ids = [
+      'mainHeader', 'mainFooter', 'mobileMenuBtn', 'brandHomeBtn', 'navHomeBtn',
+      'globalSearchInput', 'historyBtn', 'attemptCountBadge', 'mobileDrawer', 'mobHomeBtn',
+      'homeView', 'examWorkspaceView', 'cbtView', 'resultView',
+      'heroGetStartedBtn', 'heroDirectOdishaBtn', 'heroAllSolvedBtn', 'exploreSeriesBottomBtn',
+      'popularExamsSection', 'popularCategoryTabs', 'popularExamGrid',
+      'wsBackHomeBtn', 'wsExamBreadcrumb', 'wsQuickExamSwitch', 'wsExamEmblem',
+      'wsCommissionName', 'wsExamTitle', 'wsExamSub', 'wsCadreTags', 'wsQCount',
+      'wsMarking', 'wsTimer', 'markingOverride', 'wsStartFullBtn',
+      'tabTestSeries', 'mockCountTab', 'tabPyqExplorer', 'pyqCountTab',
+      'seriesPanel', 'mockTestGrid', 'explorerPanel', 'explorerSubjectPills',
+      'explorerCountLabel', 'revealAllSolBtn', 'pyqExplorerList',
+      'cbtExitBtn', 'cbtExamBadge', 'cbtTestTitle', 'cbtTimerBox', 'cbtTimerDisplay',
+      'cbtPauseBtn', 'mobilePaletteBtn', 'cbtSectionsBar', 'cbtQNumber', 'cbtQTotal',
+      'cbtPerQTimer', 'cbtQMarks', 'cbtQSubject', 'cbtQPost', 'cbtQuestionArea',
+      'cbtQuestionText', 'cbtOptionsContainer', 'markReviewBtn', 'clearResponseBtn',
+      'prevQuestionBtn', 'saveNextBtn', 'cbtSidebar', 'paletteTrackLabel', 'closePaletteBtn',
+      'cntAnswered', 'cntMarked', 'cntNotVisited', 'cntMarkedAnswered', 'cntNotAnswered',
+      'paletteSectionName', 'cbtPaletteGrid', 'viewPaperBtn', 'instructionsBtn', 'submitTestBtn',
+      'resExamBadge', 'resTestTitle', 'resTabPerf', 'resTabSol', 'resRetakeBtn', 'resBackHubBtn',
+      'resPerfPanel', 'resSolPanel', 'resScoreCards', 'resSectionTbody', 'resSolFilters', 'resSolutionsList',
+      'modalBackdrop', 'modalTitle', 'modalBody', 'modalFoot', 'modalCloseBtn'
+    ];
+    ids.forEach((id) => {
+      dom[id] = $(id);
+    });
+  }
+
+  function bindEvents() {
+    if (dom.mobileMenuBtn) dom.mobileMenuBtn.addEventListener('click', () => toggleMobileDrawer());
+    if (dom.brandHomeBtn) dom.brandHomeBtn.addEventListener('click', () => setScreen('home'));
+    if (dom.navHomeBtn) dom.navHomeBtn.addEventListener('click', () => setScreen('home'));
+    if (dom.mobHomeBtn) dom.mobHomeBtn.addEventListener('click', () => setScreen('home'));
+
+    document.querySelectorAll('[data-jumpexam]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        openExamWorkspace(btn.dataset.jumpexam, { tab: 'series' });
+      });
+    });
+
+    if (dom.popularCategoryTabs) {
+      dom.popularCategoryTabs.querySelectorAll('[data-popcat]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          state.popularCat = btn.dataset.popcat;
+          renderPopularExams();
+        });
+      });
+    }
+
+    if (dom.heroGetStartedBtn) {
+      dom.heroGetStartedBtn.addEventListener('click', () => {
+        if (dom.popularExamsSection) {
+          dom.popularExamsSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        } else {
+          openExamWorkspace('opsc', { tab: 'series' });
+        }
+      });
+    }
+
+    if (dom.heroDirectOdishaBtn) {
+      dom.heroDirectOdishaBtn.addEventListener('click', () => {
+        openExamWorkspace('opsc', { tab: 'series' });
+      });
+    }
+
+    if (dom.heroAllSolvedBtn) {
+      dom.heroAllSolvedBtn.addEventListener('click', openHistoryModal);
+    }
+
+    if (dom.exploreSeriesBottomBtn) {
+      dom.exploreSeriesBottomBtn.addEventListener('click', () => {
+        openExamWorkspace(state.currentExamId || 'opsc', { tab: 'series' });
+      });
+    }
+
+    if (dom.globalSearchInput) {
+      let searchTimer = null;
+      const runSearch = () => {
+        const val = dom.globalSearchInput.value.trim();
+        if (state.screen === 'home') {
+          state.homeSearch = val;
+          renderPopularExams();
+        } else if (state.screen === 'workspace') {
+          state.testSearch = val;
+          state.wsTab = 'series';
+          renderWorkspace();
+        }
+      };
+
+      dom.globalSearchInput.addEventListener('input', () => {
+        clearTimeout(searchTimer);
+        searchTimer = setTimeout(runSearch, 200);
+      });
+      dom.globalSearchInput.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter') {
+          e.preventDefault();
+          clearTimeout(searchTimer);
+          runSearch();
+        }
+      });
+    }
+
+    if (dom.historyBtn) dom.historyBtn.addEventListener('click', openHistoryModal);
+    if (dom.wsBackHomeBtn) dom.wsBackHomeBtn.addEventListener('click', () => setScreen('home'));
+
+    if (dom.markingOverride) {
+      dom.markingOverride.addEventListener('change', () => {
+        renderWorkspace();
+      });
+    }
+
+    if (dom.tabTestSeries) {
+      dom.tabTestSeries.addEventListener('click', () => {
+        state.wsTab = 'series';
+        renderWorkspace();
+      });
+    }
+    if (dom.tabPyqExplorer) {
+      dom.tabPyqExplorer.addEventListener('click', () => {
+        state.wsTab = 'explorer';
+        renderWorkspace();
+      });
+    }
+
+    // CBT bindings
+    if (dom.cbtExitBtn) {
+      dom.cbtExitBtn.addEventListener('click', () => {
+        openModal(
+          'Exit Live Test?',
+          `<p>Leaving now will end your current CBT attempt without saving a scorecard. You can resume or exit back to the Test Series feed.</p>`,
+          `
+            <button type="button" class="tb-btn-outline-sm" id="stayInCbtBtn">Keep Solving</button>
+            <button type="button" class="tb-btn-cyan-sm" id="confirmExitCbtBtn">Exit Test</button>
+          `
+        );
+        const stay = $('stayInCbtBtn');
+        if (stay) stay.addEventListener('click', closeModal);
+        const ex = $('confirmExitCbtBtn');
+        if (ex) {
+          ex.addEventListener('click', () => {
+            closeModal();
+            state.cbt = null;
+            openExamWorkspace(state.currentExamId, { tab: 'series' });
+          });
+        }
+      });
+    }
+
+    if (dom.cbtPauseBtn) {
+      dom.cbtPauseBtn.addEventListener('click', () => {
+        if (!state.cbt) return;
+        state.cbt.paused = !state.cbt.paused;
+        dom.cbtPauseBtn.textContent = state.cbt.paused ? 'Resume' : 'Pause';
+      });
+    }
+
+    if (dom.saveNextBtn) dom.saveNextBtn.addEventListener('click', cbtSaveAndNext);
+    if (dom.markReviewBtn) dom.markReviewBtn.addEventListener('click', cbtMarkReviewNext);
+    if (dom.clearResponseBtn) dom.clearResponseBtn.addEventListener('click', cbtClearResponse);
+    if (dom.prevQuestionBtn) dom.prevQuestionBtn.addEventListener('click', cbtPrevQuestion);
+
+    if (dom.mobilePaletteBtn) dom.mobilePaletteBtn.addEventListener('click', openMobilePalette);
+    if (dom.closePaletteBtn) dom.closePaletteBtn.addEventListener('click', closeMobilePalette);
+
+    if (dom.viewPaperBtn) dom.viewPaperBtn.addEventListener('click', openQuestionPaperModal);
+    if (dom.instructionsBtn) dom.instructionsBtn.addEventListener('click', openInstructionsModal);
+    if (dom.submitTestBtn) dom.submitTestBtn.addEventListener('click', promptSubmitModal);
+
+    // Result bindings
+    if (dom.resTabPerf) {
+      dom.resTabPerf.addEventListener('click', () => {
+        state.resultTab = 'perf';
+        renderResultView();
+      });
+    }
+    if (dom.resTabSol) {
+      dom.resTabSol.addEventListener('click', () => {
+        state.resultTab = 'sol';
+        renderResultView();
+      });
+    }
+    if (dom.resSolFilters) {
+      dom.resSolFilters.querySelectorAll('[data-solfilter]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          state.resultSolFilter = btn.dataset.solfilter;
+          renderResultView();
+        });
+      });
+    }
+    if (dom.resRetakeBtn) {
+      dom.resRetakeBtn.addEventListener('click', () => {
+        if (state.lastResult && state.lastResult.testConfig) {
+          startCbt(state.lastResult.testConfig);
+        }
+      });
+    }
+    if (dom.resBackHubBtn) {
+      dom.resBackHubBtn.addEventListener('click', () => {
+        const eid = state.lastResult?.testConfig?.examId || state.currentExamId || 'opsc';
+        openExamWorkspace(eid, { tab: 'series' });
+      });
+    }
+
+    // Modal close
+    if (dom.modalCloseBtn) dom.modalCloseBtn.addEventListener('click', closeModal);
+    if (dom.modalBackdrop) {
+      dom.modalBackdrop.addEventListener('click', (e) => {
+        if (e.target === dom.modalBackdrop) closeModal();
+      });
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeModal();
+        closeMobilePalette();
+      }
+    });
+  }
+
+  async function init() {
+    cacheDom();
+    loadAttempts();
+    bindEvents();
+
+    try {
+      const isStaticHost = /github\.io$|vercel\.app$|netlify\.app$|pages\.dev$/i.test(window.location.hostname);
+      const primaryUrl = isStaticHost ? './data/pyq-bank.json' : '/api/exams';
+      let resp = await fetch(primaryUrl);
+      const ct = (resp.headers.get('content-type') || '').toLowerCase();
+      if ((!resp.ok || !ct.includes('json')) && primaryUrl !== './data/pyq-bank.json') {
+        resp = await fetch('./data/pyq-bank.json');
+      }
+      if (!resp.ok) throw new Error('HTTP ' + resp.status);
+      const data = await resp.json();
+      state.exams = Array.isArray(data.exams) ? data.exams : [];
+    } catch (err) {
+      console.error('Failed to load exams API:', err);
+      state.exams = [];
+    }
+
+    renderPopularExams();
+    setScreen('home');
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
+})();
