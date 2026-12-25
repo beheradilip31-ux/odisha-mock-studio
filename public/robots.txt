@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://beheradilip31-ux.github.io/odisha-mock-studio/sitemap.xml
