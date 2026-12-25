@@ -1197,7 +1197,7 @@
   }
 
   // =========================================================================
-  // LIVE CBT SIMULATOR (TESTBOOK / TCS-iON STYLE)
+  // LIVE CBT SIMULATOR (ODISHA MOCK)
   // =========================================================================
 
   function groupQuestionsBySection(questions) {
@@ -1507,7 +1507,7 @@
     const cbt = state.cbt;
     const m = cbt ? cbt.testConfig.marking : { correct: 1, wrong: 0.25, label: '+1.00 / -0.25' };
     openModal(
-      'General Test Instructions (Testbook / TCS-iON Mode)',
+      'Odisha Mock CBT Test Instructions',
       `
         <div class="tb-modal-stack">
           <p><strong>1. Marking Scheme:</strong> <strong>+${m.correct}</strong> for every correct response, <strong>-${m.wrong}</strong> negative penalty for wrong response, and <strong>0</strong> for unattempted questions.</p>
