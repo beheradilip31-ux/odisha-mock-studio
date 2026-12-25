@@ -1228,6 +1228,30 @@
     return { flat, sections };
   }
 
+  function updateCbtProgressBar() {
+    const cbt = state.cbt;
+    if (!cbt || !dom.cbtProgressFill) return;
+    let done = 0;
+    cbt.statuses.forEach((st, i) => {
+      if (st === 'answered' || st === 'marked_answered' || cbt.answers[i] !== null) done += 1;
+    });
+    const pct = Math.max(2, Math.round((done / Math.max(1, cbt.questions.length)) * 100));
+    dom.cbtProgressFill.style.width = `${pct}%`;
+  }
+
+  function setCbtPaused(paused) {
+    if (!state.cbt) return;
+    state.cbt.paused = Boolean(paused);
+    if (dom.cbtPauseBtn) dom.cbtPauseBtn.textContent = state.cbt.paused ? 'Resume' : 'Pause';
+    setVisible(dom.cbtPauseOverlay, state.cbt.paused);
+  }
+
+  function applyCbtFontScale() {
+    if (!dom.cbtQuestionArea) return;
+    const scale = state.fontScale || 100;
+    dom.cbtQuestionArea.style.fontSize = `${(15.5 * scale / 100).toFixed(1)}px`;
+  }
+
   function startCbt(testConfig) {
     if (!testConfig || !testConfig.questions || !testConfig.questions.length) return;
     stopCbtTimer();
@@ -1252,9 +1276,12 @@
     state.cbt.statuses[0] = 'not_answered';
 
     setScreen('cbt');
+    setCbtPaused(false);
+    applyCbtFontScale();
     renderCbtChrome();
     renderCbtQuestion();
     renderCbtPalette();
+    updateCbtProgressBar();
     startCbtTimer();
   }
 
@@ -1305,7 +1332,7 @@
       dom.cbtSectionsBar.innerHTML = cbt.sections.map((sec) => {
         const curSec = cbt.questions[cbt.currentIdx]?.sectionName;
         return `
-          <button type="button" class="tb-sec-pill ${sec.name === curSec ? 'is-active' : ''}" data-secstart="${sec.startIdx}">
+          <button type="button" class="tb-sec-pill ${sec.name === curSec ? 'is-active active' : ''}" data-secstart="${sec.startIdx}">
             ${escapeHtml(sec.name)} (${sec.count})
           </button>
         `;
@@ -1336,6 +1363,13 @@
     if (dom.cbtQuestionText) dom.cbtQuestionText.textContent = q.question;
     if (dom.paletteSectionName) dom.paletteSectionName.textContent = q.sectionName || 'Section';
 
+    if (dom.cbtQuestionArea) {
+      dom.cbtQuestionArea.classList.remove('is-q-animating');
+      void dom.cbtQuestionArea.offsetWidth;
+      dom.cbtQuestionArea.classList.add('is-q-animating');
+      dom.cbtQuestionArea.scrollTop = 0;
+    }
+
     if (dom.prevQuestionBtn) {
       dom.prevQuestionBtn.disabled = idx === 0;
     }
@@ -1343,7 +1377,7 @@
     if (dom.cbtOptionsContainer) {
       const picked = cbt.answers[idx];
       dom.cbtOptionsContainer.innerHTML = (q.options || []).map((opt, oi) => `
-        <label class="tb-cbt-choice ${picked === oi ? 'is-selected' : ''}">
+        <label class="tb-cbt-choice ${picked === oi ? 'is-selected selected' : ''}">
           <input type="radio" name="cbtOpt" value="${oi}" ${picked === oi ? 'checked' : ''} />
           <span class="tb-choice-letter">${letters[oi]}</span>
           <span class="tb-choice-text">${escapeHtml(opt)}</span>
@@ -1354,8 +1388,11 @@
         input.addEventListener('change', () => {
           cbt.answers[idx] = Number(input.value);
           dom.cbtOptionsContainer.querySelectorAll('.tb-cbt-choice').forEach((lbl, i) => {
-            lbl.classList.toggle('is-selected', i === cbt.answers[idx]);
+            const on = i === cbt.answers[idx];
+            lbl.classList.toggle('is-selected', on);
+            lbl.classList.toggle('selected', on);
           });
+          updateCbtProgressBar();
         });
       });
     }
@@ -1363,9 +1400,12 @@
     if (dom.cbtSectionsBar) {
       const curSec = q.sectionName;
       dom.cbtSectionsBar.querySelectorAll('.tb-sec-pill').forEach((pill) => {
-        pill.classList.toggle('is-active', pill.textContent.trim().startsWith(curSec));
+        const active = pill.textContent.trim().startsWith(`${curSec} (`);
+        pill.classList.toggle('is-active', active);
+        pill.classList.toggle('active', active);
       });
     }
+    updateCbtProgressBar();
   }
 
   function renderCbtPalette() {
@@ -1410,7 +1450,13 @@
           closeMobilePalette();
         });
       });
+
+      const curTile = dom.cbtPaletteGrid.querySelector('.is-current');
+      if (curTile && typeof curTile.scrollIntoView === 'function') {
+        curTile.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+      }
     }
+    updateCbtProgressBar();
   }
 
   function jumpToQuestion(nextIdx) {
@@ -1727,13 +1773,16 @@
     setVisible(dom.resSolPanel, state.resultTab === 'sol');
 
     const pct = res.maxScore > 0 ? Math.max(0, Math.round((res.score / res.maxScore) * 100)) : 0;
+    const estPercentile = (res.attempted === 0 || res.score <= 0)
+      ? '0.0'
+      : Math.min(99.9, Math.max(12.0, Number((22 + pct * 0.72 + res.accuracy * 0.06).toFixed(1)))).toFixed(1);
 
     if (dom.resScoreCards) {
       dom.resScoreCards.innerHTML = `
         <div class="tb-ana-tile tone-cyan">
           <span>Your Score</span>
           <strong>${res.score} / ${res.maxScore}</strong>
-          <small>${pct}% Normalized Score</small>
+          <small>${pct}% Score &bull; ~${estPercentile}%ile Est.</small>
         </div>
         <div class="tb-ana-tile tone-green">
           <span>Accuracy</span>
@@ -1956,6 +2005,7 @@
       'seriesPanel', 'wsTypeFilterBar', 'mockTestGrid', 'explorerPanel', 'explorerSubjectPills',
       'explorerCountLabel', 'revealAllSolBtn', 'pyqExplorerList',
       'cbtExitBtn', 'cbtExamBadge', 'cbtTestTitle', 'cbtTimerBox', 'cbtTimerDisplay',
+      'cbtFontDecBtn', 'cbtFontIncBtn', 'cbtProgressFill', 'cbtPauseOverlay', 'cbtResumeBtn',
       'cbtPauseBtn', 'mobilePaletteBtn', 'cbtSectionsBar', 'cbtQNumber', 'cbtQTotal',
       'cbtPerQTimer', 'cbtQMarks', 'cbtQSubject', 'cbtQPost', 'cbtQuestionArea',
       'cbtQuestionText', 'cbtOptionsContainer', 'markReviewBtn', 'clearResponseBtn',
@@ -2094,8 +2144,23 @@
     if (dom.cbtPauseBtn) {
       dom.cbtPauseBtn.addEventListener('click', () => {
         if (!state.cbt) return;
-        state.cbt.paused = !state.cbt.paused;
-        dom.cbtPauseBtn.textContent = state.cbt.paused ? 'Resume' : 'Pause';
+        setCbtPaused(!state.cbt.paused);
+      });
+    }
+    if (dom.cbtResumeBtn) {
+      dom.cbtResumeBtn.addEventListener('click', () => setCbtPaused(false));
+    }
+
+    if (dom.cbtFontDecBtn) {
+      dom.cbtFontDecBtn.addEventListener('click', () => {
+        state.fontScale = Math.max(85, (state.fontScale || 100) - 10);
+        applyCbtFontScale();
+      });
+    }
+    if (dom.cbtFontIncBtn) {
+      dom.cbtFontIncBtn.addEventListener('click', () => {
+        state.fontScale = Math.min(130, (state.fontScale || 100) + 10);
+        applyCbtFontScale();
       });
     }
 
@@ -2158,6 +2223,44 @@
       if (e.key === 'Escape') {
         closeModal();
         closeMobilePalette();
+        return;
+      }
+
+      if (state.screen !== 'cbt' || !state.cbt || state.cbt.paused) return;
+      const modalOpen = dom.modalBackdrop && !dom.modalBackdrop.classList.contains('hidden');
+      if (modalOpen) return;
+      const tag = (e.target && e.target.tagName) || '';
+      if (tag === 'INPUT' && e.target.type !== 'radio') return;
+      if (tag === 'TEXTAREA' || tag === 'SELECT') return;
+
+      if (e.key >= '1' && e.key <= '4') {
+        const optIdx = Number(e.key) - 1;
+        const idx = state.cbt.currentIdx;
+        const opts = state.cbt.questions[idx]?.options || [];
+        if (optIdx < opts.length && dom.cbtOptionsContainer) {
+          e.preventDefault();
+          state.cbt.answers[idx] = optIdx;
+          const radios = dom.cbtOptionsContainer.querySelectorAll('input[name="cbtOpt"]');
+          if (radios[optIdx]) radios[optIdx].checked = true;
+          dom.cbtOptionsContainer.querySelectorAll('.tb-cbt-choice').forEach((lbl, i) => {
+            const on = i === optIdx;
+            lbl.classList.toggle('is-selected', on);
+            lbl.classList.toggle('selected', on);
+          });
+          updateCbtProgressBar();
+        }
+      } else if (e.key === 'ArrowRight') {
+        e.preventDefault();
+        cbtSaveAndNext();
+      } else if (e.key === 'ArrowLeft') {
+        e.preventDefault();
+        cbtPrevQuestion();
+      } else if (e.key === 'm' || e.key === 'M') {
+        e.preventDefault();
+        cbtMarkReviewNext();
+      } else if (e.key === 'c' || e.key === 'C') {
+        e.preventDefault();
+        cbtClearResponse();
       }
     });
   }

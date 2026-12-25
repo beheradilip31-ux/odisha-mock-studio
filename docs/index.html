@@ -239,6 +239,10 @@
         </div>
       </div>
       <div class="tb-cbt-hright">
+        <div class="tb-cbt-zoom" role="group" aria-label="Text Size">
+          <button type="button" class="tb-btn-outline-sm tb-zoom-btn" id="cbtFontDecBtn" title="Decrease font size">A-</button>
+          <button type="button" class="tb-btn-outline-sm tb-zoom-btn" id="cbtFontIncBtn" title="Increase font size">A+</button>
+        </div>
         <div class="tb-cbt-clock-wrap" id="cbtTimerBox">
           <span class="tb-clock-label">Time Left</span>
           <span class="tb-clock-digits" id="cbtTimerDisplay">00:30:00</span>
@@ -255,8 +259,12 @@
           <div class="tb-sec-list" id="cbtSectionsBar"></div>
         </div>
 
+        <div class="tb-cbt-progress-track" aria-hidden="true">
+          <div class="tb-cbt-progress-fill" id="cbtProgressFill" style="width: 0%;"></div>
+        </div>
+
         <div class="tb-cbt-qbar">
-          <div class="tb-cbt-qnum">Question No. <strong id="cbtQNumber">1</strong> <span id="cbtQTotal">/ 30</span></div>
+          <div class="tb-cbt-qnum">Question No. <strong id="cbtQNumber">1</strong> / <span id="cbtQTotal">100</span></div>
           <div class="tb-cbt-qmeta-right">
             <span class="tb-qtime-pill" id="cbtPerQTimer">&#9201; 00:00</span>
             <span class="tb-qmarks-pill" id="cbtQMarks">Marks: +1 | -0.25</span>
@@ -265,9 +273,20 @@
           </div>
         </div>
 
-        <div class="tb-cbt-scroll" id="cbtQuestionArea">
-          <div class="tb-cbt-stem" id="cbtQuestionText"></div>
-          <div class="tb-cbt-opts" id="cbtOptionsContainer" role="radiogroup" aria-label="Question Options"></div>
+        <div class="tb-cbt-stage">
+          <div class="tb-cbt-scroll" id="cbtQuestionArea">
+            <div class="tb-cbt-stem" id="cbtQuestionText"></div>
+            <div class="tb-cbt-opts" id="cbtOptionsContainer" role="radiogroup" aria-label="Question Options"></div>
+          </div>
+
+          <div class="tb-cbt-pause-overlay hidden" id="cbtPauseOverlay" role="dialog" aria-label="Test Paused">
+            <div class="tb-pause-card">
+              <div class="tb-pause-ico">&#9208;</div>
+              <h3>Mock Test Paused</h3>
+              <p>Timer is stopped and active questions are hidden just like official Testbook mode.</p>
+              <button type="button" class="tb-btn-cyan-solid" id="cbtResumeBtn">Resume Mock Test</button>
+            </div>
+          </div>
         </div>
 
         <div class="tb-cbt-actionbar">
