@@ -1,0 +1,185 @@
+{
+  "timezone": "Asia/Kolkata",
+  "schedule": "Daily 06:00 AM IST",
+  "latestDate": "2026-12-25",
+  "drops": [
+    {
+      "date": "2026-12-25",
+      "displayDate": "25 Dec 2026",
+      "publishedAtUtc": "2026-12-25T11:15:58.051Z",
+      "addedQuestionCount": 10,
+      "tracks": {
+        "opsc": {
+          "focusSubject": "Science & Tech",
+          "newQuestionIds": [
+            "opsc-daily-20261225-251",
+            "opsc-daily-20261225-252"
+          ],
+          "tests": [
+            {
+              "idSuffix": "daily-full-2026-12-25",
+              "title": "OPSC OCS: Daily Live Full Mock (25 Dec 2026)",
+              "subType": "Daily Full Mock",
+              "totalCount": 100,
+              "minutes": 120,
+              "marks": 200
+            },
+            {
+              "idSuffix": "daily-marathon-2026-12-25",
+              "title": "OPSC OCS: Daily Speed Marathon (25 Dec 2026)",
+              "subType": "Daily Speed Marathon",
+              "totalCount": 50,
+              "minutes": 45,
+              "marks": 50
+            },
+            {
+              "idSuffix": "daily-sectional-2026-12-25",
+              "title": "OPSC OCS: Daily Sectional — Science & Tech (25 Dec 2026)",
+              "subType": "Daily Focus Sectional",
+              "focusSubject": "Science & Tech",
+              "totalCount": 25,
+              "minutes": 25,
+              "marks": 25
+            }
+          ]
+        },
+        "aso": {
+          "focusSubject": "Odia Language",
+          "newQuestionIds": [
+            "aso-daily-20261225-251",
+            "aso-daily-20261225-252"
+          ],
+          "tests": [
+            {
+              "idSuffix": "daily-full-2026-12-25",
+              "title": "OPSC ASO: Daily Live Full Mock (25 Dec 2026)",
+              "subType": "Daily Full Mock",
+              "totalCount": 100,
+              "minutes": 90,
+              "marks": 100
+            },
+            {
+              "idSuffix": "daily-marathon-2026-12-25",
+              "title": "OPSC ASO: Daily Speed Marathon (25 Dec 2026)",
+              "subType": "Daily Speed Marathon",
+              "totalCount": 50,
+              "minutes": 45,
+              "marks": 50
+            },
+            {
+              "idSuffix": "daily-sectional-2026-12-25",
+              "title": "OPSC ASO: Daily Sectional — Odia Language (25 Dec 2026)",
+              "subType": "Daily Focus Sectional",
+              "focusSubject": "Odia Language",
+              "totalCount": 25,
+              "minutes": 25,
+              "marks": 25
+            }
+          ]
+        },
+        "ossc_cgl": {
+          "focusSubject": "Data Interpretation",
+          "newQuestionIds": [
+            "ossc_cgl-daily-20261225-301",
+            "ossc_cgl-daily-20261225-302"
+          ],
+          "tests": [
+            {
+              "idSuffix": "daily-full-2026-12-25",
+              "title": "OSSC CGL: Daily Live Full Mock (25 Dec 2026)",
+              "subType": "Daily Full Mock",
+              "totalCount": 150,
+              "minutes": 150,
+              "marks": 150
+            },
+            {
+              "idSuffix": "daily-marathon-2026-12-25",
+              "title": "OSSC CGL: Daily Speed Marathon (25 Dec 2026)",
+              "subType": "Daily Speed Marathon",
+              "totalCount": 50,
+              "minutes": 45,
+              "marks": 50
+            },
+            {
+              "idSuffix": "daily-sectional-2026-12-25",
+              "title": "OSSC CGL: Daily Sectional — Data Interpretation (25 Dec 2026)",
+              "subType": "Daily Focus Sectional",
+              "focusSubject": "Data Interpretation",
+              "totalCount": 25,
+              "minutes": 25,
+              "marks": 25
+            }
+          ]
+        },
+        "ossc_other": {
+          "focusSubject": "OSSC CHSL GK",
+          "newQuestionIds": [
+            "ossc_other-daily-20261225-226",
+            "ossc_other-daily-20261225-227"
+          ],
+          "tests": [
+            {
+              "idSuffix": "daily-full-2026-12-25",
+              "title": "Other OSSC: Daily Live Full Mock (25 Dec 2026)",
+              "subType": "Daily Full Mock",
+              "totalCount": 100,
+              "minutes": 90,
+              "marks": 100
+            },
+            {
+              "idSuffix": "daily-marathon-2026-12-25",
+              "title": "Other OSSC: Daily Speed Marathon (25 Dec 2026)",
+              "subType": "Daily Speed Marathon",
+              "totalCount": 50,
+              "minutes": 45,
+              "marks": 50
+            },
+            {
+              "idSuffix": "daily-sectional-2026-12-25",
+              "title": "Other OSSC: Daily Sectional — OSSC CHSL GK (25 Dec 2026)",
+              "subType": "Daily Focus Sectional",
+              "focusSubject": "OSSC CHSL GK",
+              "totalCount": 25,
+              "minutes": 25,
+              "marks": 25
+            }
+          ]
+        },
+        "osssc": {
+          "focusSubject": "Odia Grammar",
+          "newQuestionIds": [
+            "osssc-daily-20261225-226",
+            "osssc-daily-20261225-227"
+          ],
+          "tests": [
+            {
+              "idSuffix": "daily-full-2026-12-25",
+              "title": "OSSSC Exams: Daily Live Full Mock (25 Dec 2026)",
+              "subType": "Daily Full Mock",
+              "totalCount": 100,
+              "minutes": 90,
+              "marks": 100
+            },
+            {
+              "idSuffix": "daily-marathon-2026-12-25",
+              "title": "OSSSC Exams: Daily Speed Marathon (25 Dec 2026)",
+              "subType": "Daily Speed Marathon",
+              "totalCount": 50,
+              "minutes": 45,
+              "marks": 50
+            },
+            {
+              "idSuffix": "daily-sectional-2026-12-25",
+              "title": "OSSSC Exams: Daily Sectional — Odia Grammar (25 Dec 2026)",
+              "subType": "Daily Focus Sectional",
+              "focusSubject": "Odia Grammar",
+              "totalCount": 25,
+              "minutes": 25,
+              "marks": 25
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

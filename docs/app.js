@@ -750,7 +750,166 @@
       }
     });
 
-    return tests;
+    // 10. Expand Official Full-Length Mocks up to 20 sets per exam track
+    const fnvHash = (str) => {
+      let h = 2166136261;
+      for (let i = 0; i < str.length; i += 1) {
+        h ^= str.charCodeAt(i);
+        h = Math.imul(h, 16777619);
+      }
+      return h >>> 0;
+    };
+
+    const targetFullCount = Math.min(qs.length, exam.officialFullCount || (exam.id === 'ossc_cgl' ? 150 : 100));
+    const existingFullCount = tests.filter((t) => t.category === 'full').length;
+    for (let fm = existingFullCount + 1; fm <= 20; fm += 1) {
+      const fmNum = String(fm).padStart(2, '0');
+      const fmQs = buildInterleavedQuestions(seededShuffle(qs, fnvHash(`${exam.id}:full-mock-${fm}`))).slice(0, targetFullCount);
+      tests.push({
+        id: `${exam.id}-full-official-${fm}`,
+        examId: exam.id,
+        category: 'full',
+        catTag: 'FULL MOCK',
+        badgeLabel: `${style.short} Full ${fmNum}`,
+        typeLabel: `OFFICIAL FULL MOCK • SET ${fmNum} OF 20`,
+        title: `${exam.shortLabel} Official Full-Length Mock Test ${fmNum} (${fmQs.length} Qs)`,
+        durationMinutes: exam.durationMinutes || 120,
+        marking,
+        syllabus: `Complete Official Pattern Full Syllabus Paper Simulation — Set ${fmNum}`,
+        questions: fmQs,
+        featured: false
+      });
+    }
+
+    // Reorder full mocks nicely right after cadre/featured or keep existing full mocks grouped 01..20
+    const nonFullTests = tests.filter((t) => t.category !== 'full');
+    const allFullTests = tests.filter((t) => t.category === 'full');
+
+    // 11. Build Daily Drops (Daily Full Mock + Daily Speed Marathon + Daily Focus Sectional) from daily-drops.json + live IST fallback
+    const getIstIsoDate = () => {
+      try {
+        return new Intl.DateTimeFormat('en-CA', {
+          timeZone: 'Asia/Kolkata',
+          year: 'numeric',
+          month: '2-digit',
+          day: '2-digit'
+        }).format(new Date());
+      } catch (_) {
+        const d = new Date(Date.now() + 19800000);
+        return d.toISOString().slice(0, 10);
+      }
+    };
+
+    const formatIstShort = (iso) => {
+      try {
+        const [yy, mm, dd] = iso.split('-').map(Number);
+        return new Intl.DateTimeFormat('en-IN', {
+          timeZone: 'UTC',
+          day: '2-digit',
+          month: 'short',
+          year: 'numeric'
+        }).format(new Date(Date.UTC(yy, mm - 1, dd)));
+      } catch (_) {
+        return iso;
+      }
+    };
+
+    const buildPrioritizedSet = (priorityIds, pool, count, seedStr, preferredSubject) => {
+      const idSet = new Set(priorityIds || []);
+      const front = qs.filter((q) => idSet.has(q.id));
+      let rest = pool.filter((q) => !idSet.has(q.id));
+      rest = buildInterleavedQuestions(seededShuffle(rest, fnvHash(seedStr)));
+      let combined = [...front, ...rest];
+      if (preferredSubject && combined.length < count) {
+        const used = new Set(combined.map((q) => q.id));
+        const extra = buildInterleavedQuestions(seededShuffle(qs.filter((q) => !used.has(q.id)), fnvHash(`${seedStr}:pad`)));
+        combined = [...combined, ...extra];
+      }
+      return combined.slice(0, Math.min(count, qs.length));
+    };
+
+    const dailyTests = [];
+    const dropsArr = (state.dailyDrops && Array.isArray(state.dailyDrops.drops) ? state.dailyDrops.drops : []).slice(0, 7);
+    const todayIst = getIstIsoDate();
+    const seenDates = new Set(dropsArr.map((d) => d.date));
+    const anchorDate = dropsArr.length ? dropsArr[dropsArr.length - 1].date : todayIst;
+
+    // Auto-roll forward fresh daily mocks (Daily Full + Daily Marathon + Daily Sectional) every new IST day >= launch date
+    const makeRollingDateIso = (baseIso, deltaDays) => {
+      const [yy, mm, dd] = baseIso.split('-').map(Number);
+      const dt = new Date(Date.UTC(yy, mm - 1, dd + deltaDays));
+      return dt.toISOString().slice(0, 10);
+    };
+    for (let offset = 0; offset < 5; offset += 1) {
+      const dIso = makeRollingDateIso(todayIst, -offset);
+      if (dIso < anchorDate || seenDates.has(dIso)) continue;
+      seenDates.add(dIso);
+      const subCounts = {};
+      qs.forEach((q) => { subCounts[q.subject] = (subCounts[q.subject] || 0) + 1; });
+      const richSubs = Object.keys(subCounts).filter((s) => subCounts[s] >= 15);
+      const subPool = richSubs.length ? richSubs : Object.keys(subCounts);
+      const [yy, mm, dd] = dIso.split('-').map(Number);
+      const epochDay = Math.floor(Date.UTC(yy, mm - 1, dd) / 86400000);
+      const focusSubject = subPool[epochDay % Math.max(1, subPool.length)] || 'General Studies';
+      dropsArr.push({
+        date: dIso,
+        displayDate: formatIstShort(dIso),
+        synthesized: true,
+        tracks: {
+          [exam.id]: {
+            focusSubject,
+            newQuestionIds: [],
+            tests: [
+              { idSuffix: `daily-full-${dIso}`, title: `${exam.shortLabel}: Daily Live Full Mock (${formatIstShort(dIso)})`, subType: 'Daily Full Mock', totalCount: targetFullCount, minutes: exam.durationMinutes || 120 },
+              { idSuffix: `daily-marathon-${dIso}`, title: `${exam.shortLabel}: Daily Speed Marathon (${formatIstShort(dIso)})`, subType: 'Daily Speed Marathon', totalCount: 50, minutes: 45 },
+              { idSuffix: `daily-sectional-${dIso}`, title: `${exam.shortLabel}: Daily Sectional — ${focusSubject} (${formatIstShort(dIso)})`, subType: 'Daily Focus Sectional', focusSubject, totalCount: 25, minutes: 25 }
+            ]
+          }
+        }
+      });
+    }
+    dropsArr.sort((a, b) => String(b.date).localeCompare(String(a.date)));
+    const visibleDrops = dropsArr.slice(0, 5);
+
+    visibleDrops.forEach((drop, dropIdx) => {
+      const tr = drop.tracks && drop.tracks[exam.id];
+      if (!tr || !Array.isArray(tr.tests)) return;
+      const isToday = drop.date === todayIst || dropIdx === 0;
+      const dateLabel = drop.displayDate || formatIstShort(drop.date);
+
+      tr.tests.forEach((td, tIdx) => {
+        const isSectional = Boolean(td.focusSubject);
+        const subjectPool = isSectional
+          ? qs.filter((q) => (q.subject || '').toLowerCase() === td.focusSubject.toLowerCase())
+          : qs;
+        const dQs = buildPrioritizedSet(
+          tr.newQuestionIds,
+          subjectPool.length ? subjectPool : qs,
+          td.totalCount || 25,
+          `${exam.id}:${drop.date}:${td.subType}:${tIdx}`,
+          td.focusSubject
+        );
+
+        dailyTests.push({
+          id: `${exam.id}-${td.idSuffix || `daily-${drop.date}-${tIdx}`}`,
+          examId: exam.id,
+          category: 'daily',
+          catTag: isToday ? 'DAILY NEW' : `ARCHIVE ${dateLabel.slice(0, 6).toUpperCase()}`,
+          badgeLabel: `${style.short} Daily`,
+          typeLabel: `${(td.subType || 'DAILY MOCK').toUpperCase()} • ${dateLabel}`,
+          title: td.title,
+          durationMinutes: td.minutes || 30,
+          marking,
+          syllabus: isToday
+            ? `Today's Fresh Daily Auto-Drop (${dateLabel}) — Includes Newly Added Verified Questions`
+            : `Daily Drop Archive (${dateLabel}) — ${td.subType}`,
+          questions: dQs,
+          featured: isToday && tIdx === 0
+        });
+      });
+    });
+
+    return [...dailyTests, ...allFullTests, ...nonFullTests];
   }
 
   function renderWorkspace() {
@@ -847,6 +1006,7 @@
 
     const counts = {
       all: tests.length,
+      daily: tests.filter((t) => t.category === 'daily').length,
       full: tests.filter((t) => t.category === 'full').length,
       marathon: tests.filter((t) => t.category === 'marathon').length,
       cadre: tests.filter((t) => t.category === 'cadre').length,
@@ -855,6 +1015,7 @@
 
     const filterTabs = [
       { key: 'all', label: 'All Tests', count: counts.all },
+      { key: 'daily', label: 'Daily New', count: counts.daily },
       { key: 'full', label: 'Full Mocks', count: counts.full },
       { key: 'marathon', label: 'Marathons & Shifts', count: counts.marathon },
       ...(counts.cadre > 0 ? [{ key: 'cadre', label: 'Cadre Wise', count: counts.cadre }] : []),
@@ -898,7 +1059,8 @@
 
     if (state.wsTypeFilter !== 'all') {
       const groupNames = {
-        full: { title: 'Official Full-Length Mock Tests', sub: 'Exact exam blueprint timing & full syllabus papers' },
+        daily: { title: "Daily Auto Mocks (Full, Marathon & Sectional)", sub: 'Fresh Full Mock, Speed Marathon & Subject Sectional updated daily (IST)' },
+        full: { title: 'Official Full-Length Mock Tests (20 Sets)', sub: 'Exact exam blueprint timing & full syllabus papers 01 to 20' },
         marathon: { title: 'Marathon & Shift Special Tests', sub: 'Multi-subject combo marathons & balanced 30Q/50Q sets' },
         cadre: { title: 'Separated Cadre-Wise Mock Sets', sub: 'Dedicated post-specific mock papers' },
         sectional: { title: 'Subject-Wise Sectional Tests', sub: 'Single-subject timed practice modules' }
@@ -921,7 +1083,7 @@
       const consumedIds = new Set();
 
       if (hasTargetFocus) {
-        const focusedTests = visibleTests.filter((t) => t.featured);
+        const focusedTests = visibleTests.filter((t) => t.featured && t.category !== 'daily');
         if (focusedTests.length) {
           focusedTests.forEach((t) => consumedIds.add(t.id));
           groups.push({
@@ -935,7 +1097,8 @@
       }
 
       const defs = [
-        { key: 'full', title: 'Full-Length Official Mock Tests', sub: 'Full paper pattern & timer simulation' },
+        { key: 'daily', title: "Today’s Daily Drops (Full, Marathon & Sectional)", sub: 'Fresh daily full mock, marathon & subject sectional added daily (IST)' },
+        { key: 'full', title: 'Full-Length Official Mock Tests', sub: '20 Complete official paper simulation sets (01–20)' },
         { key: 'cadre', title: 'Cadre-Wise Separated Mocks', sub: 'Dedicated paper per notification post' },
         { key: 'marathon', title: 'Marathons & Shift Archives', sub: 'Multi-subject mega marathons & PYQ shift papers' },
         { key: 'sectional', title: 'Subject-Wise Sectional Tests', sub: 'Targeted single-subject drills' }
@@ -2004,20 +2167,54 @@
     loadAttempts();
     bindEvents();
 
-    try {
-      const isStaticHost = /github\.io$|vercel\.app$|netlify\.app$|pages\.dev$/i.test(window.location.hostname);
-      const primaryUrl = isStaticHost ? './data/pyq-bank.json' : '/api/exams';
-      let resp = await fetch(primaryUrl);
+    const isStaticHost = /github\.io$|vercel\.app$|netlify\.app$|pages\.dev$/i.test(window.location.hostname);
+
+    async function fetchJsonWithFallback(apiUrl, staticUrl) {
+      const primary = isStaticHost ? staticUrl : apiUrl;
+      let resp = await fetch(primary);
       const ct = (resp.headers.get('content-type') || '').toLowerCase();
-      if ((!resp.ok || !ct.includes('json')) && primaryUrl !== './data/pyq-bank.json') {
-        resp = await fetch('./data/pyq-bank.json');
+      if ((!resp.ok || !ct.includes('json')) && primary !== staticUrl) {
+        resp = await fetch(staticUrl);
       }
       if (!resp.ok) throw new Error('HTTP ' + resp.status);
-      const data = await resp.json();
-      state.exams = Array.isArray(data.exams) ? data.exams : [];
+      return resp.json();
+    }
+
+    try {
+      const [bankRes, dropsRes] = await Promise.allSettled([
+        fetchJsonWithFallback('/api/exams', './data/pyq-bank.json'),
+        fetchJsonWithFallback('/api/daily-drops', './data/daily-drops.json')
+      ]);
+
+      if (bankRes.status === 'fulfilled' && bankRes.value) {
+        state.exams = Array.isArray(bankRes.value.exams) ? bankRes.value.exams : [];
+      } else {
+        throw (bankRes.reason || new Error('Failed to load exams'));
+      }
+
+      if (dropsRes.status === 'fulfilled' && dropsRes.value && Array.isArray(dropsRes.value.drops)) {
+        state.dailyDrops = dropsRes.value;
+      } else {
+        state.dailyDrops = { drops: [] };
+      }
+
+      // Dynamically reflect expanded 20 Full Mocks + Daily Drops across home cards
+      if (Array.isArray(POPULAR_TILES)) {
+        POPULAR_TILES.forEach((tile) => {
+          if (typeof tile.sub === 'string') {
+            tile.sub = tile.sub
+              .replace(/\b6\s+Full\s+Mocks?\b/gi, '20 Full Mocks + Daily')
+              .replace(/\b30\+\s+Tests\b/gi, '45+ Tests');
+          }
+          if (typeof tile.badge === 'string') {
+            tile.badge = tile.badge.replace(/\b6\s+Full\b/gi, '20 Full');
+          }
+        });
+      }
     } catch (err) {
       console.error('Failed to load exams API:', err);
       state.exams = [];
+      state.dailyDrops = { drops: [] };
     }
 
     renderPopularExams();

@@ -1141,6 +1141,12 @@ body {
   color: #b45309;
 }
 
+.tb-cat-badge.cat-daily {
+  background: #ffe4e6;
+  color: #be123c;
+  border: 1px solid #fecdd3;
+}
+
 .tb-test-row.is-highlighted {
   border-color: var(--tb-cyan);
   background: linear-gradient(90deg, #f0fcff 0%, #ffffff 35%);

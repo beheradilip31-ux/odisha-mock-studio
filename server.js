@@ -5,6 +5,7 @@ const path = require("path");
 const PORT = Number(process.env.PORT) || 4345;
 const PUBLIC_DIR = path.join(__dirname, "public");
 const DATA_FILE = path.join(__dirname, "data", "pyq-bank.json");
+const DROPS_FILE = path.join(__dirname, "data", "daily-drops.json");
 
 const MIME_TYPES = {
   ".html": "text/html; charset=utf-8",
@@ -16,12 +17,15 @@ const MIME_TYPES = {
   ".ico": "image/x-icon"
 };
 
-let pyqBankCache = null;
 function loadBank() {
-  if (!pyqBankCache) {
-    pyqBankCache = JSON.parse(fs.readFileSync(DATA_FILE, "utf8"));
+  return JSON.parse(fs.readFileSync(DATA_FILE, "utf8"));
+}
+
+function loadDrops() {
+  if (!fs.existsSync(DROPS_FILE)) {
+    return { timezone: "Asia/Kolkata", latestDate: null, drops: [] };
   }
-  return pyqBankCache;
+  return JSON.parse(fs.readFileSync(DROPS_FILE, "utf8"));
 }
 
 const server = http.createServer((req, res) => {
@@ -29,21 +33,30 @@ const server = http.createServer((req, res) => {
 
   if (urlPath === "/api/health") {
     const bank = loadBank();
+    const drops = loadDrops();
     res.writeHead(200, { "Content-Type": "application/json; charset=utf-8" });
     res.end(
       JSON.stringify({
         ok: true,
         examsCount: bank.exams.length,
-        totalQuestions: bank.exams.reduce((acc, ex) => acc + ex.questions.length, 0)
+        totalQuestions: bank.exams.reduce((acc, ex) => acc + ex.questions.length, 0),
+        latestDropDate: drops.latestDate || null
       })
     );
     return;
   }
 
-  if (urlPath === "/api/exams") {
+  if (urlPath === "/api/exams" || urlPath === "/data/pyq-bank.json") {
     const bank = loadBank();
     res.writeHead(200, { "Content-Type": "application/json; charset=utf-8" });
     res.end(JSON.stringify(bank));
+    return;
+  }
+
+  if (urlPath === "/api/daily-drops" || urlPath === "/data/daily-drops.json") {
+    const drops = loadDrops();
+    res.writeHead(200, { "Content-Type": "application/json; charset=utf-8" });
+    res.end(JSON.stringify(drops));
     return;
   }
 
