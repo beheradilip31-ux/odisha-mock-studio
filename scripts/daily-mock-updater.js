@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Daily Mock Drop & Question Bank Updater for Odisha Mock Studio.
+ * Daily Mock Drop & Question Bank Updater for Odisha Mock.
  * - Resolves current date in IST (Asia/Kolkata) or via --date=YYYY-MM-DD.
  * - Appends unique daily MCQs (zero stem duplication) into data/pyq-bank.json.
  * - Publishes daily Full Mock, Daily Marathon, and Daily Focus Sectional drops in data/daily-drops.json.

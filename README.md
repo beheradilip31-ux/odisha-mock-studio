@@ -1,6 +1,6 @@
-# Odisha Mock Test Studio (TestStudio Odisha)
+# Odisha Mock
 
-Testbook-style Computer-Based Test (CBT) mock portal with strictly separated Odisha exam tracks and 550 unique questions:
+Odisha Mock Computer-Based Test (CBT) mock portal with strictly separated Odisha exam tracks, 20 official full mocks per track, daily mock drops, and 1,260+ unique verified questions:
 
 - **OPSC (OCS / OAS)**: 100 Qs (`120` mins, `+2.00 / -0.66`)
 - **OPSC ASO**: 100 Qs (`90` mins, `+1.00 / -0.25`)

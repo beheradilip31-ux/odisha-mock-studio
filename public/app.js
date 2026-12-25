@@ -1842,7 +1842,7 @@
     if (!state.attempts.length) {
       openModal(
         'Saved Test Attempts',
-        `<p>No completed tests yet. Start any Odisha Free PYQ Mock Test to see your Testbook scorecard and detailed question analytics here.</p>`,
+        `<p>No completed tests yet. Start any Odisha Mock test to see your detailed scorecard and post-submit question analytics here.</p>`,
         `<button type="button" class="tb-btn-cyan-sm" id="histStartBtn">Browse Exams</button>`
       );
       const b = $('histStartBtn');

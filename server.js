@@ -111,6 +111,6 @@ const server = http.createServer((req, res) => {
 server.listen(PORT, "0.0.0.0", () => {
   const bank = loadBank();
   console.log(
-    `Odisha Mock Test Studio running at http://localhost:${PORT} (${bank.exams.length} separated exams, ${bank.exams.reduce((a, b) => a + b.questions.length, 0)} verified PYQs)`
+    `Odisha Mock running at http://localhost:${PORT} (${bank.exams.length} separated exams, ${bank.exams.reduce((a, b) => a + b.questions.length, 0)} verified PYQs)`
   );
 });
