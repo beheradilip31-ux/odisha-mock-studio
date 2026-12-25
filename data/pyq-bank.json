@@ -2,7 +2,7 @@
   "meta": {
     "title": "Odisha Exam PYQ Mock Studio",
     "subtitle": "Separated Mock Tests for OPSC OCS, OPSC ASO, OSSC CGL, Other OSSC & OSSSC Exams",
-    "totalQuestions": 550,
+    "totalQuestions": 1000,
     "verifiedFromSearch": true,
     "lastUpdated": "2026-12-25"
   },
@@ -27,10 +27,10 @@
       "accentHue": "saffron",
       "syllabusTags": [
         "OPSC OCS Prelims 100Q",
-        "Current Affairs & Schemes",
-        "Environment & Disaster",
-        "Polity & Economy",
-        "Odisha Heritage"
+        "6 Full Mocks",
+        "Current Affairs 35Q",
+        "Polity 35Q",
+        "History & Geo 60Q"
       ],
       "questions": [
         {
@@ -2057,6 +2057,981 @@
           "answerIndex": 2,
           "explanation": "Quo Warranto (\"by what authority\") prevents illegal usurpation of a public office.",
           "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-136",
+          "examTag": "OPSC OCS Prelims GS-I",
+          "subject": "Polity",
+          "question": "Under which Article of the Indian Constitution can Parliament legislate on a matter in the State List in the national interest if the Rajya Sabha passes a resolution by two-thirds majority?",
+          "options": [
+            "Article 248",
+            "Article 249",
+            "Article 252",
+            "Article 256"
+          ],
+          "answerIndex": 1,
+          "explanation": "Article 249 empowers Parliament to legislate on State List subjects for up to one year at a time following a Rajya Sabha resolution supported by not less than 2/3rds of members present and voting.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-137",
+          "examTag": "OPSC OAS GS-I",
+          "subject": "Polity",
+          "question": "Who acts as the Chairman of the Public Accounts Committee (PAC) of the Indian Parliament by established constitutional convention since 1967?",
+          "options": [
+            "Finance Minister",
+            "A Senior Member from the Opposition in Lok Sabha",
+            "Speaker of Lok Sabha",
+            "Comptroller and Auditor General"
+          ],
+          "answerIndex": 1,
+          "explanation": "Since 1967–68, the Speaker appoints a member from the Opposition party as Chairman of the 22-member Public Accounts Committee.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-138",
+          "examTag": "OPSC OCS Prelims GS-I",
+          "subject": "Polity",
+          "question": "Which Amendment reduced the voting age for Lok Sabha and State Assembly elections from 21 years to 18 years?",
+          "options": [
+            "42nd Amendment Act, 1976",
+            "61st Amendment Act, 1988",
+            "69th Amendment Act, 1991",
+            "73rd Amendment Act, 1992"
+          ],
+          "answerIndex": 1,
+          "explanation": "The 61st Constitutional Amendment Act (1988, effective March 1989) amended Article 326 to lower voting age from 21 to 18 years.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-139",
+          "examTag": "OPSC OAS GS-I",
+          "subject": "Polity",
+          "question": "The Ninth Schedule was added to the Constitution of India in 1951 through which Amendment?",
+          "options": [
+            "First Amendment Act",
+            "Fourth Amendment Act",
+            "Seventh Amendment Act",
+            "Seventeenth Amendment Act"
+          ],
+          "answerIndex": 0,
+          "explanation": "The First Constitutional Amendment Act, 1951 inserted Article 31B and the Ninth Schedule to protect land reform legislation from judicial challenge.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-140",
+          "examTag": "OPSC OCS Prelims GS-I",
+          "subject": "Polity",
+          "question": "Which Article guarantees that no person shall be deprived of his life or personal liberty except according to procedure established by law?",
+          "options": [
+            "Article 19",
+            "Article 20",
+            "Article 21",
+            "Article 22"
+          ],
+          "answerIndex": 2,
+          "explanation": "Article 21 is the bedrock Fundamental Right protecting Life and Personal Liberty for both citizens and foreigners.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-141",
+          "examTag": "OPSC OAS GS-I",
+          "subject": "Polity",
+          "question": "Which Constitutional body conducts elections to Urban Local Bodies (Municipalities) and Gram Panchayats in Odisha?",
+          "options": [
+            "Election Commission of India",
+            "Odisha State Election Commission",
+            "State Public Service Commission",
+            "Ministry of Home Affairs"
+          ],
+          "answerIndex": 1,
+          "explanation": "Under Articles 243K and 243ZA, the State Election Commission conducts elections to Panchayats and Municipalities.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-142",
+          "examTag": "OPSC OCS Prelims GS-I",
+          "subject": "Polity",
+          "question": "The Advocate General of Odisha holds office during the pleasure of whom?",
+          "options": [
+            "Chief Justice of Orissa High Court",
+            "Chief Minister of Odisha",
+            "Governor of Odisha",
+            "President of India"
+          ],
+          "answerIndex": 2,
+          "explanation": "Under Article 165, the Governor appoints the Advocate General of the State, who holds office during the pleasure of the Governor.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-143",
+          "examTag": "OPSC OAS GS-I",
+          "subject": "Polity",
+          "question": "Which Parliamentary motion can be moved in the Lok Sabha specifically to bring down the Council of Ministers?",
+          "options": [
+            "Adjournment Motion",
+            "No-Confidence Motion",
+            "Calling Attention Notice",
+            "Censure Motion"
+          ],
+          "answerIndex": 1,
+          "explanation": "A No-Confidence Motion (Rule 198, needs 50 MPs support in Lok Sabha) tests majority confidence and, if passed, requires the Council of Ministers to resign.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-144",
+          "examTag": "OPSC OCS Prelims GS-I",
+          "subject": "Polity",
+          "question": "Which schedule lists the official languages recognized by the Constitution of India (including Odia added originally as Oriya)?",
+          "options": [
+            "Sixth Schedule",
+            "Seventh Schedule",
+            "Eighth Schedule",
+            "Tenth Schedule"
+          ],
+          "answerIndex": 2,
+          "explanation": "The Eighth Schedule currently recognizes 22 languages, including Odia (renamed from Oriya by the 96th Amendment Act, 2011).",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-145",
+          "examTag": "OPSC OAS GS-I",
+          "subject": "Polity",
+          "question": "Under the 42nd Amendment Act (1976), which trio of words was added to the Preamble of the Constitution of India?",
+          "options": [
+            "Liberty, Equality, Justice",
+            "Socialist, Secular, Integrity",
+            "Federal, Sovereign, Democratic",
+            "Welfare, Unity, Republic"
+          ],
+          "answerIndex": 1,
+          "explanation": "The 42nd Amendment inserted \"Socialist\", \"Secular\", and \"Integrity\" into the Preamble.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-146",
+          "examTag": "OPSC OCS Prelims GS-I",
+          "subject": "History & Culture",
+          "question": "Who was the ruler of Kalinga whose Hathigumpha Inscription at Udayagiri hills chronicles his annual military and cultural deeds?",
+          "options": [
+            "Ashoka",
+            "Kharavela",
+            "Yayati Keshari",
+            "Kapilendra Deva"
+          ],
+          "answerIndex": 1,
+          "explanation": "Mahameghavahana Emperor Kharavela of the Chedi dynasty inscribed the 17-line Brahmi Prakrit Hathigumpha inscription at Udayagiri near Bhubaneswar.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-147",
+          "examTag": "OPSC OAS GS-I",
+          "subject": "History & Culture",
+          "question": "Which battle in 1764 cemented British East India Company revenue Diwani rights over Bengal, Bihar, and parts of Northern Sarkars?",
+          "options": [
+            "Battle of Plassey",
+            "Battle of Buxar",
+            "Battle of Wandiwash",
+            "Third Battle of Panipat"
+          ],
+          "answerIndex": 1,
+          "explanation": "The Battle of Buxar (1764) led to the Treaty of Allahabad (1765) granting the Company Diwani fiscal authority over Bengal, Bihar, and Orissa.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-148",
+          "examTag": "OPSC OCS Prelims GS-I",
+          "subject": "History & Culture",
+          "question": "Who among the following Odia leaders founded the \"Utkal Pradesh Congress Committee\" first president post in 1921?",
+          "options": [
+            "Madhusudan Das",
+            "Gopabandhu Das",
+            "Harekrushna Mahatab",
+            "Nilakantha Das"
+          ],
+          "answerIndex": 1,
+          "explanation": "Utkalmani Gopabandhu Das became the first President of the Utkal Pradesh Congress Committee in 1921, linking Odisha directly to Non-Cooperation.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-149",
+          "examTag": "OPSC OCS Prelims GS-I",
+          "subject": "History & Culture",
+          "question": "The \"Aligarh Movement\" for modern Western and scientific education among Indian Muslims was spearheaded by:",
+          "options": [
+            "Maulana Abul Kalam Azad",
+            "Sir Syed Ahmad Khan",
+            "Muhammad Iqbal",
+            "Shaukat Ali"
+          ],
+          "answerIndex": 1,
+          "explanation": "Sir Syed Ahmad Khan established the Muhammadan Anglo-Oriental College at Aligarh in 1875.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-150",
+          "examTag": "OPSC OAS GS-I",
+          "subject": "History & Culture",
+          "question": "Who composed the celebrated Sanskrit lyric poem \"Gita Govinda\" revered inside Puri’s Jagannath Temple?",
+          "options": [
+            "Kalidasa",
+            "Jayadeva",
+            "Banabhatta",
+            "Vishnusarma"
+          ],
+          "answerIndex": 1,
+          "explanation": "Poet Jayadeva (12th century CE, Kenduli village near Puri) composed the Gita Govinda celebrating Krishna and Radha.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-151",
+          "examTag": "OPSC OCS Prelims GS-I",
+          "subject": "History & Culture",
+          "question": "Which Viceroy enacted the Vernacular Press Act (1878) to restrict critical Indian-language newspapers?",
+          "options": [
+            "Lord Ripon",
+            "Lord Lytton",
+            "Lord Canning",
+            "Lord Mayo"
+          ],
+          "answerIndex": 1,
+          "explanation": "Lord Lytton passed the Vernacular Press Act in 1878 (later repealed by Lord Ripon in 1882).",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-152",
+          "examTag": "OPSC OAS GS-I",
+          "subject": "History & Culture",
+          "question": "The archaeological Buddhist monastic universities of Ratnagiri, Lalitgiri, and Udayagiri (\"Diamond Triangle\") in Odisha lie across:",
+          "options": [
+            "Puri and Khurda",
+            "Jajpur and Cuttack districts",
+            "Kalahandi and Bolangir",
+            "Ganjam and Gajapati"
+          ],
+          "answerIndex": 1,
+          "explanation": "Ratnagiri and Udayagiri in Jajpur and Lalitgiri in Cuttack form Odisha’s famed Pushpagiri / Diamond Triangle Buddhist circuit.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-153",
+          "examTag": "OPSC OCS Prelims GS-I",
+          "subject": "History & Culture",
+          "question": "In which year did the British Annexation of coastal Odisha take place under Wellesley’s campaign against the Marathas (Raghoji Bhonsle II)?",
+          "options": [
+            "1757",
+            "1799",
+            "1803",
+            "1817"
+          ],
+          "answerIndex": 2,
+          "explanation": "Lord Wellesley’s forces under Harcourt occupied Puri and Cuttack in October 1803 during the Second Anglo-Maratha War (Treaty of Deogaon).",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-154",
+          "examTag": "OPSC OAS GS-I",
+          "subject": "History & Culture",
+          "question": "Who founded the \"Servants of India Society\" in 1905 in Pune to train dedicated public workers?",
+          "options": [
+            "Bal Gangadhar Tilak",
+            "Gopal Krishna Gokhale",
+            "M.G. Ranade",
+            "Lala Lajpat Rai"
+          ],
+          "answerIndex": 1,
+          "explanation": "Gopal Krishna Gokhale founded the Servants of India Society in June 1905.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-155",
+          "examTag": "OPSC OCS Prelims GS-I",
+          "subject": "History & Culture",
+          "question": "Laxman Naik led a major tribal Quit India uprising in 1942 in which southern Odisha district?",
+          "options": [
+            "Mayurbhanj",
+            "Koraput (Mathili)",
+            "Keonjhar",
+            "Bargarh"
+          ],
+          "answerIndex": 1,
+          "explanation": "Martyr Laxman Naik mobilized tribal peasants at Mathili (then undivided Koraput district, now Malkangiri) during the 1942 Quit India Movement.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-156",
+          "examTag": "OPSC OCS Prelims GS-I",
+          "subject": "Geography",
+          "question": "Hirakud Dam, the longest major earthen dam in the world (~25.8 km including dykes), is constructed across which river in Odisha?",
+          "options": [
+            "Brahmani",
+            "Mahanadi",
+            "Baitarani",
+            "Indravati"
+          ],
+          "answerIndex": 1,
+          "explanation": "Hirakud Dam spans the Mahanadi River near Sambalpur, inaugurated in January 1957.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-157",
+          "examTag": "OPSC OAS GS-I",
+          "subject": "Geography",
+          "question": "Which strait separates Sri Lanka from the Tamil Nadu coast of India?",
+          "options": [
+            "Malacca Strait",
+            "Palk Strait",
+            "Hormuz Strait",
+            "Bering Strait"
+          ],
+          "answerIndex": 1,
+          "explanation": "The Palk Strait connects the Bay of Bengal with Palk Bay between Tamil Nadu and northern Sri Lanka.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-158",
+          "examTag": "OPSC OCS Prelims GS-I",
+          "subject": "Geography",
+          "question": "Why does the Coromandel Coast (Tamil Nadu & southern AP) receive maximum rainfall during October–December?",
+          "options": [
+            "Western Disturbances",
+            "Retreating Northeast Monsoon winds crossing Bay of Bengal",
+            "Pre-monsoon Norwesters",
+            "Subtropical Jetstream descent"
+          ],
+          "answerIndex": 1,
+          "explanation": "Northeast trade winds pick up moisture over the Bay of Bengal during October–December and shed heavy rain along the Coromandel Coast.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-159",
+          "examTag": "OPSC OCS Prelims GS-I",
+          "subject": "Geography",
+          "question": "Talcher Coalfields in Angul district lie primarily within which river valley Gondwana basin?",
+          "options": [
+            "Mahanadi (Brahmani valley)",
+            "Cauvery delta",
+            "Narmada rift",
+            "Satluj basin"
+          ],
+          "answerIndex": 0,
+          "explanation": "Talcher and Ib Valley Coalfields lie in the Lower Gondwana coal belts of the Brahmani and Mahanadi basins in Odisha.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-160",
+          "examTag": "OPSC OAS GS-I",
+          "subject": "Geography",
+          "question": "Which type of soil dominates the coastal plains and Mahanadi–Brahmani deltaic tract of Odisha?",
+          "options": [
+            "Desert Sandy Soil",
+            "Alluvial Deltaic Soil",
+            "Alpine Podzol",
+            "Glacial Till"
+          ],
+          "answerIndex": 1,
+          "explanation": "Fertile alluvial soils deposited by Mahanadi, Brahmani, Baitarani, and Rushikulya support intensive paddy cultivation in coastal Odisha.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-161",
+          "examTag": "OPSC OCS Prelims GS-I",
+          "subject": "Geography",
+          "question": "The 82°30′ East Meridian (Indian Standard Time) passes close to which region along India’s east-central belt?",
+          "options": [
+            "Prayagraj / Mirzapur (UP) & Chhattisgarh-Odisha border",
+            "Jaipur",
+            "Guwahati",
+            "Kochi"
+          ],
+          "answerIndex": 0,
+          "explanation": "82°30′ E passes near Mirzapur (UP), Madhya Pradesh, Chhattisgarh, Odisha (Koraput/Nabarangpur vicinity), and Andhra Pradesh.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-162",
+          "examTag": "OPSC OAS GS-I",
+          "subject": "Geography",
+          "question": "Sukinda Valley in Jajpur district, Odisha holds over 95% of India’s proven reserves of which strategic mineral?",
+          "options": [
+            "Lithium",
+            "Chromite",
+            "Potash",
+            "Uranium"
+          ],
+          "answerIndex": 1,
+          "explanation": "Sukinda Valley in Jajpur is India’s premier chromite-producing belt.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-163",
+          "examTag": "OPSC OCS Prelims GS-I",
+          "subject": "Geography",
+          "question": "Which river does NOT flow through Odisha among the following major Indian rivers?",
+          "options": [
+            "Subarnarekha",
+            "Vansadhara",
+            "Nagavali",
+            "Tapti"
+          ],
+          "answerIndex": 3,
+          "explanation": "Tapti (Tapi) flows westward through Madhya Pradesh, Maharashtra, and Gujarat into the Arabian Sea.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-164",
+          "examTag": "OPSC OAS GS-I",
+          "subject": "Geography",
+          "question": "Black Cotton Soil (Regur), ideal for cotton cultivation, retains moisture primarily due to high content of:",
+          "options": [
+            "Coarse gravel",
+            "Montmorillonite clay minerals",
+            "Peat humus",
+            "Quartz sand"
+          ],
+          "answerIndex": 1,
+          "explanation": "Regur soils formed from Deccan basalt weather into fine montmorillonite clay that swells when wet and shrinks into deep cracks when dry.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-165",
+          "examTag": "OPSC OCS Prelims GS-I",
+          "subject": "Geography",
+          "question": "What are the violent pre-monsoon thunderstorm squalls occurring across Odisha and West Bengal during April–May locally known as?",
+          "options": [
+            "Loo",
+            "Kalabaisakhi (Norwesters)",
+            "Mango Showers",
+            "Chinook"
+          ],
+          "answerIndex": 1,
+          "explanation": "Kalabaisakhi (Norwesters) bring welcome pre-monsoon squall showers across Odisha, West Bengal, and Jharkhand before Kharif sowing.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-166",
+          "examTag": "OPSC OCS Prelims GS-I",
+          "subject": "Indian Economy",
+          "question": "Which interest rate is the rate at which commercial banks borrow overnight funds from the RBI against government securities?",
+          "options": [
+            "Reverse Repo Rate",
+            "Repo Rate",
+            "CRR Ratio",
+            "Bank Saving Rate"
+          ],
+          "answerIndex": 1,
+          "explanation": "Repo Rate is the policy rate at which RBI injects short-term liquidity into scheduled commercial banks against approved G-secs.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-167",
+          "examTag": "OPSC OAS GS-I",
+          "subject": "Indian Economy",
+          "question": "Under India’s Fiscal Responsibility and Budget Management (FRBM) framework, the primary deficit equals:",
+          "options": [
+            "Fiscal Deficit minus Interest Payments",
+            "Revenue Deficit minus Capital Expenditure",
+            "Tax Revenue minus Subsidies",
+            "GDP minus Public Debt"
+          ],
+          "answerIndex": 0,
+          "explanation": "Primary Deficit = Fiscal Deficit − Interest Payments on previous government borrowings.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-168",
+          "examTag": "OPSC OCS Prelims GS-I",
+          "subject": "Indian Economy",
+          "question": "Which body regulates capital markets, stock exchanges, mutual funds, and listed corporate disclosures in India?",
+          "options": [
+            "RBI",
+            "SEBI",
+            "IRDAI",
+            "PFRDA"
+          ],
+          "answerIndex": 1,
+          "explanation": "Securities and Exchange Board of India (SEBI, statutory since 1992) regulates Indian securities and capital markets.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-169",
+          "examTag": "OPSC OCS Prelims GS-I",
+          "subject": "Indian Economy",
+          "question": "Which Five-Year Plan of India focused on the Mahalanobis heavy-industry growth model (with Rourkela Steel Plant commissioned)?",
+          "options": [
+            "First Five-Year Plan",
+            "Second Five-Year Plan (1956–61)",
+            "Third Five-Year Plan",
+            "Fifth Five-Year Plan"
+          ],
+          "answerIndex": 1,
+          "explanation": "The Second Five-Year Plan (1956–61) followed P.C. Mahalanobis’s industrialization strategy, setting up Rourkela, Bhilai, and Durgapur steel plants.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-170",
+          "examTag": "OPSC OAS GS-I",
+          "subject": "Indian Economy",
+          "question": "What does \"Disguised Unemployment\" signify in Indian agriculture?",
+          "options": [
+            "Zero wage workers in factories",
+            "Marginal productivity of extra family labour is zero or near-zero",
+            "Seasonal migration to cities",
+            "Voluntary early retirement"
+          ],
+          "answerIndex": 1,
+          "explanation": "When more workers are engaged on a small farm than required, removing some labour does not reduce total crop output (MP = 0).",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-171",
+          "examTag": "OPSC OCS Prelims GS-I",
+          "subject": "Indian Economy",
+          "question": "Which committee’s recommendations led to the statutory replacement of FERA with FEMA and banking/tax modernization in the 1990s?",
+          "options": [
+            "Rangarajan / Narasimham & Chelliah Committees",
+            "Sarkaria Commission",
+            "Mandal Commission",
+            "Shah Commission"
+          ],
+          "answerIndex": 0,
+          "explanation": "Narasimham Committee guided banking reforms, Chelliah Committee guided tax reforms, and FEMA replaced FERA in 1999.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-172",
+          "examTag": "OPSC OAS GS-I",
+          "subject": "Indian Economy",
+          "question": "In Balance of Payments (BoP), remittances sent home by Non-Resident Indians are recorded under:",
+          "options": [
+            "Capital Account",
+            "Current Account (Secondary Income / Transfers)",
+            "Foreign Direct Investment",
+            "SDR Quota"
+          ],
+          "answerIndex": 1,
+          "explanation": "Private inward remittances appear as unilateral transfer receipts under the Current Account.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-173",
+          "examTag": "OPSC OCS Prelims GS-I",
+          "subject": "Indian Economy",
+          "question": "Which organization publishes the Multidimensional Poverty Index (MPI) for India’s States and UTs based on NFHS data?",
+          "options": [
+            "Ministry of Commerce",
+            "NITI Aayog",
+            "Central Pollution Control Board",
+            "Survey of India"
+          ],
+          "answerIndex": 1,
+          "explanation": "NITI Aayog compiles India’s National Multidimensional Poverty Index measuring health, education, and living standards across districts.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-174",
+          "examTag": "OPSC OAS GS-I",
+          "subject": "Indian Economy",
+          "question": "Minimum Support Price (MSP) for 22 mandated agricultural crops in India is approved by the Cabinet Committee on Economic Affairs on recommendation of:",
+          "options": [
+            "NABARD",
+            "Commission for Agricultural Costs and Prices (CACP)",
+            "FCI",
+            "APEDA"
+          ],
+          "answerIndex": 1,
+          "explanation": "CACP recommends MSPs based on cost of production (A2+FL), market trends, and inter-crop price parity.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-175",
+          "examTag": "OPSC OCS Prelims GS-I",
+          "subject": "Indian Economy",
+          "question": "What is \"Core Inflation\" as tracked by monetary economists?",
+          "options": [
+            "Inflation of only petroleum fuels",
+            "Headline CPI excluding volatile food and fuel/energy components",
+            "Wholesale price index of metals only",
+            "Import duty rate"
+          ],
+          "answerIndex": 1,
+          "explanation": "Core inflation removes transitory shocks in food and fuel prices to reveal underlying persistent demand pressure.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-176",
+          "examTag": "OPSC OCS Prelims GS-I",
+          "subject": "Current Affairs & Schemes",
+          "question": "India’s Chandrayaan-3 Vikram lander touched down in August 2023 near which lunar region, named \"Shiv Shakti Point\"?",
+          "options": [
+            "Lunar Equator",
+            "Lunar South Pole",
+            "Sea of Tranquility",
+            "Lunar North Pole"
+          ],
+          "answerIndex": 1,
+          "explanation": "India became the first nation to achieve a soft landing near the Moon’s South Pole on 23 August 2023 (National Space Day).",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-177",
+          "examTag": "OPSC OAS GS-I",
+          "subject": "Current Affairs & Schemes",
+          "question": "The \"PM Surya Ghar: Muft Bijli Yojana\" subsidizes rooftop solar installations for households providing up to how many units of free electricity per month?",
+          "options": [
+            "100 units",
+            "200 units",
+            "300 units",
+            "500 units"
+          ],
+          "answerIndex": 2,
+          "explanation": "PM Surya Ghar targets 1 crore households with up to 300 units/month of free solar electricity via subsidized rooftop PV systems.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-178",
+          "examTag": "OPSC OCS Prelims GS-I",
+          "subject": "Current Affairs & Schemes",
+          "question": "Which Odisha wetland bird sanctuary in Chilika hosts over a million migratory birds every winter from Siberia and Central Asia?",
+          "options": [
+            "Nalabana Bird Sanctuary",
+            "Debrigarh Sanctuary",
+            "Hadagarh Sanctuary",
+            "Kotagarh Sanctuary"
+          ],
+          "answerIndex": 0,
+          "explanation": "Nalabana Island inside Chilika Lake is a notified Wetland Bird Sanctuary welcoming flocks from the Caspian, Baikal, and Aral flyways.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-179",
+          "examTag": "OPSC OCS Prelims GS-I",
+          "subject": "Current Affairs & Schemes",
+          "question": "Under \"Mission Shakti\" in Odisha, women Self-Help Groups (SHGs) receive interest-free bank loans (\"Zero Interest\") up to what ceiling in recent state policy?",
+          "options": [
+            "Rs 1 lakh",
+            "Rs 3 lakh",
+            "Rs 5 lakh / Rs 10 lakh scaled tiers",
+            "Rs 50,000"
+          ],
+          "answerIndex": 2,
+          "explanation": "Mission Shakti extends 0% interest institutional bank loans to empower rural and urban women SHGs across Odisha.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-180",
+          "examTag": "OPSC OAS GS-I",
+          "subject": "Current Affairs & Schemes",
+          "question": "Which African Union grouping formally joined as a permanent member of the G20 during India’s New Delhi G20 Presidency?",
+          "options": [
+            "ECOWAS",
+            "African Union (AU)",
+            "SADC",
+            "EAC"
+          ],
+          "answerIndex": 1,
+          "explanation": "The 55-member African Union was inducted as a permanent G20 member at the September 2023 New Delhi Summit.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-181",
+          "examTag": "OPSC OCS Prelims GS-I",
+          "subject": "Current Affairs & Schemes",
+          "question": "Odisha’s \"Utkarsh Odisha — Make in Odisha\" Conclave targets transforming the state into an industrial hub primarily across:",
+          "options": [
+            "Green Hydrogen, IT/Semiconductors, Textiles, Chemicals & Metals",
+            "Wine fermentation only",
+            "Arctic shipping",
+            "Diamond cutting"
+          ],
+          "answerIndex": 0,
+          "explanation": "Utkarsh Odisha prioritizes Green Hydrogen, downstream aluminium/steel, petrochemicals at Paradip, and IT/electronics in Bhubaneswar.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-182",
+          "examTag": "OPSC OCS Prelims GS-I",
+          "subject": "Current Affairs & Schemes",
+          "question": "Under the \"Anusandhan National Research Foundation (ANRF)\" Act, who serves as its ex-officio President?",
+          "options": [
+            "Chairman UGC",
+            "Prime Minister of India",
+            "RBI Governor",
+            "Cabinet Secretary"
+          ],
+          "answerIndex": 1,
+          "explanation": "The Prime Minister of India is the ex-officio President of the Anusandhan National Research Foundation Governing Board.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-183",
+          "examTag": "OPSC OAS GS-I",
+          "subject": "Current Affairs & Schemes",
+          "question": "In Odisha, the \"Ama Bus / Mo Bus\" urban e-mobility transition has earned national awards under CRUT operating across which city belt?",
+          "options": [
+            "Capital Region (Bhubaneswar, Cuttack, Puri, Rourkela, Sambalpur, Berhampur)",
+            "Darjeeling hills",
+            "Ladakh",
+            "Andaman"
+          ],
+          "answerIndex": 0,
+          "explanation": "Capital Region Urban Transport (CRUT) operates green e-buses and transit networks recognized with multiple national Urban Mobility Awards.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-184",
+          "examTag": "OPSC OCS Prelims GS-I",
+          "subject": "Current Affairs & Schemes",
+          "question": "The \"Digital Agriculture Mission\" & \"AgriStack\" creates a unified Farmer ID linked to:",
+          "options": [
+            "Digital land records (Bhulekh / RoR) & crop surveys",
+            "Driving licences only",
+            "Flight tickets",
+            "Import tariffs"
+          ],
+          "answerIndex": 0,
+          "explanation": "AgriStack builds federated Farmer Registries, Geo-referenced Village Maps, and Digital Crop Surveys linked to state land records like Odisha Bhulekh.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-185",
+          "examTag": "OPSC OAS GS-I",
+          "subject": "Current Affairs & Schemes",
+          "question": "Which missile testing range off the Balasore coast of Odisha frequently tests Agni, Prithvi, and Pralay defence systems?",
+          "options": [
+            "Sriharikota",
+            "APJ Abdul Kalam Island (Wheeler Island) & ITR Chandipur",
+            "Thumba",
+            "Pokhran"
+          ],
+          "answerIndex": 1,
+          "explanation": "ITR Chandipur and Dr. APJ Abdul Kalam Island off Bhadrak/Balasore form DRDO’s premier missile test complex.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-186",
+          "examTag": "OPSC OCS Prelims GS-I",
+          "subject": "Current Affairs & Schemes",
+          "question": "What is the maximum annual health insurance coverage per family under the converged Ayushman Bharat – Gopabandhu Jan Arogya Yojana in Odisha (plus senior citizen cover)?",
+          "options": [
+            "Rs 2 lakh",
+            "Rs 5 lakh (up to Rs 10 lakh for women/expanded AB-GJAY benefits)",
+            "Rs 50,000",
+            "Rs 1 lakh"
+          ],
+          "answerIndex": 1,
+          "explanation": "Convergence of Ayushman Bharat PM-JAY with Odisha’s Gopabandhu Jan Arogya Yojana provides cashless secondary/tertiary hospital cover across India.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-187",
+          "examTag": "OPSC OAS GS-I",
+          "subject": "Current Affairs & Schemes",
+          "question": "Which Indian state pioneered India’s first AI-based forest fire & elephant movement early-warning corridors across sanctuaries like Similipal?",
+          "options": [
+            "Odisha",
+            "Goa",
+            "Sikkim",
+            "Tripura"
+          ],
+          "answerIndex": 0,
+          "explanation": "Odisha Forest Department deploys AI camera traps, acoustic sensors, and real-time thermal alerts across Similipal and elephant corridors.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-188",
+          "examTag": "OPSC OCS Prelims GS-I",
+          "subject": "Current Affairs & Schemes",
+          "question": "Classical Language status in India (where Odia became the 6th classical language in 2014) was recently expanded in 2024 to include:",
+          "options": [
+            "Marathi, Pali, Prakrit, Assamese & Bengali",
+            "French & German",
+            "English & Spanish",
+            "Nepali & Dogri only"
+          ],
+          "answerIndex": 0,
+          "explanation": "The Union Cabinet approved Marathi, Pali, Prakrit, Assamese, and Bengali alongside Tamil, Sanskrit, Kannada, Telugu, Malayalam, and Odia.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-189",
+          "examTag": "OPSC OAS GS-I",
+          "subject": "Current Affairs & Schemes",
+          "question": "Under PM-VISHWAKARMA, traditional artisans (carpenters, stone sculptors, weavers, potters) receive:",
+          "options": [
+            "Skill training, toolkit voucher & collateral-free credit at 5% interest",
+            "Free airline passes",
+            "Export tax hikes",
+            "Corporate equity"
+          ],
+          "answerIndex": 0,
+          "explanation": "PM Vishwakarma supports 18 traditional trades with PM Vishwakarma ID, toolkit e-voucher, training stipend, and 5% concessional credit.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-190",
+          "examTag": "OPSC OCS Prelims GS-I",
+          "subject": "Current Affairs & Schemes",
+          "question": "Odisha’s coastal district Kendrapara & Bhadrak witness \"Bhitarkanika Mangrove Regeneration\" primarily to protect against:",
+          "options": [
+            "Volcanic ash",
+            "Storm surges & super-cyclonic wind speeds",
+            "Glacial avalanches",
+            "Permafrost thaw"
+          ],
+          "answerIndex": 1,
+          "explanation": "Coastal mangrove bioshields break cyclonic wave energy and stabilize estuarine shorelines during Bay of Bengal cyclones.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-191",
+          "examTag": "OPSC OCS Prelims GS-I",
+          "subject": "Odisha Heritage",
+          "question": "Which 10th-century Bhubaneswar temple is affectionately known as the \"Gem of Odishan Architecture\" for its ornate stone Torana arch?",
+          "options": [
+            "Lingaraja Temple",
+            "Mukteshwar Temple",
+            "Konark Temple",
+            "Brahmeswara Temple"
+          ],
+          "answerIndex": 1,
+          "explanation": "Mukteshwar Temple showcases the transition from early to mature Kalinga temple style with its celebrated freestanding Makara-Torana gateway.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-192",
+          "examTag": "OPSC OAS GS-I",
+          "subject": "Odisha Heritage",
+          "question": "The \"Rajarani Temple\" in Bhubaneswar is famous for:",
+          "options": [
+            "Absence of a presiding deity inside the sanctum today & red-gold sandstone carvings",
+            "Its iron dome",
+            "Mughal calligraphy domes",
+            "Floating bamboo columns"
+          ],
+          "answerIndex": 0,
+          "explanation": "Built in the 11th century from warm yellow-reddish \"Rajarania\" sandstone, Rajarani Temple is famed for graceful Alasakanya sculptures and has no deity inside the sanctum.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-193",
+          "examTag": "OPSC OCS Prelims GS-I",
+          "subject": "Odisha Heritage",
+          "question": "Who authored the classic 16th-century \"Odia Bhagabata\", turning rural Odisha’s Bhagabata Tungis into centers of literacy?",
+          "options": [
+            "Sarala Dasa",
+            "Atibadi Jagannatha Dasa",
+            "Balarama Dasa",
+            "Achyutananda Dasa"
+          ],
+          "answerIndex": 1,
+          "explanation": "Atibadi Jagannatha Dasa (one of the Panchasakhas) translated and adapted the Srimad Bhagabata in simple nine-syllable Navaksharika Odia verse.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-194",
+          "examTag": "OPSC OCS Prelims GS-I",
+          "subject": "Odisha Heritage",
+          "question": "Which western Odisha city hosts the world-renowned annual open-air theatrical festival \"Dhanu Yatra\"?",
+          "options": [
+            "Sambalpur",
+            "Bargarh",
+            "Jharsuguda",
+            "Sundargarh"
+          ],
+          "answerIndex": 1,
+          "explanation": "Bargarh turns into Mathura/Gopapura for 11 days during Dhanu Yatra, recognized as the world’s largest open-air theatre festival.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-195",
+          "examTag": "OPSC OAS GS-I",
+          "subject": "Odisha Heritage",
+          "question": "Who was Odisha’s first woman Chief Minister (1972–1976)?",
+          "options": [
+            "Rama Devi",
+            "Nandini Satpathy",
+            "Sarala Devi",
+            "Malati Choudhury"
+          ],
+          "answerIndex": 1,
+          "explanation": "Nandini Satpathy (eminent writer and politician) served as Odisha’s first woman Chief Minister from June 1972 to December 1976.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-196",
+          "examTag": "OPSC OCS Prelims GS-I",
+          "subject": "Science & Tech",
+          "question": "Which vitamin is synthesized in human skin cells upon exposure to Ultraviolet-B (UVB) sunlight?",
+          "options": [
+            "Vitamin A",
+            "Vitamin B12",
+            "Vitamin C",
+            "Vitamin D"
+          ],
+          "answerIndex": 3,
+          "explanation": "Cholecalciferol (Vitamin D3) is synthesized from 7-dehydrocholesterol in skin exposed to UVB rays, aiding calcium absorption.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-197",
+          "examTag": "OPSC OAS GS-I",
+          "subject": "Science & Tech",
+          "question": "In CRISPR-Cas9 gene editing technology, what role does the Cas9 protein perform?",
+          "options": [
+            "Provides cellular ATP",
+            "Acts as molecular scissors cutting target DNA guided by sgRNA",
+            "Replicates mRNA ribosomes",
+            "Synthesizes lipid membranes"
+          ],
+          "answerIndex": 1,
+          "explanation": "Guide RNA directs the Cas9 endonuclease enzyme to make a precise double-strand break at the target genomic locus.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-198",
+          "examTag": "OPSC OCS Prelims GS-I",
+          "subject": "Science & Tech",
+          "question": "ISRO’s \"Gaganyaan\" mission primarily aims to demonstrate:",
+          "options": [
+            "Solar probe orbit at L1",
+            "Indigenous human spaceflight capability to Low Earth Orbit (400 km)",
+            "Asteroid mining",
+            "Deep-sea submarine docking"
+          ],
+          "answerIndex": 1,
+          "explanation": "Gaganyaan aims to send a 3-member Indian crew to a 400 km orbit for 3 days and bring them back safely into Indian waters.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-199",
+          "examTag": "OPSC OCS Prelims GS-I",
+          "subject": "Science & Tech",
+          "question": "Why do optical fibres transmit high-bandwidth internet signals over hundreds of kilometres with minimal loss?",
+          "options": [
+            "Total Internal Reflection (TIR)",
+            "Magnetic Induction",
+            "Diffraction grating",
+            "Photoelectric emission"
+          ],
+          "answerIndex": 0,
+          "explanation": "Light pulses inside high-index silica glass core undergo continuous Total Internal Reflection off lower-index cladding.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-200",
+          "examTag": "OPSC OAS GS-I",
+          "subject": "Science & Tech",
+          "question": "Which greenhouse gas has a higher Global Warming Potential (GWP) per molecule over 100 years than Carbon Dioxide and is emitted from paddy fields & wetlands?",
+          "options": [
+            "Nitrogen (N2)",
+            "Methane (CH4)",
+            "Argon (Ar)",
+            "Helium (He)"
+          ],
+          "answerIndex": 1,
+          "explanation": "Methane (CH4) has ~27–30x CO2’s 100-year GWP and arises from anaerobic decomposition in wetlands, livestock, and rice paddies.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
         }
       ],
       "officialFullCount": 100
@@ -2081,9 +3056,10 @@
       "accentHue": "cobalt",
       "syllabusTags": [
         "OPSC ASO 100Q",
-        "Odia & English 40Q",
-        "Reasoning & Maths 40Q",
-        "Odisha GK & Secretariat"
+        "6 Full Mocks",
+        "Odia & English 60Q",
+        "Reasoning & Maths 70Q",
+        "Odisha GK 35Q"
       ],
       "questions": [
         {
@@ -3960,6 +4936,1131 @@
           "answerIndex": 1,
           "explanation": "\"Chha Mana Atha Guntha\" (Six Acres and a Third) by Fakir Mohan Senapati is a landmark Indian realist novel.",
           "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-126",
+          "examTag": "OPSC ASO GA",
+          "subject": "General Awareness",
+          "question": "Which Article of the Indian Constitution provides for the establishment of an Election Commission of India?",
+          "options": [
+            "Article 280",
+            "Article 315",
+            "Article 324",
+            "Article 343"
+          ],
+          "answerIndex": 2,
+          "explanation": "Article 324 vests superintendence, direction, and control of Parliament, State Legislature, President & VP elections in the Election Commission.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-127",
+          "examTag": "OPSC ASO GA",
+          "subject": "General Awareness",
+          "question": "Who presides over a Joint Sitting of both Houses of Parliament summoned under Article 108?",
+          "options": [
+            "President of India",
+            "Prime Minister",
+            "Speaker of the Lok Sabha",
+            "Chairman of Rajya Sabha"
+          ],
+          "answerIndex": 2,
+          "explanation": "Under Article 118(4), the Speaker of the Lok Sabha (or Deputy Speaker in absence) presides over a Joint Sitting of Parliament.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-128",
+          "examTag": "OPSC ASO GA",
+          "subject": "General Awareness",
+          "question": "Who was the Chairman of the Drafting Committee of the Indian Constituent Assembly?",
+          "options": [
+            "Dr. Rajendra Prasad",
+            "Dr. B.R. Ambedkar",
+            "B.N. Rau",
+            "Sardar Vallabhbhai Patel"
+          ],
+          "answerIndex": 1,
+          "explanation": "Dr. B.R. Ambedkar chaired the 7-member Drafting Committee formed on 29 August 1947.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-129",
+          "examTag": "OPSC ASO GA",
+          "subject": "General Awareness",
+          "question": "Which planet in our Solar System rotates clockwise (retrograde rotation) on its axis so the Sun rises in the west?",
+          "options": [
+            "Mars",
+            "Venus",
+            "Jupiter",
+            "Neptune"
+          ],
+          "answerIndex": 1,
+          "explanation": "Venus (along with Uranus) exhibits retrograde rotation compared to Earth and most other planets.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-130",
+          "examTag": "OPSC ASO GA",
+          "subject": "General Awareness",
+          "question": "What is the chemical name of common Baking Soda used in cooking and antacids?",
+          "options": [
+            "Sodium Carbonate",
+            "Sodium Bicarbonate (NaHCO3)",
+            "Calcium Oxide",
+            "Sodium Hydroxide"
+          ],
+          "answerIndex": 1,
+          "explanation": "Baking soda is Sodium Hydrogen Carbonate / Sodium Bicarbonate (NaHCO3); washing soda is Na2CO3·10H2O.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-131",
+          "examTag": "OPSC ASO GA",
+          "subject": "General Awareness",
+          "question": "Who authored the Indian National Anthem \"Jana Gana Mana\", first sung at the 1911 Calcutta Session of INC?",
+          "options": [
+            "Bankim Chandra Chatterjee",
+            "Rabindranath Tagore",
+            "Sarojini Naidu",
+            "Subramania Bharati"
+          ],
+          "answerIndex": 1,
+          "explanation": "Rabindranath Tagore composed Jana Gana Mana, adopted as the National Anthem on 24 January 1950.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-132",
+          "examTag": "OPSC ASO GA",
+          "subject": "General Awareness",
+          "question": "Which Indian state has the largest forest cover by area according to India State of Forest Report assessments?",
+          "options": [
+            "Kerala",
+            "Madhya Pradesh",
+            "Punjab",
+            "Haryana"
+          ],
+          "answerIndex": 1,
+          "explanation": "Madhya Pradesh ranks first in India in total forest cover area (followed by Arunachal Pradesh, Chhattisgarh, and Odisha).",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-133",
+          "examTag": "OPSC ASO GA",
+          "subject": "General Awareness",
+          "question": "In human blood, which component carries oxygen from lungs to body tissues?",
+          "options": [
+            "Platelets",
+            "Red Blood Cells (Haemoglobin)",
+            "White Blood Cells",
+            "Fibrinogen"
+          ],
+          "answerIndex": 1,
+          "explanation": "Haemoglobin inside erythrocytes (RBCs) binds oxygen reversibly to form oxyhaemoglobin.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-134",
+          "examTag": "OPSC ASO GA",
+          "subject": "General Awareness",
+          "question": "Which international organization has its headquarters in Geneva, Switzerland alongside WHO and WTO?",
+          "options": [
+            "UNESCO",
+            "International Labour Organization (ILO)",
+            "ASEAN",
+            "SAARC"
+          ],
+          "answerIndex": 1,
+          "explanation": "ILO, WHO, and WTO are headquartered in Geneva; UNESCO is in Paris; SAARC is in Kathmandu.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-135",
+          "examTag": "OPSC ASO GA",
+          "subject": "General Awareness",
+          "question": "Which strait connects the Mediterranean Sea with the Atlantic Ocean?",
+          "options": [
+            "Strait of Gibraltar",
+            "Strait of Hormuz",
+            "Bering Strait",
+            "Sunda Strait"
+          ],
+          "answerIndex": 0,
+          "explanation": "The Strait of Gibraltar separates southern Spain from northern Morocco, linking the Atlantic and Mediterranean.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-136",
+          "examTag": "OPSC ASO GA",
+          "subject": "General Awareness",
+          "question": "Under Article 360, Financial Emergency in India has been proclaimed how many times since 1950?",
+          "options": [
+            "Twice",
+            "Once (1991)",
+            "Never (Zero times)",
+            "Four times"
+          ],
+          "answerIndex": 2,
+          "explanation": "Financial Emergency under Article 360 has never been declared in India even during the 1991 BoP crisis.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-137",
+          "examTag": "OPSC ASO GA",
+          "subject": "General Awareness",
+          "question": "What is the SI unit of Power in physics?",
+          "options": [
+            "Joule",
+            "Watt",
+            "Newton",
+            "Pascal"
+          ],
+          "answerIndex": 1,
+          "explanation": "Power (work done per unit time) is measured in Watts (1 W = 1 Joule/second).",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-138",
+          "examTag": "OPSC ASO GA",
+          "subject": "General Awareness",
+          "question": "Which classical Indian treatise on statecraft and economics was authored by Kautilya (Chanakya)?",
+          "options": [
+            "Manusmriti",
+            "Arthashastra",
+            "Rajatarangini",
+            "Indica"
+          ],
+          "answerIndex": 1,
+          "explanation": "Kautilya authored Arthashastra during the Mauryan era; Kalhana authored Rajatarangini; Megasthenes wrote Indica.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-139",
+          "examTag": "OPSC ASO GA",
+          "subject": "General Awareness",
+          "question": "Who serves as the ex-officio Chairman of the Rajya Sabha (Council of States)?",
+          "options": [
+            "President of India",
+            "Vice-President of India",
+            "Prime Minister",
+            "Leader of the House"
+          ],
+          "answerIndex": 1,
+          "explanation": "Under Article 64, the Vice-President of India is ex-officio Chairman of the Rajya Sabha.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-140",
+          "examTag": "OPSC ASO GA",
+          "subject": "General Awareness",
+          "question": "Which metal remains liquid at standard room temperature?",
+          "options": [
+            "Gallium",
+            "Mercury",
+            "Sodium",
+            "Lead"
+          ],
+          "answerIndex": 1,
+          "explanation": "Mercury (Hg, melting point −38.8 °C) is liquid at room temperature (20–25 °C).",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-141",
+          "examTag": "OPSC ASO Odisha GK",
+          "subject": "Odisha GK",
+          "question": "Which famous lake in Cuttack district is a horseshoe-shaped freshwater oxbow lake adjacent to the Mahanadi?",
+          "options": [
+            "Chilika Lake",
+            "Ansupa Lake",
+            "Tampara Lake",
+            "Kanjia Lake"
+          ],
+          "answerIndex": 1,
+          "explanation": "Ansupa Lake near Banki in Cuttack is Odisha’s largest freshwater oxbow lake beside the Mahanadi River.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-142",
+          "examTag": "OPSC ASO Odisha GK",
+          "subject": "Odisha GK",
+          "question": "Which Odisha freedom fighter composed the iconic patriotic song \"Bande Utkala Janani\" (Official State Song)?",
+          "options": [
+            "Utkalmani Gopabandhu Das",
+            "Kantakabi Laxmikanta Mohapatra",
+            "Madhusudan Rao",
+            "Mayadhar Mansingh"
+          ],
+          "answerIndex": 1,
+          "explanation": "Kantakabi Laxmikanta Mohapatra composed Bande Utkala Janani in 1912; the Odisha Cabinet accorded it State Song status in 2020.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-143",
+          "examTag": "OPSC ASO Odisha GK",
+          "subject": "Odisha GK",
+          "question": "Which hydroelectric project in Koraput district is one of India’s oldest interstate hydro projects between Odisha and Andhra Pradesh?",
+          "options": [
+            "Upper Indravati",
+            "Machhakund Hydroelectric Project",
+            "Balimela Project",
+            "Rengali Dam"
+          ],
+          "answerIndex": 1,
+          "explanation": "Machhakund Hydroelectric Project (1955) near Duduma Falls operates jointly between Odisha and Andhra Pradesh.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-144",
+          "examTag": "OPSC ASO Odisha GK",
+          "subject": "Odisha GK",
+          "question": "The headquarters of the East Coast Railway (ECoR) zone of Indian Railways is situated at:",
+          "options": [
+            "Cuttack",
+            "Bhubaneswar",
+            "Waltair",
+            "Sambalpur"
+          ],
+          "answerIndex": 1,
+          "explanation": "East Coast Railway (ECoR), operational since April 2003, is headquartered in Bhubaneswar with Khurda Road, Sambalpur, and Waltair divisions.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-145",
+          "examTag": "OPSC ASO Odisha GK",
+          "subject": "Odisha GK",
+          "question": "In which year did the Odisha Public Service Commission (OPSC) begin functioning independently in Cuttack after separation from Bihar?",
+          "options": [
+            "1 April 1936",
+            "1 April 1949",
+            "26 January 1950",
+            "15 August 1947"
+          ],
+          "answerIndex": 1,
+          "explanation": "OPSC started functioning on 1 April 1949 in Cuttack following separation from the Bihar and Orissa Joint PSC.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-146",
+          "examTag": "OPSC ASO Odisha GK",
+          "subject": "Odisha GK",
+          "question": "Which district in Odisha is known for the \"Chandaka-Dampara Elephant Sanctuary\" right on the outskirts of the capital?",
+          "options": [
+            "Khurda & Cuttack",
+            "Sundargarh",
+            "Nuapada",
+            "Malkangiri"
+          ],
+          "answerIndex": 0,
+          "explanation": "Chandaka-Dampara Wildlife Sanctuary spans Khurda and Cuttack districts on the fringe of Bhubaneswar.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-147",
+          "examTag": "OPSC ASO Odisha GK",
+          "subject": "Odisha GK",
+          "question": "Who was the first Odia to receive the prestigious Jnanpith Award (1973, for \"Mati Matala\")?",
+          "options": [
+            "Satchidananda Routray",
+            "Gopinath Mohanty",
+            "Sitakanta Mohapatra",
+            "Pratibha Ray"
+          ],
+          "answerIndex": 1,
+          "explanation": "Gopinath Mohanty won the 1973 Jnanpith Award for his Odia novel Mati Matala (later followed by Satchidananda Routray, Sitakanta Mohapatra, and Pratibha Ray).",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-148",
+          "examTag": "OPSC ASO Odisha GK",
+          "subject": "Odisha GK",
+          "question": "Which major thermal power station in Odisha belongs to NTPC and operates in Angul district?",
+          "options": [
+            "Talcher Super Thermal (Kaniha)",
+            "Ib Thermal (Jharsuguda)",
+            "Lanjigarh",
+            "Bramhapur"
+          ],
+          "answerIndex": 0,
+          "explanation": "NTPC Talcher Kaniha (TSTPS) and Talcher Thermal operate in Angul district (while Ib Thermal belongs to OPGC in Jharsuguda).",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-149",
+          "examTag": "OPSC ASO Odisha GK",
+          "subject": "Odisha GK",
+          "question": "Chaiti Ghoda and Danda Nata are celebrated traditional folk art/theatre traditions prominently associated with which Odisha districts?",
+          "options": [
+            "Ganjam & Coastal Odisha",
+            "Ladakh",
+            "Bastar only",
+            "Rann of Kutch"
+          ],
+          "answerIndex": 0,
+          "explanation": "Danda Nata (Ganjam/Nayagarh) and Chaiti Ghoda (Kaibarta coastal fishermen tradition) are vibrant Odia folk performances.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-150",
+          "examTag": "OPSC ASO Odisha GK",
+          "subject": "Odisha GK",
+          "question": "Under the State Reorganization & Princely Merger led by Harekrushna Mahatab and Sardar Patel, which Odisha Garajat state merged in January 1949 as the last major princely merger?",
+          "options": [
+            "Nilgiri",
+            "Mayurbhanj",
+            "Dhenkanal",
+            "Kalahandi"
+          ],
+          "answerIndex": 1,
+          "explanation": "Mayurbhanj State merged into Odisha on 1 January 1949 under Maharaja Pratap Chandra Bhanjdeo (24 other states merged on 1 Jan 1948, Nilgiri in Nov 1947).",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-151",
+          "examTag": "OPSC ASO Reasoning",
+          "subject": "Reasoning",
+          "question": "Complete the number series: 3, 7, 15, 31, 63, ?",
+          "options": [
+            "95",
+            "125",
+            "127",
+            "129"
+          ],
+          "answerIndex": 2,
+          "explanation": "Pattern: ×2 + 1. 3×2+1=7, 7×2+1=15, ..., 63×2+1 = 127.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-152",
+          "examTag": "OPSC ASO Reasoning",
+          "subject": "Reasoning",
+          "question": "If in a certain code \"ODISHA\" is written as \"PEJTIB\", how is \"CUTTACK\" written in the same code?",
+          "options": [
+            "DVUUBDL",
+            "DVUTBDL",
+            "DWUUBDL",
+            "CVUUBDL"
+          ],
+          "answerIndex": 0,
+          "explanation": "Each letter shifts +1 forward: C->D, U->V, T->U, T->U, A->B, C->D, K->L => DVUUBDL.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-153",
+          "examTag": "OPSC ASO Reasoning",
+          "subject": "Reasoning",
+          "question": "Pointing to a photograph, Ravi says, \"He is the only son of my father’s father.\" How is the person in the photograph related to Ravi?",
+          "options": [
+            "Uncle",
+            "Father",
+            "Brother",
+            "Grandfather"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"My father’s father\" = Ravi’s paternal grandfather. His \"only son\" = Ravi’s Father.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-154",
+          "examTag": "OPSC ASO Reasoning",
+          "subject": "Reasoning",
+          "question": "Find the odd word out among the four choices:",
+          "options": [
+            "Konark",
+            "Lingaraja",
+            "Jagannath Temple",
+            "Chilika Lake"
+          ],
+          "answerIndex": 3,
+          "explanation": "Konark, Lingaraja, and Jagannath Temple are ancient temples/monuments, whereas Chilika Lake is a natural coastal lagoon.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-155",
+          "examTag": "OPSC ASO Reasoning",
+          "subject": "Reasoning",
+          "question": "A woman walks 6 km North, turns right and walks 8 km East. What is the shortest straight-line distance from her starting point?",
+          "options": [
+            "10 km",
+            "12 km",
+            "14 km",
+            "7 km"
+          ],
+          "answerIndex": 0,
+          "explanation": "By Pythagoras theorem: sqrt(6² + 8²) = sqrt(36 + 64) = sqrt(100) = 10 km.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-156",
+          "examTag": "OPSC ASO Reasoning",
+          "subject": "Reasoning",
+          "question": "At 3:30 PM on an analog clock, what is the acute angle between the hour hand and the minute hand?",
+          "options": [
+            "60°",
+            "75°",
+            "90°",
+            "105°"
+          ],
+          "answerIndex": 1,
+          "explanation": "Angle = |30H − 5.5M| = |30×3 − 5.5×30| = |90 − 165| = 75°.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-157",
+          "examTag": "OPSC ASO Reasoning",
+          "subject": "Reasoning",
+          "question": "Statements: All files are documents. Some documents are confidential. Conclusions: I. Some files are confidential. II. Some documents are files.",
+          "options": [
+            "Only I follows",
+            "Only II follows",
+            "Both follow",
+            "Neither follows"
+          ],
+          "answerIndex": 1,
+          "explanation": "From \"All files are documents\", it strictly follows that \"Some documents are files\" (II). I is a possibility, not definite.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-158",
+          "examTag": "OPSC ASO Reasoning",
+          "subject": "Reasoning",
+          "question": "Arrange in meaningful logical order: 1. Notification 2. Posting 3. Written Exam 4. Merit List 5. Application",
+          "options": [
+            "1, 5, 3, 4, 2",
+            "5, 1, 3, 2, 4",
+            "1, 3, 5, 4, 2",
+            "1, 5, 4, 3, 2"
+          ],
+          "answerIndex": 0,
+          "explanation": "Notification -> Application -> Written Exam -> Merit List -> Posting (1, 5, 3, 4, 2).",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-159",
+          "examTag": "OPSC ASO Reasoning",
+          "subject": "Reasoning",
+          "question": "Analogy: Bhubaneswar : Odisha :: Dispur : ?",
+          "options": [
+            "Tripura",
+            "Assam",
+            "Meghalaya",
+            "Manipur"
+          ],
+          "answerIndex": 1,
+          "explanation": "Bhubaneswar is the capital of Odisha; Dispur is the capital of Assam.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-160",
+          "examTag": "OPSC ASO Reasoning",
+          "subject": "Reasoning",
+          "question": "Find the missing letter pair: AZ, BY, CX, DW, ?",
+          "options": [
+            "EU",
+            "EV",
+            "FU",
+            "FV"
+          ],
+          "answerIndex": 1,
+          "explanation": "First letter increments +1 (A,B,C,D,E); second decrements -1 (Z,Y,X,W,V) => EV.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-161",
+          "examTag": "OPSC ASO Reasoning",
+          "subject": "Reasoning",
+          "question": "In a row of 40 candidates, Subham ranks 13th from the left end. What is his rank from the right end?",
+          "options": [
+            "27th",
+            "28th",
+            "29th",
+            "26th"
+          ],
+          "answerIndex": 1,
+          "explanation": "Rank from right = Total + 1 − Rank from left = 40 + 1 − 13 = 28th.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-162",
+          "examTag": "OPSC ASO Reasoning",
+          "subject": "Reasoning",
+          "question": "If \"+\" means \"×\", \"−\" means \"+\", \"×\" means \"÷\", evaluate: 16 × 4 + 3 − 5",
+          "options": [
+            "15",
+            "17",
+            "19",
+            "21"
+          ],
+          "answerIndex": 1,
+          "explanation": "Expression becomes 16 ÷ 4 × 3 + 5 = 4 × 3 + 5 = 12 + 5 = 17.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-163",
+          "examTag": "OPSC ASO Reasoning",
+          "subject": "Reasoning",
+          "question": "Find the missing term in the series: 2, 6, 12, 20, 30, ?",
+          "options": [
+            "40",
+            "42",
+            "44",
+            "48"
+          ],
+          "answerIndex": 1,
+          "explanation": "Pattern: n(n+1): 1×2=2, 2×3=6, 3×4=12, 4×5=20, 5×6=30, 6×7 = 42.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-164",
+          "examTag": "OPSC ASO Reasoning",
+          "subject": "Reasoning",
+          "question": "How many triangles exist inside a square divided along both diagonals (4 central triangles)?",
+          "options": [
+            "4",
+            "6",
+            "8",
+            "10"
+          ],
+          "answerIndex": 2,
+          "explanation": "A square with both diagonals has 4 small triangles + 4 composite half-square triangles = 8 triangles.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-165",
+          "examTag": "OPSC ASO Reasoning",
+          "subject": "Reasoning",
+          "question": "If January 1 of a non-leap year is Monday, what day of the week is January 1 of the next year?",
+          "options": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Sunday"
+          ],
+          "answerIndex": 1,
+          "explanation": "A non-leap year has 365 days = 52 weeks + 1 odd day, so the date shifts forward by 1 day -> Tuesday.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-166",
+          "examTag": "OPSC ASO Maths",
+          "subject": "Mathematics",
+          "question": "The HCF of two numbers is 14 and their LCM is 280. If one number is 70, find the other number.",
+          "options": [
+            "42",
+            "56",
+            "64",
+            "84"
+          ],
+          "answerIndex": 1,
+          "explanation": "First × Second = HCF × LCM => 70 × N = 14 × 280 => N = 56.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-167",
+          "examTag": "OPSC ASO Maths",
+          "subject": "Mathematics",
+          "question": "If the radius of a circular park is increased by 20%, by what percentage does its area increase?",
+          "options": [
+            "20%",
+            "40%",
+            "44%",
+            "48%"
+          ],
+          "answerIndex": 2,
+          "explanation": "Net area % change = 20 + 20 + (20×20)/100 = 44%.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-168",
+          "examTag": "OPSC ASO Maths",
+          "subject": "Mathematics",
+          "question": "A sum of money triples itself in 16 years at simple interest. Find the annual rate of interest.",
+          "options": [
+            "10%",
+            "12.5%",
+            "15%",
+            "18%"
+          ],
+          "answerIndex": 1,
+          "explanation": "SI = 2P in 16 years => 2P = (P × R × 16)/100 => R = 200/16 = 12.5% per annum.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-169",
+          "examTag": "OPSC ASO Maths",
+          "subject": "Mathematics",
+          "question": "The ratio of present ages of Asha and Priya is 4 : 5. After 6 years, the ratio becomes 5 : 6. Find Priya’s present age.",
+          "options": [
+            "24 years",
+            "28 years",
+            "30 years",
+            "36 years"
+          ],
+          "answerIndex": 2,
+          "explanation": "(4x+6)/(5x+6) = 5/6 => 24x+36 = 25x+30 => x=6. Priya = 5×6 = 30 years.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-170",
+          "examTag": "OPSC ASO Maths",
+          "subject": "Mathematics",
+          "question": "If x + (1/x) = 5, find the value of x² + (1/x²).",
+          "options": [
+            "21",
+            "23",
+            "25",
+            "27"
+          ],
+          "answerIndex": 1,
+          "explanation": "Squaring both sides: x² + 2 + 1/x² = 25 => x² + 1/x² = 23.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-171",
+          "examTag": "OPSC ASO Maths",
+          "subject": "Mathematics",
+          "question": "An ASO candidate saves 25% of his monthly salary. If his monthly expenditure is Rs 36,000, what is his total monthly salary?",
+          "options": [
+            "Rs 45,000",
+            "Rs 48,000",
+            "Rs 50,000",
+            "Rs 54,000"
+          ],
+          "answerIndex": 1,
+          "explanation": "75% of salary = 36,000 => 100% = (36,000 × 100)/75 = Rs 48,000.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-172",
+          "examTag": "OPSC ASO Maths",
+          "subject": "Mathematics",
+          "question": "Find the value of (0.8 × 0.8 − 0.2 × 0.2) / (0.8 + 0.2).",
+          "options": [
+            "0.4",
+            "0.6",
+            "0.8",
+            "1.0"
+          ],
+          "answerIndex": 1,
+          "explanation": "(a² − b²)/(a + b) = a − b = 0.8 − 0.2 = 0.6.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-173",
+          "examTag": "OPSC ASO Maths",
+          "subject": "Mathematics",
+          "question": "A cylindrical water tank has radius 7 m and height 10 m. Find its total curved surface area (π = 22/7).",
+          "options": [
+            "220 sq m",
+            "440 sq m",
+            "660 sq m",
+            "880 sq m"
+          ],
+          "answerIndex": 1,
+          "explanation": "Curved Surface Area = 2πrh = 2 × (22/7) × 7 × 10 = 440 sq m.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-174",
+          "examTag": "OPSC ASO Maths",
+          "subject": "Mathematics",
+          "question": "Find the probability of drawing a King from a well-shuffled standard deck of 52 playing cards.",
+          "options": [
+            "1/13",
+            "1/26",
+            "1/4",
+            "4/13"
+          ],
+          "answerIndex": 0,
+          "explanation": "There are 4 Kings in 52 cards => 4/52 = 1/13.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-175",
+          "examTag": "OPSC ASO Maths",
+          "subject": "Mathematics",
+          "question": "If selling 15 notebooks yields a profit equal to the cost price of 3 notebooks, find the gain percentage.",
+          "options": [
+            "15%",
+            "20%",
+            "25%",
+            "30%"
+          ],
+          "answerIndex": 1,
+          "explanation": "Profit% = (3 / 15) × 100 = 20%.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-176",
+          "examTag": "OPSC ASO Maths",
+          "subject": "Mathematics",
+          "question": "The average weight of 12 students increases by 1.5 kg when a new student replaces one weighing 45 kg. What is the weight of the new student?",
+          "options": [
+            "58 kg",
+            "60 kg",
+            "63 kg",
+            "66 kg"
+          ],
+          "answerIndex": 2,
+          "explanation": "Total increase = 12 × 1.5 = 18 kg. New weight = 45 + 18 = 63 kg.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-177",
+          "examTag": "OPSC ASO Maths",
+          "subject": "Mathematics",
+          "question": "What is the remainder when 47² + 3 is divided by 46?",
+          "options": [
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "answerIndex": 2,
+          "explanation": "47 ≡ 1 (mod 46) => (1² + 3) mod 46 = 4.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-178",
+          "examTag": "OPSC ASO Maths",
+          "subject": "Mathematics",
+          "question": "Two cars start from A and B 210 km apart towards each other at 40 km/h and 30 km/h. After how many hours do they meet?",
+          "options": [
+            "2 hours",
+            "2.5 hours",
+            "3 hours",
+            "3.5 hours"
+          ],
+          "answerIndex": 2,
+          "explanation": "Relative speed = 40 + 30 = 70 km/h. Time = 210 / 70 = 3 hours.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-179",
+          "examTag": "OPSC ASO Maths",
+          "subject": "Mathematics",
+          "question": "If log10(x) = 3, what is the value of x?",
+          "options": [
+            "30",
+            "100",
+            "300",
+            "1000"
+          ],
+          "answerIndex": 3,
+          "explanation": "log10(x) = 3 => x = 10³ = 1000.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-180",
+          "examTag": "OPSC ASO Maths",
+          "subject": "Mathematics",
+          "question": "How many diagonal lines can be drawn inside a regular hexagon (6 sides)?",
+          "options": [
+            "6",
+            "9",
+            "12",
+            "15"
+          ],
+          "answerIndex": 1,
+          "explanation": "Diagonals = n(n − 3)/2 = 6(3)/2 = 9.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-181",
+          "examTag": "OPSC ASO English",
+          "subject": "English",
+          "question": "Choose the correct antonym for \"CANDID\":",
+          "options": [
+            "Frank",
+            "Deceitful",
+            "Honest",
+            "Blunt"
+          ],
+          "answerIndex": 1,
+          "explanation": "Candid means frank and truthful; deceitful is its exact opposite.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-182",
+          "examTag": "OPSC ASO English",
+          "subject": "English",
+          "question": "Spot the grammatically correct sentence:",
+          "options": [
+            "Neither of the officers were present today.",
+            "Neither of the officers was present today.",
+            "Neither of the officers have present today.",
+            "Neither of the officer was present today."
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Neither of + plural noun\" takes a singular verb (\"was\").",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-183",
+          "examTag": "OPSC ASO English",
+          "subject": "English",
+          "question": "Fill in the blank: \"She has been preparing for OPSC ASO ___ two years.\"",
+          "options": [
+            "since",
+            "for",
+            "from",
+            "by"
+          ],
+          "answerIndex": 1,
+          "explanation": "Use \"for\" with a duration of time (\"two years\"); use \"since\" with a starting point.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-184",
+          "examTag": "OPSC ASO English",
+          "subject": "English",
+          "question": "Choose the idiom meaning of \"To burn the midnight oil\":",
+          "options": [
+            "To waste fuel carelessly",
+            "To work or study late into the night",
+            "To protest angrily",
+            "To start a fire"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Burn the midnight oil\" means reading or working late into the night.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-185",
+          "examTag": "OPSC ASO English",
+          "subject": "English",
+          "question": "Convert to direct speech: The Section Officer ordered the clerk to submit the register immediately.",
+          "options": [
+            "The Section Officer said to the clerk, \"Submit the register immediately.\"",
+            "The Section Officer asked the clerk, \"Did you submit the register?\"",
+            "The Section Officer requested, \"Submit register please.\"",
+            "The Section Officer said, \"You submitted the register.\""
+          ],
+          "answerIndex": 0,
+          "explanation": "Imperative reporting verb \"ordered ... to submit\" turns into direct command: \"Submit the register immediately.\"",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-186",
+          "examTag": "OPSC ASO English",
+          "subject": "English",
+          "question": "One-word substitution for \"Government by a small group of powerful people\":",
+          "options": [
+            "Democracy",
+            "Autocracy",
+            "Oligarchy",
+            "Theocracy"
+          ],
+          "answerIndex": 2,
+          "explanation": "Oligarchy means rule by a small elite group; autocracy is one-person rule; theocracy is religious rule.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-187",
+          "examTag": "OPSC ASO English",
+          "subject": "English",
+          "question": "Select the correctly spelled word:",
+          "options": [
+            "Bureaucrasy",
+            "Bureaucracy",
+            "Burocracy",
+            "Beaureaucray"
+          ],
+          "answerIndex": 1,
+          "explanation": "Correct spelling is B-u-r-e-a-u-c-r-a-c-y.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-188",
+          "examTag": "OPSC ASO English",
+          "subject": "English",
+          "question": "Complete the sentence with the right modal: \"Hardly had he reached the hall ___ the bell rang.\"",
+          "options": [
+            "than",
+            "when",
+            "while",
+            "then"
+          ],
+          "answerIndex": 1,
+          "explanation": "Correlative conjunction: \"Hardly/Scarcely ... when\" (whereas \"No sooner ... than\").",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-189",
+          "examTag": "OPSC ASO English",
+          "subject": "English",
+          "question": "Synonym of \"PRAGMATIC\":",
+          "options": [
+            "Impractical",
+            "Realistic & practical",
+            "Stubborn",
+            "Foolish"
+          ],
+          "answerIndex": 1,
+          "explanation": "Pragmatic means dealing with affairs sensibly and realistically.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-190",
+          "examTag": "OPSC ASO English",
+          "subject": "English",
+          "question": "Identify the figure of speech in: \"The Secretariat building stood as a silent sentinel.\"",
+          "options": [
+            "Simile",
+            "Alliteration & Metaphor",
+            "Oxymoron",
+            "Onomatopoeia"
+          ],
+          "answerIndex": 1,
+          "explanation": "Direct implicit comparison without \"like\" plus repeated \"s\" sounds exemplify metaphor and alliteration.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-191",
+          "examTag": "OPSC ASO Odia",
+          "subject": "Odia Language",
+          "question": "ଓଡ଼ିଆରେ \"ଦୁର୍ଜନ\" ଶବ୍ଦର ସନ୍ଧି ବିଚ୍ଛେଦ କ’ଣ?",
+          "options": [
+            "ଦୁର୍ + ଜନ",
+            "ଦୁଃ + ଜନ",
+            "ଦୂ + ଜନ",
+            "ଦୁ + ଅଜନ"
+          ],
+          "answerIndex": 1,
+          "explanation": "ବିସର୍ଗ ସନ୍ଧି ନିୟମ ଅନୁସାରେ \"ଦୁଃ + ଜନ = ଦୁର୍ଜନ\" ଅଟେ।",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-192",
+          "examTag": "OPSC ASO Odia",
+          "subject": "Odia Language",
+          "question": "\"ଆକାଶକୁସୁମ\" ରୂଢ଼ିର ଅର୍ଥ କ’ଣ?",
+          "options": [
+            "ସୁନ୍ଦର ଫୁଲ",
+            "ଅସମ୍ଭବ ବସ୍ତୁ ବା କଳ୍ପନା",
+            "ଆକାଶର ତାରା",
+            "ମେଘମାଳା"
+          ],
+          "answerIndex": 1,
+          "explanation": "ଆକାଶରେ ଫୁଲ ଫୁଟିବା ସମ୍ଭବ ନୁହେଁ — ତେଣୁ \"ଆକାଶକୁସୁମ\" ଅର୍ଥ ଅସମ୍ଭବ ବା ଅଳୀକ କଳ୍ପନା।",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-193",
+          "examTag": "OPSC ASO Odia",
+          "subject": "Odia Language",
+          "question": "\"ଚନ୍ଦ୍ରଶେଖର\" କେଉଁ ସମାସର ଉଦାହରଣ ଅଟେ?",
+          "options": [
+            "ତତ୍‌ପୁରୁଷ",
+            "ବହୁବ୍ରୀହି ସମାସ",
+            "ଦ୍ୱିଗୁ",
+            "ଅବ୍ୟୟୀଭାବ"
+          ],
+          "answerIndex": 1,
+          "explanation": "ଚନ୍ଦ୍ର ଅଛି ଶେଖର (ମସ୍ତକ) ରେ ଯାହାଙ୍କର (ଶିବ) — ଅନ୍ୟ ପଦ ପ୍ରଧାନ ହେତୁ ବହୁବ୍ରୀହି ସମାସ।",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-194",
+          "examTag": "OPSC ASO Odia",
+          "subject": "Odia Language",
+          "question": "\"ଗଛରୁ ପତ୍ର ଝଡ଼ିଲା\" — ଏଠାରେ \"ଗଛରୁ\" କେଉଁ କାରକ?",
+          "options": [
+            "କରଣ କାରକ",
+            "ଅପାଦାନ କାରକ",
+            "ଅଧିକରଣ କାରକ",
+            "କର୍ମ କାରକ"
+          ],
+          "answerIndex": 1,
+          "explanation": "ବିଚ୍ଛେଦ ବା ଅଲଗା ହେବା ଅର୍ଥରେ \"ଗଛରୁ\" ଅପାଦାନ କାରକ (ପଞ୍ଚମୀ ବିଭକ୍ତି) ଅଟେ।",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-195",
+          "examTag": "OPSC ASO Odia",
+          "subject": "Odia Language",
+          "question": "ନିମ୍ନଲିଖିତ ମଧ୍ୟରୁ କେଉଁଟି \"ସମୁଦ୍ର\" ର ପ୍ରତିଶବ୍ଦ ନୁହେଁ?",
+          "options": [
+            "ଜଳଧି",
+            "ସାଗର",
+            "ରତ୍ନାକର",
+            "ନିଶାକର"
+          ],
+          "answerIndex": 3,
+          "explanation": "ନିଶାକର ଚନ୍ଦ୍ରର ପ୍ରତିଶବ୍ଦ ଅଟେ; ଜଳଧି, ସାଗର ଓ ରତ୍ନାକର ସମୁଦ୍ରର ପ୍ରତିଶବ୍ଦ।",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-196",
+          "examTag": "OPSC ASO Odia",
+          "subject": "Odia Language",
+          "question": "\"ଯିଏ ସବୁକିଛି ଜାଣେ\" — ଏକ ପଦରେ କ’ଣ କୁହାଯାଏ?",
+          "options": [
+            "ଅଜ୍ଞ",
+            "ସର୍ବଜ୍ଞ",
+            "ବିଜ୍ଞ",
+            "ମୂର୍ଖ"
+          ],
+          "answerIndex": 1,
+          "explanation": "ସବୁକିଛି ଜାଣୁଥିବା ବ୍ୟକ୍ତିକୁ \"ସର୍ବଜ୍ଞ\" କୁହାଯାଏ।",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-197",
+          "examTag": "OPSC ASO Odia",
+          "subject": "Odia Language",
+          "question": "ନିମ୍ନଲିଖିତ ମଧ୍ୟରୁ କେଉଁ ଶବ୍ଦଟି ଶୁଦ୍ଧ ଅଟେ?",
+          "options": [
+            "ଭୌଗଳିକ",
+            "ଭୌଗୋଳିକ",
+            "ଭୋଗଳିକ",
+            "ଭୌଗୌଳିକ"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"ଭୂଗୋଳ + ଇକ = ଭୌଗୋଳିକ\" ହେଉଛି ଶୁଦ୍ଧ ବନାନ।",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-198",
+          "examTag": "OPSC ASO Odia",
+          "subject": "Odia Language",
+          "question": "\"ନୂତନ\" ଶବ୍ଦର ବିପରୀତ ଅର୍ଥବୋଧକ ଶବ୍ଦ କ’ଣ?",
+          "options": [
+            "ନବୀନ",
+            "ପୁରାତନ",
+            "ସନାତନ",
+            "ଅନ୍ୟତନ"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"ନୂତନ\" ର ବିପରୀତ ଶବ୍ଦ ହେଉଛି \"ପୁରାତନ\" ବା \"ପ୍ରାଚୀନ\"।",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-199",
+          "examTag": "OPSC ASO Odia",
+          "subject": "Odia Language",
+          "question": "\"ପ୍ରତିଦିନ\" ଶବ୍ଦଟି କେଉଁ ସମାସ ଅଟେ?",
+          "options": [
+            "ଦ୍ୱନ୍ଦ୍ୱ",
+            "ଅବ୍ୟୟୀଭାବ ସମାସ",
+            "କର୍ମଧାରୟ",
+            "ଦ୍ୱିଗୁ"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"ଦିନକୁ ଦିନ\" (ବୀପ୍ସା ଅର୍ଥରେ ପ୍ରତି ଅବ୍ୟୟ ପୂର୍ବରେ ଥିବାରୁ) ଅବ୍ୟୟୀଭାବ ସମାସ ଅଟେ।",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-200",
+          "examTag": "OPSC ASO Odia",
+          "subject": "Odia Language",
+          "question": "ଆଧୁନିକ ଓଡ଼ିଆ ଗଦ୍ୟ ସାହିତ୍ୟର ଜନକ (ଭାରତୀୟ ଉପନ୍ୟାସ ଧାରାର ଅନ୍ୟତମ ପ୍ରବର୍ତ୍ତକ) ଭାବେ କିଏ ପରିଚିତ?",
+          "options": [
+            "ଗୋପୀନାଥ ମହାନ୍ତି",
+            "ଫକୀର ମୋହନ ସେନାପତି",
+            "ରାଧାନାଥ ରାୟ",
+            "ଗଙ୍ଗାଧର ମେହେର"
+          ],
+          "answerIndex": 1,
+          "explanation": "ବ୍ୟାସକବି ଫକୀର ମୋହନ ସେନାପତି (\"ରେବତୀ\", \"ଛ ମାଣ ଆଠ ଗୁଣ୍ଠ\") ଆଧୁନିକ ଓଡ଼ିଆ ଗଦ୍ୟର ଜନକ।",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
         }
       ],
       "officialFullCount": 100
@@ -3984,9 +6085,10 @@
       "accentHue": "teal",
       "syllabusTags": [
         "OSSC CGL 150Q Prelims",
-        "Maths & DI 65Q",
-        "Computer & Odisha CA",
-        "Reasoning 35Q"
+        "6 Full Mocks",
+        "Maths & DI 85Q",
+        "Computer & CA 115Q",
+        "Reasoning 50Q"
       ],
       "questions": [
         {
@@ -6838,6 +8940,906 @@
           "answerIndex": 1,
           "explanation": "Amount = 10000 × 1.1 × 1.1 = 12,100 -> CI = 12,100 − 10,000 = Rs 2,100.",
           "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "cgl-191",
+          "examTag": "OSSC CGL CA",
+          "subject": "Odisha GK & CA",
+          "question": "Odisha’s coastal \"Paradip Port Authority\" handles maximum cargo volume primarily across which mineral & energy group?",
+          "options": [
+            "Gold bullion & spices",
+            "Thermal coal, iron ore, POL & fertilizers",
+            "Timber logs",
+            "Coffee beans"
+          ],
+          "answerIndex": 1,
+          "explanation": "Paradip Port is one of India’s top major ports handling bulk coal, iron ore, crude oil/POL, and industrial cargo.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "cgl-192",
+          "examTag": "OSSC CGL Odisha GK",
+          "subject": "Odisha GK & CA",
+          "question": "Which river originates in the Dandakaranya / Kalahandi hills of Odisha and enters Godavari basin via Andhra Pradesh?",
+          "options": [
+            "Subarnarekha",
+            "Sabari / Indravati",
+            "Baitarani",
+            "Budhabalanga"
+          ],
+          "answerIndex": 1,
+          "explanation": "Indravati and Sabari/Kolab originate in Odisha (Kalahandi/Koraput) and join the Godavari river system.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "cgl-193",
+          "examTag": "OSSC CGL GK",
+          "subject": "Odisha GK & CA",
+          "question": "What is the State Bird and State Animal of Odisha respectively?",
+          "options": [
+            "Peacock & Tiger",
+            "Indian Roller (Bhadabhadalia) & Sambar Deer",
+            "Flamingo & Elephant",
+            "Crane & Blackbuck"
+          ],
+          "answerIndex": 1,
+          "explanation": "Odisha’s official State Bird is the Indian Roller (Bhadabhadalia), State Animal is Sambar Deer, State Tree is Ashwatha (Sacred Fig), and State Flower is Ashoka.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "cgl-194",
+          "examTag": "OSSC CGL Odisha GK",
+          "subject": "Odisha GK & CA",
+          "question": "Which iconic fair held on the Mahanadi riverbed in Cuttack every Kartika Purnima commemorates Odisha’s maritime trade legacy?",
+          "options": [
+            "Dhanu Yatra",
+            "Bali Yatra",
+            "Chatar Yatra",
+            "Joranda Mela"
+          ],
+          "answerIndex": 1,
+          "explanation": "Cuttack Bali Yatra celebrates Sadhabas’ ancient voyages across the Bay of Bengal to Southeast Asian islands.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "cgl-195",
+          "examTag": "OSSC CGL CA",
+          "subject": "Odisha GK & CA",
+          "question": "Which Indian supercomputing / high-speed UPI rail-ticketing platform launched by IRCTC serves digital ticket bookings nationwide?",
+          "options": [
+            "RailOne / SwaRail & IRCTC Next Gen",
+            "BhimAir",
+            "VahanPay",
+            "DigiPort"
+          ],
+          "answerIndex": 0,
+          "explanation": "IRCTC and CRIS modernized integrated passenger ticketing with RailOne / SwaRail digital services.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "cgl-196",
+          "examTag": "OSSC CGL Odisha GK",
+          "subject": "Odisha GK & CA",
+          "question": "Who was the architect-ruler of the Suryavanshi Gajapati Dynasty who extended Odisha’s empire from the Ganga to the Kaveri?",
+          "options": [
+            "Kapilendra Deva",
+            "Mukunda Deva",
+            "Yayati Keshari",
+            "Bhanudeva IV"
+          ],
+          "answerIndex": 0,
+          "explanation": "Kapilendra Deva (r. 1434–1467 CE) founded the Suryavanshi Gajapati Dynasty and built Odisha’s peak medieval empire.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "cgl-197",
+          "examTag": "OSSC CGL GK",
+          "subject": "Odisha GK & CA",
+          "question": "In Odisha, the \"Panchayat Samiti\" functions at which administrative level?",
+          "options": [
+            "Village Cluster",
+            "Block Level",
+            "District Level",
+            "State Assembly"
+          ],
+          "answerIndex": 1,
+          "explanation": "Panchayat Samiti is the middle tier operating at the Community Development Block level (314 blocks in Odisha).",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "cgl-198",
+          "examTag": "OSSC CGL CA",
+          "subject": "Odisha GK & CA",
+          "question": "Which international organization partners with India and Odisha on Cyclone Resilient Housing & Disaster Risk Reduction models praised globally?",
+          "options": [
+            "WHO only",
+            "UNDRR (United Nations Office for Disaster Risk Reduction)",
+            "WTO",
+            "ICAO"
+          ],
+          "answerIndex": 1,
+          "explanation": "UNDRR has repeatedly recognized Odisha’s \"Zero Casualty\" cyclone warning and shelter management approach.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "cgl-199",
+          "examTag": "OSSC CGL Odisha GK",
+          "subject": "Odisha GK & CA",
+          "question": "Which ancient rock-cut Jaina cave complex sits opposite Udayagiri across a narrow road near Bhubaneswar?",
+          "options": [
+            "Ajanta Caves",
+            "Khandagiri Caves",
+            "Barabar Caves",
+            "Elephanta Caves"
+          ],
+          "answerIndex": 1,
+          "explanation": "Udayagiri (18 caves) and Khandagiri (15 caves) twin hills served Jaina ascetics from the 2nd–1st century BCE onward.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "cgl-200",
+          "examTag": "OSSC CGL CA",
+          "subject": "Odisha GK & CA",
+          "question": "What does the \"e-Shram\" national portal registered across Indian states maintain?",
+          "options": [
+            "Stock exchange listings",
+            "National database of unorganized sector workers",
+            "Passport renewals",
+            "Import duties"
+          ],
+          "answerIndex": 1,
+          "explanation": "e-Shram maintains a centralized Aadhaar-seeded registry of unorganized workers (construction, migrant, farm, gig) for welfare schemes.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "cgl-201",
+          "examTag": "OSSC CGL GK",
+          "subject": "Odisha GK & CA",
+          "question": "Which district in Odisha is home to the \"Gupteswar\" limestone Shiva cave shrine in the Eastern Ghats?",
+          "options": [
+            "Koraput (Boipariguda)",
+            "Puri",
+            "Kendrapara",
+            "Bhadrak"
+          ],
+          "answerIndex": 0,
+          "explanation": "Gupteswar Cave Shrine lies in Koraput district along the Kolab/Sabari forested valley.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "cgl-202",
+          "examTag": "OSSC CGL CA",
+          "subject": "Odisha GK & CA",
+          "question": "Which Indian Olympic javelin star & Tokyo gold medalist also won silver at Paris 2024 Olympics?",
+          "options": [
+            "Abhinav Bindra",
+            "Neeraj Chopra",
+            "Praveen Kumar",
+            "Manu Bhaker"
+          ],
+          "answerIndex": 1,
+          "explanation": "Neeraj Chopra won Olympic Gold at Tokyo 2020 and Silver at Paris 2024 in men’s javelin throw.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "cgl-203",
+          "examTag": "OSSC CGL Odisha GK",
+          "subject": "Odisha GK & CA",
+          "question": "The Silver Filigree (\"Tarakasi\") craft recently granted Geographical Indication (GI) tag belongs exclusively to which historic Odisha city?",
+          "options": [
+            "Cuttack",
+            "Sambalpur",
+            "Berhampur",
+            "Rourkela"
+          ],
+          "answerIndex": 0,
+          "explanation": "Cuttack’s centuries-old Rupa Tarakasi (Silver Filigree) craft received GI tag status in 2024.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "cgl-204",
+          "examTag": "OSSC CGL GK",
+          "subject": "Odisha GK & CA",
+          "question": "How many districts are there in the State of Odisha currently for civil administration?",
+          "options": [
+            "24 districts",
+            "28 districts",
+            "30 districts",
+            "33 districts"
+          ],
+          "answerIndex": 2,
+          "explanation": "Odisha was reorganized from 13 districts into 30 districts during 1992–1994.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "cgl-205",
+          "examTag": "OSSC CGL CA",
+          "subject": "Odisha GK & CA",
+          "question": "Which Indian space vehicle carried the Aditya-L1 mission into orbit in September 2023?",
+          "options": [
+            "GSLV Mk III",
+            "PSLV-C57",
+            "SSLV-D1",
+            "ASLV"
+          ],
+          "answerIndex": 1,
+          "explanation": "ISRO’s Polar Satellite Launch Vehicle PSLV-C57 successfully launched Aditya-L1 on 2 September 2023.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "cgl-206",
+          "examTag": "OSSC CGL Computer",
+          "subject": "Computer Awareness",
+          "question": "In Microsoft Excel, what symbol locks a row or column reference into an Absolute Reference (e.g., $A$1)?",
+          "options": [
+            "@",
+            "#",
+            "$",
+            "%"
+          ],
+          "answerIndex": 2,
+          "explanation": "Dollar sign ($) creates absolute cell references ($A$1) that do not shift when formulas are copied across cells.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "cgl-207",
+          "examTag": "OSSC CGL Computer",
+          "subject": "Computer Awareness",
+          "question": "Which port number does standard HTTPS web traffic use by default?",
+          "options": [
+            "21",
+            "25",
+            "80",
+            "443"
+          ],
+          "answerIndex": 3,
+          "explanation": "HTTPS uses TCP port 443 (HTTP uses port 80, SMTP port 25, FTP port 21).",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "cgl-208",
+          "examTag": "OSSC CGL Computer",
+          "subject": "Computer Awareness",
+          "question": "What type of malware encrypts a victim’s hard drive and demands cryptocurrency payment to restore access?",
+          "options": [
+            "Spyware",
+            "Ransomware",
+            "Adware",
+            "Worm only"
+          ],
+          "answerIndex": 1,
+          "explanation": "Ransomware locks files using strong encryption and demands ransom for the decryption key.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "cgl-209",
+          "examTag": "OSSC CGL Computer",
+          "subject": "Computer Awareness",
+          "question": "Which SQL command removes rows from an existing database table based on a WHERE condition without deleting the table schema?",
+          "options": [
+            "DROP TABLE",
+            "DELETE",
+            "ALTER",
+            "CREATE"
+          ],
+          "answerIndex": 1,
+          "explanation": "DELETE FROM table WHERE ... removes matching rows; DROP deletes the entire table definition and data.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "cgl-210",
+          "examTag": "OSSC CGL Computer",
+          "subject": "Computer Awareness",
+          "question": "In computer displays, what does \"RGB\" stand for in additive color mixing?",
+          "options": [
+            "Red, Gray, Black",
+            "Red, Green, Blue",
+            "Real Graphics Bus",
+            "Raster Grid Buffer"
+          ],
+          "answerIndex": 1,
+          "explanation": "Digital screens mix Red, Green, and Blue subpixels to produce millions of colors.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "cgl-211",
+          "examTag": "OSSC CGL Computer",
+          "subject": "Computer Awareness",
+          "question": "Which shortcut key toggles Full-Screen Slideshow from the very first slide in Microsoft PowerPoint?",
+          "options": [
+            "Shift + F5",
+            "F5",
+            "Ctrl + F5",
+            "Alt + S"
+          ],
+          "answerIndex": 1,
+          "explanation": "F5 starts a slideshow from Slide 1; Shift + F5 starts from the current slide.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "cgl-212",
+          "examTag": "OSSC CGL Computer",
+          "subject": "Computer Awareness",
+          "question": "What does DNS resolve on the Internet?",
+          "options": [
+            "MAC addresses into USB ports",
+            "Human-readable domain names into numerical IP addresses",
+            "PDFs into DOCX",
+            "AC power into DC"
+          ],
+          "answerIndex": 1,
+          "explanation": "Domain Name System (DNS) translates hostnames like beheradilip31-ux.github.io into routable IP addresses.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "cgl-213",
+          "examTag": "OSSC CGL Computer",
+          "subject": "Computer Awareness",
+          "question": "Which operating system kernel originally powered Android smartphones worldwide?",
+          "options": [
+            "BSD FreeKernel",
+            "Linux Kernel",
+            "Windows NT Kernel",
+            "DOS Kernel"
+          ],
+          "answerIndex": 1,
+          "explanation": "Android runs atop a customized Linux kernel for hardware abstraction, process management, and memory isolation.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "cgl-214",
+          "examTag": "OSSC CGL Computer",
+          "subject": "Computer Awareness",
+          "question": "In Boolean logic gates, which gate outputs TRUE (1) ONLY when BOTH inputs are TRUE (1)?",
+          "options": [
+            "OR Gate",
+            "XOR Gate",
+            "AND Gate",
+            "NOR Gate"
+          ],
+          "answerIndex": 2,
+          "explanation": "An AND gate outputs 1 solely when every input equals 1.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "cgl-215",
+          "examTag": "OSSC CGL Computer",
+          "subject": "Computer Awareness",
+          "question": "What is a \"Cookie\" stored by a web browser during internet browsing?",
+          "options": [
+            "A CPU cooling heatsink",
+            "A small text key-value piece saved locally to remember session/preferences",
+            "An antivirus USB dongle",
+            "A video codec"
+          ],
+          "answerIndex": 1,
+          "explanation": "HTTP cookies persist login session tokens, cart items, and preferences between browser requests.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "cgl-216",
+          "examTag": "OSSC CGL Arithmetic",
+          "subject": "Arithmetic",
+          "question": "A sum invested at Compound Interest doubles itself in 5 years. In how many years will it become 8 times at the same annual rate?",
+          "options": [
+            "12 years",
+            "15 years",
+            "20 years",
+            "25 years"
+          ],
+          "answerIndex": 1,
+          "explanation": "2^1 in 5 yrs => 8 = 2^3 takes 3 × 5 = 15 years.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "cgl-217",
+          "examTag": "OSSC CGL Arithmetic",
+          "subject": "Arithmetic",
+          "question": "A mixture of 60 litres contains milk and water in the ratio 3 : 2. How much water must be added to make the ratio 1 : 1?",
+          "options": [
+            "8 litres",
+            "10 litres",
+            "12 litres",
+            "15 litres"
+          ],
+          "answerIndex": 2,
+          "explanation": "Milk = 36 L, Water = 24 L. To make 1:1 (36:36), add 36 − 24 = 12 litres of water.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "cgl-218",
+          "examTag": "OSSC CGL Arithmetic",
+          "subject": "Arithmetic",
+          "question": "By selling a bicycle for Rs 4,500, a trader loses 10%. At what price should he sell it to gain 20%?",
+          "options": [
+            "Rs 5,500",
+            "Rs 5,800",
+            "Rs 6,000",
+            "Rs 6,400"
+          ],
+          "answerIndex": 2,
+          "explanation": "CP = 4500 / 0.9 = 5,000. Target SP (20% gain) = 5000 × 1.2 = Rs 6,000.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "cgl-219",
+          "examTag": "OSSC CGL Arithmetic",
+          "subject": "Arithmetic",
+          "question": "Find the unit digit of the product 23^45 × 17^12.",
+          "options": [
+            "1",
+            "3",
+            "7",
+            "9"
+          ],
+          "answerIndex": 1,
+          "explanation": "Cycle of 3 repeats every 4: 45 mod 4 = 1 => 3^1 = 3. Cycle of 7: 12 mod 4 = 0 => 7^4 ends in 1. 3 × 1 = 3.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "cgl-220",
+          "examTag": "OSSC CGL Arithmetic",
+          "subject": "Arithmetic",
+          "question": "A man covers half of a journey at 30 km/h and the remaining half at 60 km/h. What is his average speed for the whole trip?",
+          "options": [
+            "40 km/h",
+            "42 km/h",
+            "45 km/h",
+            "48 km/h"
+          ],
+          "answerIndex": 0,
+          "explanation": "Harmonic mean = 2xy/(x+y) = (2 × 30 × 60)/90 = 40 km/h.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "cgl-221",
+          "examTag": "OSSC CGL Arithmetic",
+          "subject": "Arithmetic",
+          "question": "If the diagonal of a square hall is 12√2 metres, find the area of the hall.",
+          "options": [
+            "72 sq m",
+            "144 sq m",
+            "196 sq m",
+            "288 sq m"
+          ],
+          "answerIndex": 1,
+          "explanation": "Diagonal = a√2 = 12√2 => Side a = 12 m. Area = 12² = 144 sq m.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "cgl-222",
+          "examTag": "OSSC CGL Arithmetic",
+          "subject": "Arithmetic",
+          "question": "If 30% of (A − B) = 18% of (A + B), find the ratio A : B.",
+          "options": [
+            "2 : 1",
+            "3 : 1",
+            "4 : 1",
+            "5 : 2"
+          ],
+          "answerIndex": 2,
+          "explanation": "5(A − B) = 3(A + B) => 2A = 8B => A : B = 4 : 1.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "cgl-223",
+          "examTag": "OSSC CGL Arithmetic",
+          "subject": "Arithmetic",
+          "question": "Find the value of √(176 + √2401).",
+          "options": [
+            "12",
+            "13",
+            "14",
+            "15"
+          ],
+          "answerIndex": 3,
+          "explanation": "√2401 = 49. 176 + 49 = 225. √225 = 15.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "cgl-224",
+          "examTag": "OSSC CGL Arithmetic",
+          "subject": "Arithmetic",
+          "question": "A bag holds Rs 1, 50-paise, and 25-paise coins in ratio 2 : 3 : 5 totaling Rs 114. How many 50-paise coins are in the bag?",
+          "options": [
+            "36",
+            "54",
+            "72",
+            "90"
+          ],
+          "answerIndex": 2,
+          "explanation": "Value = 2x + 1.5x + 1.25x = 4.75x = 114 => x = 24. 50p coins = 3x = 72.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "cgl-225",
+          "examTag": "OSSC CGL Arithmetic",
+          "subject": "Arithmetic",
+          "question": "What is the difference between Simple Interest and Compound Interest on Rs 8,000 for 2 years at 5% p.a.?",
+          "options": [
+            "Rs 10",
+            "Rs 20",
+            "Rs 25",
+            "Rs 40"
+          ],
+          "answerIndex": 1,
+          "explanation": "Difference for 2 yrs = P(R/100)² = 8000 × (0.05)² = 8000 × 0.0025 = Rs 20.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "cgl-226",
+          "examTag": "OSSC CGL Reasoning",
+          "subject": "Reasoning",
+          "question": "Complete the series: 5, 11, 24, 51, 106, ?",
+          "options": [
+            "212",
+            "215",
+            "217",
+            "221"
+          ],
+          "answerIndex": 2,
+          "explanation": "Pattern: ×2+1, ×2+2, ×2+3, ×2+4, ×2+5 => 106×2 + 5 = 217.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "cgl-227",
+          "examTag": "OSSC CGL Reasoning",
+          "subject": "Reasoning",
+          "question": "Choose the related pair: Microscope : Biology :: Telescope : ?",
+          "options": [
+            "Geology",
+            "Astronomy",
+            "Anatomy",
+            "Economics"
+          ],
+          "answerIndex": 1,
+          "explanation": "Microscope studies microscopic organisms in Biology; Telescope studies celestial bodies in Astronomy.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "cgl-228",
+          "examTag": "OSSC CGL Reasoning",
+          "subject": "Reasoning",
+          "question": "In a code language, \"PEN\" is coded as 35 (sum of A=1..Z=26). How is \"BOOK\" coded?",
+          "options": [
+            "41",
+            "43",
+            "45",
+            "47"
+          ],
+          "answerIndex": 1,
+          "explanation": "B(2) + O(15) + O(15) + K(11) = 43.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "cgl-229",
+          "examTag": "OSSC CGL Reasoning",
+          "subject": "Reasoning",
+          "question": "Find the odd number out: 121, 169, 289, 325, 361",
+          "options": [
+            "121",
+            "169",
+            "325",
+            "361"
+          ],
+          "answerIndex": 2,
+          "explanation": "121(11²), 169(13²), 289(17²), 361(19²) are prime squares; 325 is not a square.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "cgl-230",
+          "examTag": "OSSC CGL Reasoning",
+          "subject": "Reasoning",
+          "question": "If facing South, you turn 135° clockwise and then 90° counter-clockwise. Which direction are you facing now?",
+          "options": [
+            "North-West",
+            "South-West",
+            "West",
+            "South-East"
+          ],
+          "answerIndex": 1,
+          "explanation": "Net turn from South: 135° − 90° = 45° clockwise from South => South-West.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "cgl-231",
+          "examTag": "OSSC CGL Reasoning",
+          "subject": "Reasoning",
+          "question": "Venn diagram relation: Which three items correctly form \"One class completely inside another, third completely separate\"?",
+          "options": [
+            "Dogs, Animals, Cars",
+            "Teachers, Writers, Singers",
+            "Odisha, Cuttack, Puri",
+            "Fruits, Apples, Red items"
+          ],
+          "answerIndex": 0,
+          "explanation": "All Dogs are Animals, while Cars are completely separate from both.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "cgl-232",
+          "examTag": "OSSC CGL Reasoning",
+          "subject": "Reasoning",
+          "question": "Complete the alphabetical cluster: BDF, HJL, NPR, ?",
+          "options": [
+            "TVX",
+            "SUV",
+            "TUV",
+            "UXZ"
+          ],
+          "answerIndex": 0,
+          "explanation": "Each letter advances +6 per triplet: B(+6)=H(+6)=N(+6)=T; D->J->P->V; F->L->R->X => TVX.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "cgl-233",
+          "examTag": "OSSC CGL Reasoning",
+          "subject": "Reasoning",
+          "question": "If M is the brother of K, K is the daughter of R, and R is the husband of S, how is S related to M?",
+          "options": [
+            "Sister",
+            "Aunt",
+            "Mother",
+            "Grandmother"
+          ],
+          "answerIndex": 2,
+          "explanation": "R is father of K and M; S is R’s wife, so S is the Mother of M.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "cgl-234",
+          "examTag": "OSSC CGL Reasoning",
+          "subject": "Reasoning",
+          "question": "Five friends sit facing North: P is left of Q, R is between Q and S, T is at extreme right. Who sits second from the left?",
+          "options": [
+            "P",
+            "Q",
+            "R",
+            "S"
+          ],
+          "answerIndex": 1,
+          "explanation": "Order left to right: P, Q, R, S, T -> 2nd from left is Q.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "cgl-235",
+          "examTag": "OSSC CGL Reasoning",
+          "subject": "Reasoning",
+          "question": "A standard unbiased dice is thrown so 3 is opposite 4 and 2 is opposite 5. Which face lies opposite 1?",
+          "options": [
+            "2",
+            "4",
+            "5",
+            "6"
+          ],
+          "answerIndex": 3,
+          "explanation": "Six faces in opposite pairs (3↔4, 2↔5) leave 1 opposite 6.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "cgl-236",
+          "examTag": "OSSC CGL Reasoning",
+          "subject": "Reasoning",
+          "question": "Missing number in matrix row pattern: (4, 9, 13), (7, 15, 22), (11, ?, 29)",
+          "options": [
+            "16",
+            "17",
+            "18",
+            "20"
+          ],
+          "answerIndex": 2,
+          "explanation": "Third column = First + Second: 11 + ? = 29 => 18.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "cgl-237",
+          "examTag": "OSSC CGL Reasoning",
+          "subject": "Reasoning",
+          "question": "Count the number of squares on a standard 3×3 grid diagram:",
+          "options": [
+            "9",
+            "12",
+            "14",
+            "16"
+          ],
+          "answerIndex": 2,
+          "explanation": "Total squares = 3² + 2² + 1² = 9 + 4 + 1 = 14.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "cgl-238",
+          "examTag": "OSSC CGL Reasoning",
+          "subject": "Reasoning",
+          "question": "If \"WATER\" is mirrored horizontally in a vertical plane mirror on the right, what letter appears first on the left of the reflection?",
+          "options": [
+            "W",
+            "R",
+            "E",
+            "A"
+          ],
+          "answerIndex": 1,
+          "explanation": "A right-side vertical mirror reverses word order so the rightmost letter R reflects at the leftmost position.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "cgl-239",
+          "examTag": "OSSC CGL Reasoning",
+          "subject": "Reasoning",
+          "question": "Statement: Severe waterlogging occurred in low-lying wards today. Inference/Course: Clear choked storm drains immediately.",
+          "options": [
+            "Practical administrative course",
+            "Unrelated course",
+            "Counterproductive course",
+            "Impossible"
+          ],
+          "answerIndex": 0,
+          "explanation": "Clearing storm drains directly mitigates urban waterlogging.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "cgl-240",
+          "examTag": "OSSC CGL Reasoning",
+          "subject": "Reasoning",
+          "question": "Number analogy: 12 : 145 :: 15 : ?",
+          "options": [
+            "224",
+            "225",
+            "226",
+            "240"
+          ],
+          "answerIndex": 2,
+          "explanation": "Pattern: n² + 1 -> 12² + 1 = 145; 15² + 1 = 225 + 1 = 226.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "cgl-241",
+          "examTag": "OSSC CGL DI",
+          "subject": "Data Interpretation",
+          "question": "[DI Set 6] District Solar Output (MW): Angul 120, Koraput 180, Sambalpur 150, Balangir 150. What is the average MW output across the 4 districts?",
+          "options": [
+            "140 MW",
+            "145 MW",
+            "150 MW",
+            "160 MW"
+          ],
+          "answerIndex": 2,
+          "explanation": "Total = 120 + 180 + 150 + 150 = 600 MW. Average = 600 / 4 = 150 MW.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "cgl-242",
+          "examTag": "OSSC CGL DI",
+          "subject": "Data Interpretation",
+          "question": "[DI Set 6] Koraput’s solar output (180 MW) is what percentage more than Angul’s output (120 MW)?",
+          "options": [
+            "33.33%",
+            "40%",
+            "50%",
+            "60%"
+          ],
+          "answerIndex": 2,
+          "explanation": "Increase = (180 − 120)/120 × 100 = (60/120) × 100 = 50%.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "cgl-243",
+          "examTag": "OSSC CGL DI",
+          "subject": "Data Interpretation",
+          "question": "[DI Set 6] If Balangir expands capacity by 20% next year from 150 MW, what is its new output?",
+          "options": [
+            "165 MW",
+            "175 MW",
+            "180 MW",
+            "190 MW"
+          ],
+          "answerIndex": 2,
+          "explanation": "150 × 1.20 = 180 MW.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "cgl-244",
+          "examTag": "OSSC CGL DI",
+          "subject": "Data Interpretation",
+          "question": "[DI Set 6] What central angle on a pie chart represents Angul’s 120 MW out of 600 MW total?",
+          "options": [
+            "60°",
+            "72°",
+            "84°",
+            "90°"
+          ],
+          "answerIndex": 1,
+          "explanation": "(120 / 600) × 360° = (1/5) × 360° = 72°.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "cgl-245",
+          "examTag": "OSSC CGL DI",
+          "subject": "Data Interpretation",
+          "question": "[DI Set 6] Find the ratio of combined output of Angul + Koraput to Sambalpur + Balangir.",
+          "options": [
+            "1 : 1",
+            "3 : 2",
+            "5 : 4",
+            "4 : 3"
+          ],
+          "answerIndex": 0,
+          "explanation": "Angul + Koraput = 120 + 180 = 300; Sambalpur + Balangir = 150 + 150 = 300 => Ratio 1 : 1.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "cgl-246",
+          "examTag": "OSSC CGL DI",
+          "subject": "Data Interpretation",
+          "question": "[DI Set 7] Library Books (in thousands): Science 25, Literature 35, History 20, IT & Coding 40. Total books = 120,000. What percentage are IT & Coding?",
+          "options": [
+            "25%",
+            "30%",
+            "33.33%",
+            "40%"
+          ],
+          "answerIndex": 2,
+          "explanation": "(40 / 120) × 100 = 33.33%.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "cgl-247",
+          "examTag": "OSSC CGL DI",
+          "subject": "Data Interpretation",
+          "question": "[DI Set 7] Find the difference between Literature (35k) and History (20k) book counts:",
+          "options": [
+            "10,000",
+            "12,000",
+            "15,000",
+            "18,000"
+          ],
+          "answerIndex": 2,
+          "explanation": "35,000 − 20,000 = 15,000 books.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "cgl-248",
+          "examTag": "OSSC CGL DI",
+          "subject": "Data Interpretation",
+          "question": "[DI Set 7] If 10% of Science books (25,000) are archived, how many Science books remain active?",
+          "options": [
+            "22,000",
+            "22,500",
+            "23,000",
+            "24,000"
+          ],
+          "answerIndex": 1,
+          "explanation": "25,000 × 0.90 = 22,500 books.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "cgl-249",
+          "examTag": "OSSC CGL DI",
+          "subject": "Data Interpretation",
+          "question": "[DI Set 7] Ratio of History books (20k) to total books (120k) equals:",
+          "options": [
+            "1 : 4",
+            "1 : 5",
+            "1 : 6",
+            "1 : 8"
+          ],
+          "answerIndex": 2,
+          "explanation": "20 : 120 simplifies to 1 : 6.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "cgl-250",
+          "examTag": "OSSC CGL DI",
+          "subject": "Data Interpretation",
+          "question": "[DI Set 7] If IT & Coding doubles from 40k next year while other sections stay unchanged, what is the new total library count?",
+          "options": [
+            "140,000",
+            "150,000",
+            "160,000",
+            "180,000"
+          ],
+          "answerIndex": 2,
+          "explanation": "120,000 + 40,000 = 160,000 books.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
         }
       ],
       "officialFullCount": 150
@@ -6866,8 +9868,8 @@
         "OSSC CHSL",
         "Traffic SI",
         "JEO",
-        "JE & Technical",
-        "Computer & Odia 25Q"
+        "JE Technical",
+        "Computer & Odia 35Q"
       ],
       "questions": [
         {
@@ -8744,6 +11746,756 @@
           "answerIndex": 2,
           "explanation": "Electrical resistance is measured in Ohms (Ω = V / A).",
           "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc-other-126",
+          "examTag": "OSSC CHSL",
+          "subject": "OSSC CHSL GK",
+          "question": "Who was appointed the first Chairman of NITI Aayog upon its formation in 2015?",
+          "options": [
+            "Arvind Panagariya",
+            "Narendra Modi (Ex-officio Chairperson)",
+            "Amitabh Kant",
+            "Raghuram Rajan"
+          ],
+          "answerIndex": 1,
+          "explanation": "The Prime Minister of India serves as ex-officio Chairperson of NITI Aayog (Arvind Panagariya was first Vice-Chairman).",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc-other-127",
+          "examTag": "OSSC CHSL",
+          "subject": "OSSC CHSL GK",
+          "question": "Which gas makes up ~78% of Earth’s lower atmosphere by volume?",
+          "options": [
+            "Oxygen",
+            "Nitrogen",
+            "Carbon Dioxide",
+            "Argon"
+          ],
+          "answerIndex": 1,
+          "explanation": "Dry air consists of ~78.08% Nitrogen and ~20.95% Oxygen.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc-other-128",
+          "examTag": "OSSC CHSL",
+          "subject": "OSSC CHSL GK",
+          "question": "Which river basin covers the largest geographical drainage area inside Odisha (~42%)?",
+          "options": [
+            "Baitarani Basin",
+            "Mahanadi Basin",
+            "Rushikulya Basin",
+            "Subarnarekha Basin"
+          ],
+          "answerIndex": 1,
+          "explanation": "The Mahanadi Basin drains roughly 42% of Odisha’s land surface.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc-other-129",
+          "examTag": "OSSC CHSL",
+          "subject": "OSSC CHSL GK",
+          "question": "In which year did Mahatma Gandhi lead the Champaran Indigo Satyagraha, his first major civil disobedience in India?",
+          "options": [
+            "1915",
+            "1917",
+            "1919",
+            "1922"
+          ],
+          "answerIndex": 1,
+          "explanation": "Gandhiji led the Champaran Satyagraha in Bihar in 1917 upon Rajkumar Shukla’s invitation.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc-other-130",
+          "examTag": "OSSC CHSL",
+          "subject": "OSSC CHSL GK",
+          "question": "Which blood group is universally known as the \"Universal Donor\" for Red Blood Cell transfusion?",
+          "options": [
+            "AB+",
+            "O− (O Negative)",
+            "A+",
+            "B−"
+          ],
+          "answerIndex": 1,
+          "explanation": "O Negative RBCs lack A, B, and Rh(D) surface antigens, minimizing transfusion reactions.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc-other-131",
+          "examTag": "OSSC CHSL",
+          "subject": "OSSC CHSL GK",
+          "question": "Which Indian port city in Gujarat was renamed Deendayal Port Authority?",
+          "options": [
+            "Mundra",
+            "Kandla",
+            "Okha",
+            "Bhavnagar"
+          ],
+          "answerIndex": 1,
+          "explanation": "Kandla Port in Kutch was renamed Deendayal Port Authority in 2017.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc-other-132",
+          "examTag": "OSSC CHSL",
+          "subject": "OSSC CHSL GK",
+          "question": "What is the full form of FSSAI, the statutory apex food regulator in India?",
+          "options": [
+            "Food Supply & Storage Authority of India",
+            "Food Safety and Standards Authority of India",
+            "Federal Salt & Sugar Agency",
+            "Food Security Inspection Institute"
+          ],
+          "answerIndex": 1,
+          "explanation": "FSSAI stands for Food Safety and Standards Authority of India under the Ministry of Health & Family Welfare.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc-other-133",
+          "examTag": "OSSC CHSL",
+          "subject": "Computer & Odia Essentials",
+          "question": "In MS Word, which key combination aligns selected text cleanly to BOTH left and right margins (Justify)?",
+          "options": [
+            "Ctrl + L",
+            "Ctrl + E",
+            "Ctrl + R",
+            "Ctrl + J"
+          ],
+          "answerIndex": 3,
+          "explanation": "Ctrl+L (Left), Ctrl+E (Center), Ctrl+R (Right), Ctrl+J (Justify).",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc-other-134",
+          "examTag": "OSSC CHSL",
+          "subject": "Computer & Odia Essentials",
+          "question": "What does URL stand for in web navigation?",
+          "options": [
+            "Unified Resource Link",
+            "Uniform Resource Locator",
+            "Universal Routing Layer",
+            "User Reference Library"
+          ],
+          "answerIndex": 1,
+          "explanation": "URL stands for Uniform Resource Locator.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc-other-135",
+          "examTag": "OSSC CHSL",
+          "subject": "Computer & Odia Essentials",
+          "question": "\"ମୃଦୁ\" ଶବ୍ଦର ବିପରୀତ ଅର୍ଥବୋଧକ ଶବ୍ଦ କ’ଣ?",
+          "options": [
+            "କୋମଳ",
+            "କଠିନ / କର୍କଶ",
+            "ସରଳ",
+            "ନରମ"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"ମୃଦୁ\" (soft/gentle) ର ବିପରୀତ ଶବ୍ଦ ହେଉଛି \"କଠିନ\" ବା \"କର୍କଶ\"।",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc-other-136",
+          "examTag": "OSSC CHSL",
+          "subject": "SI & JE Reasoning",
+          "question": "If A = 1, C = 3, E = 5, then what number code represents \"ACE\"?",
+          "options": [
+            "135",
+            "125",
+            "246",
+            "136"
+          ],
+          "answerIndex": 0,
+          "explanation": "A(1) C(3) E(5) -> 135.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc-other-137",
+          "examTag": "OSSC CHSL",
+          "subject": "SI & JE Reasoning",
+          "question": "Find the missing term: 100, 96, 88, 76, 60, ?",
+          "options": [
+            "40",
+            "44",
+            "48",
+            "50"
+          ],
+          "answerIndex": 0,
+          "explanation": "Differences: −4, −8, −12, −16, −20 => 60 − 20 = 40.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc-other-138",
+          "examTag": "OSSC CHSL",
+          "subject": "JEO Arithmetic",
+          "question": "What is 12.5% expressed as a simplified fraction?",
+          "options": [
+            "1/6",
+            "1/8",
+            "1/9",
+            "1/12"
+          ],
+          "answerIndex": 1,
+          "explanation": "12.5 / 100 = 1/8.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc-other-139",
+          "examTag": "OSSC Traffic SI",
+          "subject": "Traffic SI GS",
+          "question": "Under India’s Good Samaritan Law (Motor Vehicles Act Section 134A), a bystander helping an accident victim is protected from:",
+          "options": [
+            "Police reward certificates",
+            "Civil & criminal liability or forced hospital bill payments",
+            "Traffic camera alerts",
+            "Medical help"
+          ],
+          "answerIndex": 1,
+          "explanation": "Section 134A safeguards Good Samaritans rendering emergency aid to road-crash victims from legal harassment or medical liability.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc-other-140",
+          "examTag": "OSSC Traffic SI",
+          "subject": "Traffic SI GS",
+          "question": "What color background do standard National Highway distance & direction informatory signs carry in India (IRC norms)?",
+          "options": [
+            "Bright Red",
+            "Green background with white lettering",
+            "Purple",
+            "Jet Black"
+          ],
+          "answerIndex": 1,
+          "explanation": "IRC standard highway direction/destination boards use a Green background with white text (Expressways often Blue).",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc-other-141",
+          "examTag": "OSSC Traffic SI",
+          "subject": "Traffic SI GS",
+          "question": "Flashing Amber traffic signal light at an intersection instructs approaching drivers to:",
+          "options": [
+            "Accelerate quickly",
+            "Slow down and proceed with extreme caution",
+            "Park immediately",
+            "Turn U-turn only"
+          ],
+          "answerIndex": 1,
+          "explanation": "Flashing amber/yellow signals caution—drivers must reduce speed and check cross traffic carefully before crossing.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc-other-142",
+          "examTag": "OSSC Traffic SI",
+          "subject": "Traffic SI GS",
+          "question": "On Indian registration number plates, Electric Vehicles (Battery Operated) bear what color plate for private use?",
+          "options": [
+            "White with black digits",
+            "Yellow with black digits",
+            "Green plate with white letters/digits",
+            "Red with white digits"
+          ],
+          "answerIndex": 2,
+          "explanation": "Green plates denote Battery-Operated Electric Vehicles (white font for private EVs, yellow font for commercial EVs).",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc-other-143",
+          "examTag": "OSSC Traffic SI",
+          "subject": "Traffic SI GS",
+          "question": "Which agency compiles and releases India’s annual \"Road Accidents in India\" statistical report?",
+          "options": [
+            "NITI Aayog",
+            "Ministry of Road Transport and Highways (MoRTH)",
+            "ISRO",
+            "TRAI"
+          ],
+          "answerIndex": 1,
+          "explanation": "Transport Research Wing of MoRTH publishes the official annual Road Accidents in India report.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc-other-144",
+          "examTag": "OSSC Traffic SI",
+          "subject": "Traffic SI GS",
+          "question": "Within what period must the \"Golden Hour\" medical trauma care start after a severe highway collision to maximize survival?",
+          "options": [
+            "Within the first 1 hour (60 minutes)",
+            "Within 12 hours",
+            "After 24 hours",
+            "After 48 hours"
+          ],
+          "answerIndex": 0,
+          "explanation": "Section 2(12A) of the Motor Vehicles Act defines Golden Hour as the 1-hour period post-injury where prompt medical care prevents death.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc-other-145",
+          "examTag": "OSSC Traffic SI",
+          "subject": "Traffic SI GS",
+          "question": "Under Indian traffic lane discipline, the solid continuous white or yellow double center line on a two-way highway strictly prohibits:",
+          "options": [
+            "Driving below 40 km/h",
+            "Crossing or overtaking across the center line",
+            "Turning on headlights at night",
+            "Using indicators"
+          ],
+          "answerIndex": 1,
+          "explanation": "Continuous solid center lines mean no vehicle should straddle or cross into the opposite lane to overtake.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc-other-146",
+          "examTag": "OSSC Traffic SI",
+          "subject": "Computer & Odia Essentials",
+          "question": "What does FASTag on Indian National Highway toll plazas utilize for instant contactless deduction?",
+          "options": [
+            "Bluetooth Audio",
+            "RFID (Radio Frequency Identification)",
+            "Infrared TV remote",
+            "QR camera scan only"
+          ],
+          "answerIndex": 1,
+          "explanation": "FASTag employs passive RFID technology linked to the vehicle owner’s prepaid/bank wallet.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc-other-147",
+          "examTag": "OSSC Traffic SI",
+          "subject": "Computer & Odia Essentials",
+          "question": "\"ନିର୍ଭୟ\" ଶବ୍ଦର ସନ୍ଧି ବିଚ୍ଛେଦ କ’ଣ?",
+          "options": [
+            "ନିର୍ + ଭୟ",
+            "ନିଃ + ଭୟ",
+            "ନି + ଅଭୟ",
+            "ନୀଃ + ଭୟ"
+          ],
+          "answerIndex": 1,
+          "explanation": "ବିସର୍ଗ ସନ୍ଧି ଅନୁଯାୟୀ \"ନିଃ + ଭୟ = ନିର୍ଭୟ\" ଅଟେ।",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc-other-148",
+          "examTag": "OSSC Traffic SI",
+          "subject": "SI & JE Reasoning",
+          "question": "Complete the series: Z, W, T, Q, ?",
+          "options": [
+            "M",
+            "N",
+            "O",
+            "P"
+          ],
+          "answerIndex": 1,
+          "explanation": "Pattern: −3 letters each step (Z=26, W=23, T=20, Q=17, N=14).",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc-other-149",
+          "examTag": "OSSC Traffic SI",
+          "subject": "SI & JE Reasoning",
+          "question": "In a certain code language, \"STOP\" is coded as \"TUPQ\". How is \"ROAD\" coded in the same language?",
+          "options": [
+            "SPBE",
+            "SPCE",
+            "TQBE",
+            "RPBE"
+          ],
+          "answerIndex": 0,
+          "explanation": "Each letter shifts +1 forward: R+1=S, O+1=P, A+1=B, D+1=E => SPBE.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc-other-150",
+          "examTag": "OSSC Traffic SI",
+          "subject": "SI & JE Reasoning",
+          "question": "A patrol van drives 15 km East, turns North for 8 km, then turns West for 15 km. How far is it from the starting post?",
+          "options": [
+            "8 km",
+            "15 km",
+            "23 km",
+            "38 km"
+          ],
+          "answerIndex": 0,
+          "explanation": "East 15 km and West 15 km cancel horizontally, leaving 8 km North of origin.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc-other-151",
+          "examTag": "OSSC Traffic SI",
+          "subject": "Traffic SI GS",
+          "question": "Which helpline focuses specifically on National Highway accident emergency rescue in India?",
+          "options": [
+            "1033",
+            "1912",
+            "1800",
+            "139"
+          ],
+          "answerIndex": 0,
+          "explanation": "NHAI operates 1033 toll-free 24×7 helpline for highway accidents and breakdowns (139 is Railways).",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc-other-152",
+          "examTag": "OSSC JEO",
+          "subject": "JEO Arithmetic",
+          "question": "A shop sells 8 kg of rice at Rs 45/kg mixed with 12 kg at Rs 55/kg. What is the weighted average cost price per kg?",
+          "options": [
+            "Rs 49",
+            "Rs 50",
+            "Rs 51",
+            "Rs 52"
+          ],
+          "answerIndex": 2,
+          "explanation": "Total value = 8×45 + 12×55 = 360 + 660 = 1020. Average = 1020 / 20 = Rs 51/kg.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc-other-153",
+          "examTag": "OSSC JEO",
+          "subject": "JEO Arithmetic",
+          "question": "If 60% of a number is 108, what is 25% of that number?",
+          "options": [
+            "36",
+            "42",
+            "45",
+            "48"
+          ],
+          "answerIndex": 2,
+          "explanation": "Number = 108 / 0.6 = 180. 25% of 180 = 45.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc-other-154",
+          "examTag": "OSSC JEO",
+          "subject": "JEO Arithmetic",
+          "question": "Find the perimeter of a rectangle whose length is 24 cm and area is 360 sq cm.",
+          "options": [
+            "64 cm",
+            "72 cm",
+            "78 cm",
+            "84 cm"
+          ],
+          "answerIndex": 2,
+          "explanation": "Breadth = 360 / 24 = 15 cm. Perimeter = 2(24 + 15) = 2 × 39 = 78 cm.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc-other-155",
+          "examTag": "OSSC JEO",
+          "subject": "JEO Arithmetic",
+          "question": "A train passes a pole in 9 seconds running at 72 km/h. Find the length of the train.",
+          "options": [
+            "150 m",
+            "180 m",
+            "200 m",
+            "216 m"
+          ],
+          "answerIndex": 1,
+          "explanation": "72 km/h = 20 m/s. Length = 20 × 9 = 180 m.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc-other-156",
+          "examTag": "OSSC JEO",
+          "subject": "JEO Arithmetic",
+          "question": "Simplify: (15 × 12 − 30) / 5",
+          "options": [
+            "25",
+            "28",
+            "30",
+            "32"
+          ],
+          "answerIndex": 2,
+          "explanation": "(180 − 30) / 5 = 150 / 5 = 30.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc-other-157",
+          "examTag": "OSSC JEO",
+          "subject": "JEO Arithmetic",
+          "question": "What is the greatest 3-digit number exactly divisible by 15 and 25?",
+          "options": [
+            "900",
+            "950",
+            "975",
+            "990"
+          ],
+          "answerIndex": 2,
+          "explanation": "LCM(15, 25) = 75. Largest 3-digit multiple of 75 = 75 × 13 = 975.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc-other-158",
+          "examTag": "OSSC JEO",
+          "subject": "Computer & Odia Essentials",
+          "question": "Which computer hardware acts as temporary high-speed buffer between CPU and hard storage when opening applications?",
+          "options": [
+            "Optical Drive",
+            "RAM",
+            "Printer",
+            "Plotter"
+          ],
+          "answerIndex": 1,
+          "explanation": "RAM temporarily holds executing code and active data for fast CPU access.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc-other-159",
+          "examTag": "OSSC JEO",
+          "subject": "Computer & Odia Essentials",
+          "question": "Which email header field hides recipient addresses from all other recipients on a broadcast notice?",
+          "options": [
+            "CC",
+            "BCC",
+            "To",
+            "Subject"
+          ],
+          "answerIndex": 1,
+          "explanation": "BCC (Blind Carbon Copy) conceals recipients listed in that field from other recipients.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc-other-160",
+          "examTag": "OSSC JEO",
+          "subject": "Computer & Odia Essentials",
+          "question": "ଓଡ଼ିଆରେ \"ଦୁର୍ନୀତି\" ଶବ୍ଦର ବିପରୀତ ଅର୍ଥବୋଧକ ଶବ୍ଦ କ’ଣ?",
+          "options": [
+            "ଅନୀତି",
+            "ସୁନୀତି",
+            "କୁନୀତି",
+            "ବିନୀତି"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"ଦୁର୍ନୀତି\" (bad policy/corruption) ର ବିପରୀତ ଶବ୍ଦ ହେଉଛି \"ସୁନୀତି\" (good policy/ethics)।",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc-other-161",
+          "examTag": "OSSC JEO",
+          "subject": "SI & JE Reasoning",
+          "question": "Complete the series: 1, 4, 9, 16, 25, 36, ?",
+          "options": [
+            "42",
+            "48",
+            "49",
+            "64"
+          ],
+          "answerIndex": 2,
+          "explanation": "Squares of consecutive natural numbers: 7² = 49.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc-other-162",
+          "examTag": "OSSC JEO",
+          "subject": "SI & JE Reasoning",
+          "question": "Odd one out among standard Indian measurements:",
+          "options": [
+            "Metre",
+            "Kilogram",
+            "Litre",
+            "Celsius"
+          ],
+          "answerIndex": 3,
+          "explanation": "Metre, Kilogram, and Litre measure physical length/mass/volume quantities, whereas Celsius measures temperature.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc-other-163",
+          "examTag": "OSSC JEO",
+          "subject": "JEO Arithmetic",
+          "question": "A discount of 15% on an item priced at Rs 2,000 leaves a net selling price of:",
+          "options": [
+            "Rs 1,650",
+            "Rs 1,700",
+            "Rs 1,750",
+            "Rs 1,850"
+          ],
+          "answerIndex": 1,
+          "explanation": "2000 × 0.85 = Rs 1,700.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc-other-164",
+          "examTag": "OSSC JE",
+          "subject": "SI & JE Reasoning",
+          "question": "Find the missing value: 8 : 64 :: 11 : ?",
+          "options": [
+            "110",
+            "121",
+            "132",
+            "144"
+          ],
+          "answerIndex": 1,
+          "explanation": "Square relationship: 8² = 64; 11² = 121.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc-other-165",
+          "examTag": "OSSC JE",
+          "subject": "SI & JE Reasoning",
+          "question": "If A > B, B > C, and D > A, who is the second largest among A, B, C, D?",
+          "options": [
+            "D",
+            "A",
+            "B",
+            "C"
+          ],
+          "answerIndex": 1,
+          "explanation": "Order: D > A > B > C -> Second largest is A.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc-other-166",
+          "examTag": "OSSC JE",
+          "subject": "SI & JE Reasoning",
+          "question": "How many minutes elapse from 10:45 AM to 1:20 PM on the same day?",
+          "options": [
+            "135 mins",
+            "145 mins",
+            "155 mins",
+            "165 mins"
+          ],
+          "answerIndex": 2,
+          "explanation": "From 10:45 to 12:45 = 120 mins; +35 mins to 1:20 PM = 155 mins.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc-other-167",
+          "examTag": "OSSC JE",
+          "subject": "Computer & Odia Essentials",
+          "question": "What does \"CAD\" expand to in mechanical and civil drafting engineering?",
+          "options": [
+            "Central Access Device",
+            "Computer-Aided Design",
+            "Control Architecture Diagram",
+            "Circuit Assembly Data"
+          ],
+          "answerIndex": 1,
+          "explanation": "CAD stands for Computer-Aided Design.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc-other-168",
+          "examTag": "OSSC JE",
+          "subject": "Computer & Odia Essentials",
+          "question": "In civil surveying, a \"Theodolite\" primarily measures:",
+          "options": [
+            "Soil moisture percentage",
+            "Horizontal and vertical angles accurately",
+            "Concrete pH",
+            "Atmospheric CO2"
+          ],
+          "answerIndex": 1,
+          "explanation": "A theodolite is a precision optical instrument for measuring horizontal and vertical angles in surveying.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc-other-169",
+          "examTag": "OSSC JE",
+          "subject": "Computer & Odia Essentials",
+          "question": "Which law states that electric current through a metallic conductor is directly proportional to applied voltage at constant temperature?",
+          "options": [
+            "Newton’s Law",
+            "Ohm’s Law",
+            "Pascal’s Law",
+            "Boyle’s Law"
+          ],
+          "answerIndex": 1,
+          "explanation": "Ohm’s Law: V = I × R.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc-other-170",
+          "examTag": "OSSC JE",
+          "subject": "Computer & Odia Essentials",
+          "question": "Standard gauge distance of Broad Gauge railway tracks used across East Coast Railway in India is:",
+          "options": [
+            "1.000 m",
+            "1.676 m",
+            "0.762 m",
+            "1.435 m"
+          ],
+          "answerIndex": 1,
+          "explanation": "Indian Broad Gauge is 1,676 mm (5 ft 6 in).",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc-other-171",
+          "examTag": "OSSC JE",
+          "subject": "Computer & Odia Essentials",
+          "question": "In concrete mix design M20, \"20\" denotes:",
+          "options": [
+            "20 kg cement per bag",
+            "Characteristic compressive strength of 20 MPa (N/mm²) at 28 days",
+            "20% sand ratio",
+            "20 mm aggregate minimum"
+          ],
+          "answerIndex": 1,
+          "explanation": "In M20 grade concrete, M stands for Mix and 20 is the 28-day characteristic compressive strength in N/mm².",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc-other-172",
+          "examTag": "OSSC JE",
+          "subject": "SI & JE Reasoning",
+          "question": "Number series: 2, 5, 11, 23, 47, ?",
+          "options": [
+            "94",
+            "95",
+            "96",
+            "99"
+          ],
+          "answerIndex": 1,
+          "explanation": "Each term = previous × 2 + 1: 47×2 + 1 = 95.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc-other-173",
+          "examTag": "OSSC JE",
+          "subject": "JEO Arithmetic",
+          "question": "An embankment trapezoidal cross-section has top width 4 m, bottom width 8 m, and height 3 m. Find its area.",
+          "options": [
+            "16 sq m",
+            "18 sq m",
+            "24 sq m",
+            "36 sq m"
+          ],
+          "answerIndex": 1,
+          "explanation": "Trapezium area = ((4 + 8)/2) × 3 = 6 × 3 = 18 sq m.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc-other-174",
+          "examTag": "OSSC JE",
+          "subject": "JEO Arithmetic",
+          "question": "Convert a flow rate of 3.6 cubic metres per hour into litres per minute.",
+          "options": [
+            "30 L/min",
+            "45 L/min",
+            "60 L/min",
+            "90 L/min"
+          ],
+          "answerIndex": 2,
+          "explanation": "3.6 m³/hr = 3600 L / 60 mins = 60 litres/minute.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc-other-175",
+          "examTag": "OSSC JE",
+          "subject": "JEO Arithmetic",
+          "question": "The angle in a semi-circle subtended by its diameter is always:",
+          "options": [
+            "45°",
+            "60°",
+            "90°",
+            "120°"
+          ],
+          "answerIndex": 2,
+          "explanation": "By Thales’ theorem, any angle inscribed in a semicircle equals 90°.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
         }
       ],
       "officialFullCount": 100
@@ -8769,6 +12521,7 @@
       "accentHue": "emerald",
       "syllabusTags": [
         "CRE 100Q Blueprint",
+        "6 Full Mocks",
         "PEO / JA",
         "RI / ARI / AMIN",
         "Forest Guard / Forester"
@@ -10648,11 +14401,761 @@
           "answerIndex": 0,
           "explanation": "PDF stands for Portable Document Format.",
           "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "osssc-126",
+          "examTag": "OSSSC PEO",
+          "subject": "Odisha & India GK",
+          "question": "Who conducts Social Audits of MGNREGA wage works in Gram Panchayats of Odisha?",
+          "options": [
+            "Bank Managers",
+            "Gram Sabha & Social Audit Society",
+            "Supreme Court Registry",
+            "Railway Protection Force"
+          ],
+          "answerIndex": 1,
+          "explanation": "Under MGNREGA Section 17, the Gram Sabha conducts regular Social Audits facilitated by the state Social Audit Unit.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "osssc-127",
+          "examTag": "OSSSC RI",
+          "subject": "Odisha & India GK",
+          "question": "Which traditional measurement unit \"Decimal\" is equal to how many square feet in Odisha land revenue (1 Acre = 100 Decimals)?",
+          "options": [
+            "100 sq ft",
+            "435.6 sq ft",
+            "1,000 sq ft",
+            "2,500 sq ft"
+          ],
+          "answerIndex": 1,
+          "explanation": "1 Acre = 43,560 sq ft = 100 Decimals -> 1 Decimal = 435.6 sq ft.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "osssc-128",
+          "examTag": "OSSSC Forest Guard",
+          "subject": "Odisha & India GK",
+          "question": "Debrigarh Wildlife Sanctuary overlooks which famous reservoir in Bargarh district?",
+          "options": [
+            "Hirakud Reservoir",
+            "Rengali Dam",
+            "Indravati Dam",
+            "Balimela"
+          ],
+          "answerIndex": 0,
+          "explanation": "Debrigarh Wildlife Sanctuary borders the western shoreline of Hirakud Reservoir in Bargarh.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "osssc-129",
+          "examTag": "OSSSC Forester",
+          "subject": "Odisha & India GK",
+          "question": "Which wild herbivore conservation park in Odisha at Balukhand-Konark coast is famed for spotted deer and Blackbuck habitats?",
+          "options": [
+            "Balukhand-Konark Sanctuary",
+            "Satkosia Sanctuary",
+            "Kuldiha Sanctuary",
+            "Sunabeda Sanctuary"
+          ],
+          "answerIndex": 0,
+          "explanation": "Balukhand-Konark Coastal Sanctuary between Puri and Konark supports Blackbuck and Spotted Deer along casuarina groves.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "osssc-130",
+          "examTag": "OSSSC PEO",
+          "subject": "Odisha & India GK",
+          "question": "Under the 73rd Amendment, what minimum fraction of Panchayat seats and Chairperson offices are reserved for women nationwide (50% in Odisha)?",
+          "options": [
+            "One-tenth",
+            "One-fifth",
+            "One-third (1/3rd nationwide; Odisha reserves 50%)",
+            "None"
+          ],
+          "answerIndex": 2,
+          "explanation": "Article 243D guarantees at least 1/3rd reservation for women nationwide, while Odisha’s state legislation provides 50% reservation.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "osssc-131",
+          "examTag": "OSSSC RI",
+          "subject": "Odisha & India GK",
+          "question": "Which portal in Odisha allows citizens and Revenue Inspectors to view RoR (Khata/Khatiyan) and village cadastral maps online?",
+          "options": [
+            "PAReSHRAM",
+            "Bhulekh Odisha",
+            "Mo Bidyut",
+            "E-Pravesh"
+          ],
+          "answerIndex": 1,
+          "explanation": "Bhulekh Odisha (bhulekh.ori.nic.in) hosts digitized Record of Rights (RoR) and tahasil land parcel maps.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "osssc-132",
+          "examTag": "OSSSC Forest Guard",
+          "subject": "Odisha & India GK",
+          "question": "Which state tree of Odisha bears cordate leaves and is worshipped across villages as sacred?",
+          "options": [
+            "Sal (Shorea robusta)",
+            "Ashwatha / Peepal (Ficus religiosa)",
+            "Bamboo",
+            "Eucalyptus"
+          ],
+          "answerIndex": 1,
+          "explanation": "Ashwatha (Sacred Fig / Ficus religiosa) is Odisha’s official State Tree (Sal is dominant commercial forest timber in Odisha).",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "osssc-133",
+          "examTag": "OSSSC Forester",
+          "subject": "Odisha & India GK",
+          "question": "What is the primary ecological role of \"Shola\" or tropical moist deciduous Sal forests in Similipal & Keonjhar?",
+          "options": [
+            "Desalinizing seawater",
+            "Soil moisture retention, biodiversity corridors & watershed recharge",
+            "Melting glaciers",
+            "Pumping crude oil"
+          ],
+          "answerIndex": 1,
+          "explanation": "Moist deciduous Sal forests stabilize hill slopes and recharge rivers like Budhabalanga, Baitarani, and Salandi.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "osssc-134",
+          "examTag": "OSSSC PEO",
+          "subject": "Odisha & India GK",
+          "question": "Which Indian constitutional body recommends grants-in-aid directly from the State Consolidated Fund to Odisha’s Gram Panchayats and Municipalities?",
+          "options": [
+            "UPSC",
+            "State Finance Commission (Article 243I)",
+            "NITI Aayog",
+            "Zonal Council"
+          ],
+          "answerIndex": 1,
+          "explanation": "Every 5 years under Article 243I, the State Finance Commission reviews financial positions of PRIs and Urban Local Bodies.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "osssc-135",
+          "examTag": "OSSSC RI",
+          "subject": "Odisha & India GK",
+          "question": "Which tributary river joins the Mahanadi near Sonepur in western Odisha?",
+          "options": [
+            "Tel River",
+            "Rushikulya",
+            "Subarnarekha",
+            "Vansadhara"
+          ],
+          "answerIndex": 0,
+          "explanation": "The Tel River joins the Mahanadi River right at Sonepur (Subarnapur).",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "osssc-136",
+          "examTag": "OSSSC PEO",
+          "subject": "Odia Grammar",
+          "question": "\"ଅଳ୍ପବିଦ୍ୟା ଭୟଙ୍କରୀ\" — ଏହି ଲୋକବାଣୀର ସଠିକ ଭାବ କ’ଣ?",
+          "options": [
+            "ଅଳ୍ପ ଶିକ୍ଷା ସବୁଠୁ ଭଲ",
+            "ଅସମ୍ପୂର୍ଣ୍ଣ ଜ୍ଞାନ ଅନର୍ଥ ବା ବିପଦର କାରଣ ହୁଏ",
+            "ବିଦ୍ୟାଳୟ ଯିବା ଉଚିତ ନୁହେଁ",
+            "ଧନ ଥିଲେ ବିଦ୍ୟା ଦରକାର ନାହିଁ"
+          ],
+          "answerIndex": 1,
+          "explanation": "ଅଧା ବା ଅସମ୍ପୂର୍ଣ୍ଣ ଜ୍ଞାନ ଗର୍ବ ଓ ଭୁଲ ନିଷ୍ପତ୍ତି ଆଣି ବିପଦ ସୃଷ୍ଟି କରେ।",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "osssc-137",
+          "examTag": "OSSSC RI",
+          "subject": "Odia Grammar",
+          "question": "\"ବିଜ୍ଞାନ\" ଶବ୍ଦରେ କେଉଁ ଉପସର୍ଗ ବ୍ୟବହୃତ ହୋଇଛି?",
+          "options": [
+            "ବି",
+            "ଅ",
+            "ସୁ",
+            "ପ୍ର"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"ବି + ଜ୍ଞାନ = ବିଜ୍ଞାନ\" (ଏଠାରେ \"ବି\" ଉପସର୍ଗ ଅଟେ)।",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "osssc-138",
+          "examTag": "OSSSC Forest Guard",
+          "subject": "Odia Grammar",
+          "question": "\"ଜଳଦ\" ଶବ୍ଦର ଅର୍ଥ କ’ଣ (ଯେଉଁଥିରୁ ଜଳ ମିଳେ / ମେଘ)?",
+          "options": [
+            "ସୂର୍ଯ୍ୟ",
+            "ମେଘ",
+            "ପଥର",
+            "ପବନ"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"ଜଳ ଦାନ କରେ ଯିଏ = ଜଳଦ\" ଅର୍ଥାତ୍ ମେଘ (ଜଳଜ = ପଦ୍ମ, ଜଳଧି = ସମୁଦ୍ର)।",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "osssc-139",
+          "examTag": "OSSSC Forester",
+          "subject": "Odia Grammar",
+          "question": "ନିମ୍ନଲିଖିତ ମଧ୍ୟରୁ କେଉଁଟି ଶୁଦ୍ଧ ଓଡ଼ିଆ ବାକ୍ୟ ଅଟେ?",
+          "options": [
+            "ସେମାନେ ଖେଳୁଅଛି।",
+            "ସେମାନେ ଖେଳୁଛନ୍ତି।",
+            "ସେ ଖେଳୁଛନ୍ତି।",
+            "ଆମ୍ଭେ ଖେଳୁଛ।"
+          ],
+          "answerIndex": 1,
+          "explanation": "ବହୁବଚନ କର୍ତ୍ତା \"ସେମାନେ\" ସହିତ ବହୁବଚନ କ୍ରିୟା \"ଖେଳୁଛନ୍ତି\" ବ୍ୟବହାର ହୁଏ।",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "osssc-140",
+          "examTag": "OSSSC PEO",
+          "subject": "Odia Grammar",
+          "question": "\"ଆଦି\" ଶବ୍ଦର ବିପରୀତ ଅର୍ଥବୋଧକ ଶବ୍ଦ କ’ଣ?",
+          "options": [
+            "ମଧ୍ୟ",
+            "ଅନ୍ତ",
+            "ଆରମ୍ଭ",
+            "ପ୍ରଥମ"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"ଆଦି\" (beginning) ର ସଠିକ ବିପରୀତ ଶବ୍ଦ \"ଅନ୍ତ\" (end)।",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "osssc-141",
+          "examTag": "OSSSC RI",
+          "subject": "Odia Grammar",
+          "question": "\"ଚନ୍ଦ୍ରମୁଖ\" କେଉଁ ସମାସ ଅଟେ?",
+          "options": [
+            "ଦ୍ୱିଗୁ",
+            "ଉପମାନ / କର୍ମଧାରୟ ସମାସ",
+            "ଅବ୍ୟୟୀଭାବ",
+            "ତତ୍‌ପୁରୁଷ"
+          ],
+          "answerIndex": 1,
+          "explanation": "\"ଚନ୍ଦ୍ର ପରି ମୁଖ\" — ଉପମାନ ଓ ଉପମେୟର ମିଳନରେ କର୍ମଧାରୟ (ଉପମିତ) ସମାସ ହୋଇଛି।",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "osssc-142",
+          "examTag": "OSSSC Forest Guard",
+          "subject": "Odia Grammar",
+          "question": "\"ଶିକ୍ଷକ ଛାତ୍ରଙ୍କୁ ବ୍ୟାକରଣ ପଢ଼ାଉଛନ୍ତି\" — ବାକ୍ୟରେ କେତୋଟି କର୍ମ ଅଛି?",
+          "options": [
+            "ଗୋଟିଏ",
+            "ଦୁଇଟି (\"ଛାତ୍ରଙ୍କୁ\" ଓ \"ବ୍ୟାକରଣ\")",
+            "ତିନୋଟି",
+            "ଶୂନ୍ୟ"
+          ],
+          "answerIndex": 1,
+          "explanation": "ଦ୍ୱିକର୍ମକ କ୍ରିୟା \"ପଢ଼ାଉଛନ୍ତି\" ରେ ଗୌଣ କର୍ମ (\"ଛାତ୍ରଙ୍କୁ\") ଓ ମୁଖ୍ୟ କର୍ମ (\"ବ୍ୟାକରଣ\") — ଦୁଇଟି କର୍ମ ଅଛି।",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "osssc-143",
+          "examTag": "OSSSC Forester",
+          "subject": "Odia Grammar",
+          "question": "ନିମ୍ନଲିଖିତ ମଧ୍ୟରୁ କେଉଁଟି \"ପକ୍ଷୀ\" ର ପ୍ରତିଶବ୍ଦ ଅଟେ?",
+          "options": [
+            "ବିହଗ",
+            "ମୃଗ",
+            "ମୀନ",
+            "ତୁରଗ"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"ବିହଗ\", \"ଖଗ\", \"ଦ୍ୱିଜ\" ପକ୍ଷୀର ପ୍ରତିଶବ୍ଦ (ମୃଗ=ହରିଣ, ମୀନ=ମାଛ, ତୁରଗ=ଘୋଡ଼ା)।",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "osssc-144",
+          "examTag": "OSSSC PEO",
+          "subject": "Odia Grammar",
+          "question": "\"ଯିଏ ସତ୍ୟ କହେ\" — ଏକ ପଦରେ କ’ଣ କୁହାଯାଏ?",
+          "options": [
+            "ସତ୍ୟବାଦୀ",
+            "ମିଥ୍ୟାବାଦୀ",
+            "ମିତଭାଷୀ",
+            "ବାଚାଳ"
+          ],
+          "answerIndex": 0,
+          "explanation": "ସର୍ବଦା ସତ୍ୟ କହୁଥିବା ବ୍ୟକ୍ତି \"ସତ୍ୟବାଦୀ\" ଅଟନ୍ତି।",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "osssc-145",
+          "examTag": "OSSSC RI",
+          "subject": "Odia Grammar",
+          "question": "ଓଡ଼ିଆରେ \"ମନୋରଥ\" ର ସନ୍ଧି ବିଚ୍ଛେଦ କ’ଣ?",
+          "options": [
+            "ମନ + ରଥ",
+            "ମନଃ + ରଥ",
+            "ମନୋ + ଅରଥ",
+            "ମନୁ + ରଥ"
+          ],
+          "answerIndex": 1,
+          "explanation": "ବିସର୍ଗ ସନ୍ଧି: \"ମନଃ + ରଥ = ମନୋରଥ\"।",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "osssc-146",
+          "examTag": "OSSSC PEO",
+          "subject": "Mathematics",
+          "question": "What is the value of (3/4 + 5/8) − 1/2?",
+          "options": [
+            "5/8",
+            "7/8",
+            "9/8",
+            "11/8"
+          ],
+          "answerIndex": 1,
+          "explanation": "(6/8 + 5/8 − 4/8) = 7/8.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "osssc-147",
+          "examTag": "OSSSC RI",
+          "subject": "Mathematics",
+          "question": "Convert a land plot measurement of 0.45 hectares into square metres.",
+          "options": [
+            "450 sq m",
+            "4,500 sq m",
+            "45,000 sq m",
+            "45 sq m"
+          ],
+          "answerIndex": 1,
+          "explanation": "1 hectare = 10,000 sq m => 0.45 × 10,000 = 4,500 sq m.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "osssc-148",
+          "examTag": "OSSSC Forest Guard",
+          "subject": "Mathematics",
+          "question": "If a wildlife nursery plants 240 seedlings across 8 equal rows, how many seedlings are needed for 13 such rows?",
+          "options": [
+            "360",
+            "390",
+            "420",
+            "450"
+          ],
+          "answerIndex": 1,
+          "explanation": "Seedlings per row = 240 / 8 = 30. In 13 rows = 30 × 13 = 390.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "osssc-149",
+          "examTag": "OSSSC Forester",
+          "subject": "Mathematics",
+          "question": "The ratio of Sal to Teak trees in a plantation block is 7 : 5. If there are 420 Sal trees, how many Teak trees are there?",
+          "options": [
+            "250",
+            "300",
+            "350",
+            "400"
+          ],
+          "answerIndex": 1,
+          "explanation": "7 parts = 420 => 1 part = 60 => Teak (5 parts) = 5 × 60 = 300.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "osssc-150",
+          "examTag": "OSSSC PEO",
+          "subject": "Mathematics",
+          "question": "Find the simple interest on Rs 7,500 at 8% per annum for 2 years 6 months.",
+          "options": [
+            "Rs 1,200",
+            "Rs 1,500",
+            "Rs 1,800",
+            "Rs 2,000"
+          ],
+          "answerIndex": 1,
+          "explanation": "SI = (7500 × 8 × 2.5)/100 = 75 × 20 = Rs 1,500.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "osssc-151",
+          "examTag": "OSSSC RI",
+          "subject": "Mathematics",
+          "question": "Two angles of a triangle measure 48° and 67°. Find the third angle.",
+          "options": [
+            "55°",
+            "65°",
+            "75°",
+            "85°"
+          ],
+          "answerIndex": 1,
+          "explanation": "Third angle = 180° − (48° + 67°) = 180° − 115° = 65°.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "osssc-152",
+          "examTag": "OSSSC Forest Guard",
+          "subject": "Mathematics",
+          "question": "Evaluate: 15% of 300 + 25% of 160",
+          "options": [
+            "75",
+            "85",
+            "95",
+            "105"
+          ],
+          "answerIndex": 1,
+          "explanation": "45 + 40 = 85.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "osssc-153",
+          "examTag": "OSSSC Forester",
+          "subject": "Mathematics",
+          "question": "What is the cube root of 1331?",
+          "options": [
+            "9",
+            "11",
+            "13",
+            "17"
+          ],
+          "answerIndex": 1,
+          "explanation": "11 × 11 × 11 = 1331.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "osssc-154",
+          "examTag": "OSSSC PEO",
+          "subject": "Mathematics",
+          "question": "If 18 Panchayat volunteers clean a canal in 10 days, how many days will 15 volunteers take?",
+          "options": [
+            "10 days",
+            "12 days",
+            "14 days",
+            "15 days"
+          ],
+          "answerIndex": 1,
+          "explanation": "18 × 10 / 15 = 12 days.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "osssc-155",
+          "examTag": "OSSSC RI",
+          "subject": "Mathematics",
+          "question": "Find the selling price of a chair costing Rs 1,250 sold at 16% profit.",
+          "options": [
+            "Rs 1,400",
+            "Rs 1,450",
+            "Rs 1,500",
+            "Rs 1,550"
+          ],
+          "answerIndex": 1,
+          "explanation": "1250 × 1.16 = 1250 + 200 = Rs 1,450.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "osssc-156",
+          "examTag": "OSSSC PEO",
+          "subject": "English",
+          "question": "Choose the correct active voice for: \"The tree saplings are being planted by the students.\"",
+          "options": [
+            "The students plant tree saplings.",
+            "The students are planting the tree saplings.",
+            "The students planted tree saplings.",
+            "The students have planted tree saplings."
+          ],
+          "answerIndex": 1,
+          "explanation": "\"are being planted\" (Present Continuous Passive) becomes \"are planting\" in Active Voice.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "osssc-157",
+          "examTag": "OSSSC RI",
+          "subject": "English",
+          "question": "Select the correct preposition: \"The Revenue Inspector divided the ancestral land ___ four brothers.\"",
+          "options": [
+            "between",
+            "among",
+            "beside",
+            "into by"
+          ],
+          "answerIndex": 1,
+          "explanation": "Use \"between\" for two entities and \"among\" for more than two (\"four brothers\").",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "osssc-158",
+          "examTag": "OSSSC Forest Guard",
+          "subject": "English",
+          "question": "Fill in the blank with correct question tag: \"Forest guards protect wildlife diligently, ___?\"",
+          "options": [
+            "do they",
+            "don’t they",
+            "aren’t they",
+            "did they"
+          ],
+          "answerIndex": 1,
+          "explanation": "Positive statement in Simple Present (\"protect\") takes negative tag \"don’t they?\".",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "osssc-159",
+          "examTag": "OSSSC Forester",
+          "subject": "English",
+          "question": "Identify the synonym of \"VIGILANT\":",
+          "options": [
+            "Careless",
+            "Watchful",
+            "Sleepy",
+            "Lazy"
+          ],
+          "answerIndex": 1,
+          "explanation": "Vigilant means keeping careful watch for possible danger or difficulties.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "osssc-160",
+          "examTag": "OSSSC PEO",
+          "subject": "English",
+          "question": "Choose the grammatically correct sentence:",
+          "options": [
+            "Each of the villages have a school.",
+            "Each of the villages has a school.",
+            "Each villages has a school.",
+            "Each of village have a school."
+          ],
+          "answerIndex": 1,
+          "explanation": "\"Each of + plural noun\" takes a singular verb (\"has\").",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "osssc-161",
+          "examTag": "OSSSC RI",
+          "subject": "English",
+          "question": "Select the antonym of \"TRANSPARENT\":",
+          "options": [
+            "Clear",
+            "Opaque",
+            "Lucid",
+            "Limpid"
+          ],
+          "answerIndex": 1,
+          "explanation": "Transparent lets light pass through cleanly; opaque blocks light completely.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "osssc-162",
+          "examTag": "OSSSC Forest Guard",
+          "subject": "English",
+          "question": "One-word substitution for \"Animals living both on land and in water\":",
+          "options": [
+            "Arboreal",
+            "Amphibians",
+            "Terrestrial",
+            "Aerial"
+          ],
+          "answerIndex": 1,
+          "explanation": "Amphibians (e.g., frogs, salamanders) live in aquatic and terrestrial environments.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "osssc-163",
+          "examTag": "OSSSC Forester",
+          "subject": "English",
+          "question": "Spot the error-free spelling:",
+          "options": [
+            "Environment",
+            "Enviroment",
+            "Enviornment",
+            "Envyronment"
+          ],
+          "answerIndex": 0,
+          "explanation": "\"Environment\" has n-m after i-r-o.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "osssc-164",
+          "examTag": "OSSSC PEO",
+          "subject": "English",
+          "question": "Fill in the blank: \"If you ___ hard, you will clear the OSSSC CRE exam.\"",
+          "options": [
+            "worked",
+            "work",
+            "had worked",
+            "will work"
+          ],
+          "answerIndex": 1,
+          "explanation": "First Conditional uses Present Simple (\"work\") in the if-clause + Future Simple (\"will clear\").",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "osssc-165",
+          "examTag": "OSSSC RI",
+          "subject": "English",
+          "question": "Synonym of \"DILIGENT\":",
+          "options": [
+            "Idle",
+            "Industrious",
+            "Negligent",
+            "Indifferent"
+          ],
+          "answerIndex": 1,
+          "explanation": "Diligent means showing steady, earnest, industrious effort.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "osssc-166",
+          "examTag": "OSSSC PEO",
+          "subject": "Computer Awareness",
+          "question": "In Microsoft Word, which keyboard shortcut saves the current document immediately?",
+          "options": [
+            "Ctrl + P",
+            "Ctrl + S",
+            "Ctrl + Z",
+            "Ctrl + X"
+          ],
+          "answerIndex": 1,
+          "explanation": "Ctrl + S saves the document; Ctrl + Z undoes the last edit; Ctrl + P prints.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "osssc-167",
+          "examTag": "OSSSC RI",
+          "subject": "Computer Awareness",
+          "question": "Which type of chart in MS Excel is best suited to display part-to-whole percentage share (e.g., crop area distribution)?",
+          "options": [
+            "Pie Chart",
+            "Scatter Plot only",
+            "Radar Net",
+            "Stock Candlestick"
+          ],
+          "answerIndex": 0,
+          "explanation": "A Pie Chart shows proportional slices of a 100% total.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "osssc-168",
+          "examTag": "OSSSC Forest Guard",
+          "subject": "Computer Awareness",
+          "question": "1 Byte equals how many bits?",
+          "options": [
+            "2 bits",
+            "4 bits",
+            "8 bits",
+            "16 bits"
+          ],
+          "answerIndex": 2,
+          "explanation": "1 Byte = 8 bits (4 bits = 1 Nibble).",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "osssc-169",
+          "examTag": "OSSSC Forester",
+          "subject": "Computer Awareness",
+          "question": "Which input device is primarily used at exam centers to scan filled bubble OMR answer sheets?",
+          "options": [
+            "Microphone",
+            "OMR (Optical Mark Reader)",
+            "Light Pen",
+            "Joystick"
+          ],
+          "answerIndex": 1,
+          "explanation": "Optical Mark Recognition (OMR) scanners detect darkened pencil/pen marks on standardized forms.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "osssc-170",
+          "examTag": "OSSSC PEO",
+          "subject": "Computer Awareness",
+          "question": "Which of the following is an example of Open-Source Operating System software?",
+          "options": [
+            "Windows 11 Home",
+            "Ubuntu Linux",
+            "macOS Sequoia",
+            "MS-DOS"
+          ],
+          "answerIndex": 1,
+          "explanation": "Ubuntu (based on Linux) is free and open-source operating system software.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "osssc-171",
+          "examTag": "OSSSC RI",
+          "subject": "Computer Awareness",
+          "question": "What is the shortcut key to select EVERY item or all text inside an open folder or document?",
+          "options": [
+            "Ctrl + C",
+            "Ctrl + A",
+            "Ctrl + V",
+            "Ctrl + D"
+          ],
+          "answerIndex": 1,
+          "explanation": "Ctrl + A selects all content in the active pane/document.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "osssc-172",
+          "examTag": "OSSSC Forest Guard",
+          "subject": "Computer Awareness",
+          "question": "In MS Excel, which symbol connects or multiplies numbers cleanly in a formula (`=A1*B1`)?",
+          "options": [
+            "× letter",
+            "* (Asterisk)",
+            "@ sign",
+            "& ampersand"
+          ],
+          "answerIndex": 1,
+          "explanation": "Excel uses `*` for multiplication (`&` concatenates text strings).",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "osssc-173",
+          "examTag": "OSSSC Forester",
+          "subject": "Computer Awareness",
+          "question": "Which network device connects a home or office LAN to an external ISP fiber/broadband internet line?",
+          "options": [
+            "Printer",
+            "Router / Modem",
+            "Scanner",
+            "Speaker"
+          ],
+          "answerIndex": 1,
+          "explanation": "A Modem/Router connects a local area network to the Internet Service Provider.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "osssc-174",
+          "examTag": "OSSSC PEO",
+          "subject": "Computer Awareness",
+          "question": "What does \"URL\" in a browser address bar always identify?",
+          "options": [
+            "Monitor screen brightness",
+            "Web page address on the Internet",
+            "CPU fan speed",
+            "Battery percentage"
+          ],
+          "answerIndex": 1,
+          "explanation": "URL (Uniform Resource Locator) specifies the unique web address of a document or site.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "osssc-175",
+          "examTag": "OSSSC RI",
+          "subject": "Computer Awareness",
+          "question": "Which key on a standard keyboard deletes the character to the RIGHT of the typing cursor?",
+          "options": [
+            "Backspace",
+            "Delete",
+            "Home",
+            "Shift"
+          ],
+          "answerIndex": 1,
+          "explanation": "Delete removes the character ahead/right of the cursor; Backspace erases behind/left.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
         }
       ],
       "officialFullCount": 100
     }
   ],
-  "totalQuestions": 700,
+  "totalQuestions": 1000,
   "updatedAt": "2026-12-25"
 }
