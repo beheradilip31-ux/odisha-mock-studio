@@ -13,29 +13,30 @@
 
   const POPULAR_TILES = [
     // OPSC (OCS / OAS)
-    { id: 'pop-opsc-full', examId: 'opsc', category: 'opsc', title: 'OPSC OCS Full Mock (100 Qs)', sub: '100 Qs • 120 Mins • +2.00 / -0.66', crest: 'crest-opsc', badge: 'OPSC', showInAll: true, targetTab: 'series' },
+    { id: 'pop-opsc-full', examId: 'opsc', category: 'opsc', title: 'OPSC OCS Full Mock (100 Qs)', sub: '3 Full Mocks • 120 Mins • +2.00 / -0.66', crest: 'crest-opsc', badge: 'OPSC', showInAll: true, targetTab: 'series', typeFilter: 'full' },
     { id: 'pop-opsc-polity', examId: 'opsc', category: 'opsc', title: 'OPSC OAS Polity Mock Test', sub: '20 Qs Sectional • Blind CBT Mode', crest: 'crest-opsc', badge: 'OAS', showInAll: true, targetTab: 'series', focusSubject: 'Polity' },
-    { id: 'pop-opsc-odisha', examId: 'opsc', category: 'opsc', title: 'OPSC Odisha Heritage Test', sub: '15 Qs Sectional • +2.00 / -0.66', crest: 'crest-opsc', badge: 'GEO', showInAll: false, targetTab: 'series', focusSubject: 'Odisha Heritage' },
+    { id: 'pop-opsc-ca', examId: 'opsc', category: 'opsc', title: 'OPSC Current Affairs & Schemes', sub: '20 Qs Sectional • Subhadra, 16th FC & Odisha', crest: 'crest-opsc', badge: 'CA', showInAll: false, targetTab: 'series', focusSubject: 'Current Affairs & Schemes' },
+    { id: 'pop-opsc-marathon', examId: 'opsc', category: 'opsc', title: 'OPSC GS Trio 60Q Marathon', sub: 'Polity + History + Geography Mega Drill', crest: 'crest-opsc', badge: 'MAR', showInAll: false, targetTab: 'series', typeFilter: 'marathon' },
 
     // OPSC ASO
-    { id: 'pop-aso-full', examId: 'aso', category: 'aso', title: 'OPSC ASO Full Mock (100 Qs)', sub: '100 Qs • 90 Mins • +1.00 / -0.25', crest: 'crest-aso', badge: 'ASO', showInAll: true, targetTab: 'series' },
-    { id: 'pop-aso-eng', examId: 'aso', category: 'aso', title: 'OPSC ASO English & Odia Mocks', sub: 'Secretariat Sectional Tests', crest: 'crest-aso', badge: 'ENG', showInAll: true, targetTab: 'series', focusSubject: 'English' },
-    { id: 'pop-aso-quant', examId: 'aso', category: 'aso', title: 'OPSC ASO Reasoning & Maths', sub: '20 Qs Logical & Quantitative Tests', crest: 'crest-aso', badge: 'MAT', showInAll: false, targetTab: 'series', focusSubject: 'Reasoning' },
+    { id: 'pop-aso-full', examId: 'aso', category: 'aso', title: 'OPSC ASO Full Mock (100 Qs)', sub: '3 Full Mocks • 90 Mins • +1.00 / -0.25', crest: 'crest-aso', badge: 'ASO', showInAll: true, targetTab: 'series', typeFilter: 'full' },
+    { id: 'pop-aso-odia', examId: 'aso', category: 'aso', title: 'OPSC ASO Odia & English Mocks', sub: '20 Qs Odia + 20 Qs English + 40Q Combo', crest: 'crest-aso', badge: 'ODI', showInAll: true, targetTab: 'series', focusSubject: 'Odia Language' },
+    { id: 'pop-aso-quant', examId: 'aso', category: 'aso', title: 'OPSC ASO Reasoning & Maths Marathon', sub: '40 Qs Speed Combo + Dedicated Sectionals', crest: 'crest-aso', badge: 'MAT', showInAll: false, targetTab: 'series', typeFilter: 'marathon' },
 
     // OSSC CGL
-    { id: 'pop-cgl-full', examId: 'ossc_cgl', category: 'ossc_cgl', title: 'OSSC CGL Full Mock (150 Qs)', sub: '150 Qs • 150 Mins • +1.00 / -0.25', crest: 'crest-cgl', badge: 'CGL', showInAll: true, targetTab: 'series' },
-    { id: 'pop-cgl-comp', examId: 'ossc_cgl', category: 'ossc_cgl', title: 'OSSC CGL Computer & Quant', sub: '30 IT & 30 Arithmetic Mocks', crest: 'crest-cgl', badge: 'CMP', showInAll: true, targetTab: 'series', focusSubject: 'Computer Awareness' },
-    { id: 'pop-cgl-di', examId: 'ossc_cgl', category: 'ossc_cgl', title: 'OSSC CGL Data Interpretation', sub: '25 Qs Caselet Sectional Mock', crest: 'crest-cgl', badge: 'DI', showInAll: false, targetTab: 'series', focusSubject: 'Data Interpretation' },
+    { id: 'pop-cgl-full', examId: 'ossc_cgl', category: 'ossc_cgl', title: 'OSSC CGL Full Mock (150 Qs)', sub: '3 Full Mocks • 150 Mins • +1.00 / -0.25', crest: 'crest-cgl', badge: 'CGL', showInAll: true, targetTab: 'series', typeFilter: 'full' },
+    { id: 'pop-cgl-comp', examId: 'ossc_cgl', category: 'ossc_cgl', title: 'OSSC CGL Computer & Arithmetic', sub: '40 IT & 40 Maths Sectional Mocks', crest: 'crest-cgl', badge: 'CMP', showInAll: true, targetTab: 'series', focusSubject: 'Computer Awareness' },
+    { id: 'pop-cgl-ca', examId: 'ossc_cgl', category: 'ossc_cgl', title: 'OSSC CGL Odisha GK & CA (50 Qs)', sub: '50 Qs Sectional + 90Q Quant-DI Marathon', crest: 'crest-cgl', badge: 'CA', showInAll: false, targetTab: 'series', focusSubject: 'Odisha GK & CA' },
 
     // Other OSSC Exams
-    { id: 'pop-oth-chsl', examId: 'ossc_other', category: 'ossc_other', title: 'OSSC CHSL (10+2) Mock', sub: '25 Qs Cadre Set • Full Track 100 Qs', crest: 'crest-other', badge: 'CHSL', showInAll: true, targetTab: 'series', focusTag: 'CHSL' },
-    { id: 'pop-oth-tsi', examId: 'ossc_other', category: 'ossc_other', title: 'OSSC Traffic SI Mock', sub: '25 Qs Cadre Set • Full Track 100 Qs', crest: 'crest-other', badge: 'TSI', showInAll: true, targetTab: 'series', focusTag: 'Traffic SI' },
-    { id: 'pop-oth-jeo', examId: 'ossc_other', category: 'ossc_other', title: 'OSSC JEO & JE Combined', sub: '25 Qs Each • Enforcement & Engg.', crest: 'crest-other', badge: 'JEO', showInAll: true, targetTab: 'series', focusTag: 'JEO' },
+    { id: 'pop-oth-chsl', examId: 'ossc_other', category: 'ossc_other', title: 'OSSC CHSL (10+2) Mock', sub: 'Cadre Set + Full Track 100 Qs', crest: 'crest-other', badge: 'CHSL', showInAll: true, targetTab: 'series', focusTag: 'CHSL' },
+    { id: 'pop-oth-tsi', examId: 'ossc_other', category: 'ossc_other', title: 'OSSC Traffic SI Mock', sub: 'Road Safety + GS Cadre & Marathons', crest: 'crest-other', badge: 'TSI', showInAll: true, targetTab: 'series', focusTag: 'Traffic SI' },
+    { id: 'pop-oth-jeo', examId: 'ossc_other', category: 'ossc_other', title: 'OSSC JEO, JE & Computer Mocks', sub: 'Separated Cadres + Computer & Odia 25Q', crest: 'crest-other', badge: 'JEO', showInAll: true, targetTab: 'series', focusTag: 'JEO' },
 
     // OSSSC Exams
-    { id: 'pop-osssc-peo', examId: 'osssc', category: 'osssc', title: 'OSSSC PEO & Jr. Assistant', sub: 'Full 100Q CRE Mock • 90 Mins', crest: 'crest-osssc', badge: 'PEO', showInAll: true, targetTab: 'series', focusTag: 'PEO' },
-    { id: 'pop-osssc-fg', examId: 'osssc', category: 'osssc', title: 'OSSSC Forest Guard & RI/ARI', sub: '25 Forest + 25 RI Cadre Sets', crest: 'crest-osssc', badge: 'FG', showInAll: true, targetTab: 'series', focusTag: 'Forest' },
-    { id: 'pop-osssc-full', examId: 'osssc', category: 'osssc', title: 'OSSSC All-Cadre Full Mock', sub: '100 Qs (5×20) • Odia + Eng + Maths', crest: 'crest-osssc', badge: 'CRE', showInAll: false, targetTab: 'series' }
+    { id: 'pop-osssc-peo', examId: 'osssc', category: 'osssc', title: 'OSSSC PEO & Jr. Assistant', sub: '3 Full 100Q CRE Mocks • 90 Mins', crest: 'crest-osssc', badge: 'PEO', showInAll: true, targetTab: 'series', focusTag: 'PEO' },
+    { id: 'pop-osssc-fg', examId: 'osssc', category: 'osssc', title: 'OSSSC Forest Guard & RI/ARI', sub: 'Cadre Mocks + 75Q Scoring Trio Marathon', crest: 'crest-osssc', badge: 'FG', showInAll: true, targetTab: 'series', focusTag: 'Forest' },
+    { id: 'pop-osssc-full', examId: 'osssc', category: 'osssc', title: 'OSSSC All-Cadre Full Mocks', sub: '100 Qs (5 Subjects) • Marathons & Sectionals', crest: 'crest-osssc', badge: 'CRE', showInAll: false, targetTab: 'series', typeFilter: 'full' }
   ];
 
   const state = {
@@ -44,6 +45,7 @@
     popularCat: 'all',
     currentExamId: 'opsc',
     wsTab: 'series',
+    wsTypeFilter: 'all',
     wsFocusTag: '',
     wsFocusSubject: '',
     homeSearch: '',
@@ -241,6 +243,7 @@
         if (!tile) return;
         openExamWorkspace(tile.examId, {
           tab: 'series',
+          typeFilter: tile.typeFilter || 'all',
           focusTag: tile.focusTag || '',
           focusSubject: tile.focusSubject || ''
         });
@@ -250,7 +253,7 @@
     const expBtn = $('exploreAllTilesBtn');
     if (expBtn) {
       expBtn.addEventListener('click', () => {
-        openExamWorkspace(state.popularCat === 'all' ? 'opsc' : state.popularCat, { tab: 'series' });
+        openExamWorkspace(state.popularCat === 'all' ? 'opsc' : state.popularCat, { tab: 'series', typeFilter: 'all' });
       });
     }
   }
@@ -262,6 +265,7 @@
 
     state.currentExamId = exam.id;
     state.wsTab = options.tab === 'explorer' ? 'explorer' : 'series';
+    state.wsTypeFilter = options.typeFilter || 'all';
     state.wsFocusTag = options.focusTag || '';
     state.wsFocusSubject = options.focusSubject || '';
     state.testSearch = options.testSearch != null ? options.testSearch : '';
@@ -310,38 +314,67 @@
     const tests = [];
     const style = EXAM_STYLE[exam.id] || EXAM_STYLE.opsc;
     const fullDuration = exam.durationMinutes || (qs.length >= 150 ? 150 : 90);
+    const fullCount = Math.min(qs.length, exam.officialFullCount || (exam.id === 'ossc_cgl' ? 150 : 100));
+    const coreSlice = qs.slice(0, fullCount);
+    const extraSlice = qs.slice(fullCount);
 
-    // 1. Official Full-Length Mock Test 1 (Exact Blueprint Question Count & Timer)
+    // 1. Official Full-Length Mock Test 01 (Exact Blueprint Question Count & Timer)
     tests.push({
       id: `${exam.id}-full-official-1`,
       examId: exam.id,
-      badgeLabel: `${style.short} Full Mock`,
-      typeLabel: `OFFICIAL FULL MOCK TEST 1 • ${qs.length} Qs`,
-      title: `${exam.shortLabel} Full-Length Mock Test 01 (${qs.length} Questions • ${fullDuration} Mins)`,
+      category: 'full',
+      catTag: 'FULL MOCK',
+      badgeLabel: `${style.short} Full Mock 1`,
+      typeLabel: `OFFICIAL FULL MOCK TEST 1 • ${fullCount} Qs`,
+      title: `${exam.shortLabel} Full-Length Mock Test 01 (${fullCount} Questions • ${fullDuration} Mins)`,
       durationMinutes: fullDuration,
       marking,
       syllabus: (exam.syllabusTags || []).join(' • '),
-      questions: qs.slice(),
+      questions: coreSlice.slice(),
       featured: !state.wsFocusTag && !state.wsFocusSubject
     });
 
-    // 2. Full-Length Mock Test 2 (Mixed Subject Order Full Paper)
+    // 2. Full-Length Mock Test 02 (Prioritizes Fresh Unseen Questions + Interleaved Core)
     if (qs.length >= 60) {
+      const set2Qs = extraSlice.concat(buildInterleavedQuestions(coreSlice)).slice(0, fullCount);
       tests.push({
         id: `${exam.id}-full-official-2`,
         examId: exam.id,
-        badgeLabel: `${style.short} Full Set 2`,
-        typeLabel: `OFFICIAL FULL MOCK TEST 2 • ${qs.length} Qs`,
-        title: `${exam.shortLabel} Full-Length Mock Test 02 — Mixed CBT Paper (${qs.length} Qs)`,
+        category: 'full',
+        catTag: 'FULL MOCK',
+        badgeLabel: `${style.short} Full Mock 2`,
+        typeLabel: `OFFICIAL FULL MOCK TEST 2 • ${set2Qs.length} Qs`,
+        title: `${exam.shortLabel} Full-Length Mock Test 02 — Fresh & Interleaved CBT (${set2Qs.length} Qs)`,
         durationMinutes: fullDuration,
         marking,
-        syllabus: 'Complete Syllabus Interleaved Full Paper • High-Yield CBT Simulation',
-        questions: buildInterleavedQuestions(qs),
+        syllabus: extraSlice.length
+          ? `Includes ${extraSlice.length} Fresh Unseen Qs + Interleaved Blueprint Simulation`
+          : 'Complete Syllabus Interleaved Full Paper • High-Yield CBT Simulation',
+        questions: set2Qs,
         featured: false
       });
     }
 
-    // 3. Cadre-specific separated tests when sub-cadres exist (Other OSSC / OSSSC)
+    // 3. Full-Length Mock Test 03 (All-Bank Revision Mixed Paper)
+    if (qs.length >= 80) {
+      const allSpread = buildInterleavedQuestions(qs.slice().reverse()).slice(0, fullCount);
+      tests.push({
+        id: `${exam.id}-full-official-3`,
+        examId: exam.id,
+        category: 'full',
+        catTag: 'FULL MOCK',
+        badgeLabel: `${style.short} Full Mock 3`,
+        typeLabel: `OFFICIAL FULL MOCK TEST 3 • ${allSpread.length} Qs`,
+        title: `${exam.shortLabel} Full-Length Mock Test 03 — All-Bank Final Revision (${allSpread.length} Qs)`,
+        durationMinutes: fullDuration,
+        marking,
+        syllabus: `Sampled Across Entire ${qs.length}-Q Verified Bank • Balanced Subject Rotation`,
+        questions: allSpread,
+        featured: false
+      });
+    }
+
+    // 4. Cadre-specific separated tests when sub-cadres exist (Other OSSC / OSSSC)
     const cadreBuckets = {};
     qs.forEach((q) => {
       const rawTag = String(q.examTag || '');
@@ -369,6 +402,8 @@
         tests.push({
           id: `${exam.id}-cadre-${cadreName.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`,
           examId: exam.id,
+          category: 'cadre',
+          catTag: 'CADRE SPECIAL',
           badgeLabel: cadreName,
           typeLabel: 'SEPARATED CADRE MOCK SET',
           title: `${cadreName} — Verified Cadre Paper (${cQs.length} Qs)`,
@@ -381,33 +416,132 @@
       }
     });
 
-    // 4. 50-Q Half-Length Marathon Mock
+    // 5. Marathon & Shift Special Mocks (plus curated Subject-Combo Mega Marathons)
     if (qs.length >= 50) {
       tests.push({
         id: `${exam.id}-half-50`,
         examId: exam.id,
+        category: 'marathon',
+        catTag: 'MARATHON',
         badgeLabel: `${style.short} 50Q`,
         typeLabel: 'HALF-LENGTH MARATHON MOCK',
         title: `${exam.shortLabel} 50-Question Balanced Marathon Mock`,
         durationMinutes: exam.id === 'opsc' ? 60 : 45,
         marking,
-        syllabus: 'Cross-Sectional 50% Full Paper Drill',
+        syllabus: 'Cross-Sectional 50-Question Full Syllabus Endurance Drill',
         questions: buildInterleavedQuestions(qs).slice(0, 50),
         featured: false
       });
     }
 
-    // 5. Original 30-Q Verified PYQ Shift Archive Paper
+    const comboSpecs = {
+      opsc: [
+        {
+          id: 'opsc-marathon-gs-trio',
+          title: 'OPSC OCS GS Core Trio Marathon: Polity + History + Geography (60 Qs)',
+          subjects: ['Polity', 'History & Culture', 'Geography'],
+          mins: 70,
+          syllabus: 'High-Weightage Static GS Paper-I Marathon'
+        },
+        {
+          id: 'opsc-marathon-odisha-ca',
+          title: 'OPSC Odisha Heritage, Environment & Current Affairs Marathon (45 Qs)',
+          subjects: ['Odisha Heritage', 'Environment & Disaster', 'Current Affairs & Schemes'],
+          mins: 50,
+          syllabus: 'Odisha Special + Schemes + Ecology & Disaster Management'
+        }
+      ],
+      aso: [
+        {
+          id: 'aso-marathon-quant-reas',
+          title: 'OPSC ASO Quant + Reasoning Speed Combo Marathon (40 Qs)',
+          subjects: ['Mathematics', 'Reasoning'],
+          mins: 35,
+          syllabus: 'High-Speed Secretariat Quantitative & Analytical Reasoning Drill'
+        },
+        {
+          id: 'aso-marathon-lang',
+          title: 'OPSC ASO Bilingual Language Marathon: Odia + English (40 Qs)',
+          subjects: ['Odia Language', 'English'],
+          mins: 35,
+          syllabus: 'Odia Samasa/Sandhi/Grammar + English Secretariat Usage'
+        }
+      ],
+      ossc_cgl: [
+        {
+          id: 'cgl-marathon-quant-di-reas',
+          title: 'OSSC CGL Quant + DI + Reasoning Mega Marathon (105 Qs)',
+          subjects: ['Arithmetic', 'Data Interpretation', 'Reasoning'],
+          mins: 95,
+          syllabus: 'Complete Quantitative, Caselet DI & Logical Reasoning Paper'
+        },
+        {
+          id: 'cgl-marathon-comp-gk',
+          title: 'OSSC CGL Computer + Odisha GK & Schemes Marathon (90 Qs)',
+          subjects: ['Computer Awareness', 'Odisha GK & CA'],
+          mins: 75,
+          syllabus: 'Computer Networking/Shortcuts + Odisha Current Affairs Booster'
+        }
+      ],
+      ossc_other: [
+        {
+          id: 'oth-marathon-speed-it',
+          title: 'Other OSSC Combined Reasoning, Maths & Computer Marathon (83 Qs)',
+          subjects: ['SI & JE Reasoning', 'JEO Arithmetic', 'Computer & Odia Essentials'],
+          mins: 75,
+          syllabus: 'Reasoning + JEO Maths + Computer & Road Safety Essentials'
+        }
+      ],
+      osssc: [
+        {
+          id: 'osssc-marathon-lang-it',
+          title: 'OSSSC CRE Scoring Trio Marathon: Odia + English + Computer (75 Qs)',
+          subjects: ['Odia Grammar', 'English', 'Computer Awareness'],
+          mins: 65,
+          syllabus: 'CRE Paper High-Scoring Language & Computer Section Marathon'
+        },
+        {
+          id: 'osssc-marathon-gk-math',
+          title: 'OSSSC Revenue, Forest & Panchayat GS + Maths Marathon (50 Qs)',
+          subjects: ['Odisha & India GK', 'Mathematics'],
+          mins: 45,
+          syllabus: 'Panchayati Raj, RoR/Land, Wildlife Sanctuaries & Arithmetic'
+        }
+      ]
+    };
+
+    (comboSpecs[exam.id] || []).forEach((spec) => {
+      const mQs = buildInterleavedQuestions(qs.filter((q) => spec.subjects.includes(q.subject)));
+      if (mQs.length >= 15) {
+        tests.push({
+          id: spec.id,
+          examId: exam.id,
+          category: 'marathon',
+          catTag: 'MARATHON',
+          badgeLabel: `${style.short} Marathon`,
+          typeLabel: `COMBO MEGA MARATHON • ${mQs.length} Qs`,
+          title: spec.title,
+          durationMinutes: spec.mins,
+          marking,
+          syllabus: spec.syllabus,
+          questions: mQs,
+          featured: false
+        });
+      }
+    });
+
     if (qs.length >= 30) {
       tests.push({
         id: `${exam.id}-pyq-30`,
         examId: exam.id,
+        category: 'marathon',
+        catTag: 'SHIFT PYQ',
         badgeLabel: `${style.short} PYQ 30`,
         typeLabel: 'VERIFIED PYQ SHIFT ARCHIVE',
         title: `${exam.shortLabel} 30-Question Solved Shift Paper Archive`,
         durationMinutes: 30,
         marking,
-        syllabus: 'Direct Search-Engine PYQ Archive',
+        syllabus: 'Direct High-Yield PYQ Shift Mini-Marathon',
         questions: qs.slice(0, 30),
         featured: false
       });
@@ -427,22 +561,19 @@
         tests.push({
           id: `${exam.id}-subj-${subj.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`,
           examId: exam.id,
+          category: 'sectional',
+          catTag: 'SECTIONAL',
           badgeLabel: `${style.short} • ${subj}`,
-          typeLabel: 'SECTIONAL TEST',
+          typeLabel: 'SUBJECT SECTIONAL TEST',
           title: `${exam.shortLabel}: ${subj} (${sQs.length} Qs)`,
           durationMinutes: Math.max(12, sQs.length),
           marking,
-          syllabus: `Blind sectional drill for ${exam.shortLabel}`,
+          syllabus: `Topic-focused sectional drill for ${exam.shortLabel}`,
           questions: sQs.slice(),
           featured: focusedSubj
         });
       }
     });
-
-    // Sort so any focused cadre or subject tile clicked from Home appears at the top
-    if (state.wsFocusTag || state.wsFocusSubject) {
-      tests.sort((a, b) => (b.featured ? 1 : 0) - (a.featured ? 1 : 0));
-    }
 
     return tests;
   }
@@ -455,6 +586,7 @@
     const marking = getMarkingScheme(exam);
     const tests = buildMockTestsForExam(exam);
     const examAttempts = state.attempts.filter((a) => a.examId === exam.id);
+    const fullCount = Math.min(exam.questions.length, exam.officialFullCount || (exam.id === 'ossc_cgl' ? 150 : 100));
 
     if (dom.wsExamBreadcrumb) {
       dom.wsExamBreadcrumb.textContent = exam.shortLabel;
@@ -469,7 +601,7 @@
 
       dom.wsQuickExamSwitch.querySelectorAll('[data-qex]').forEach((btn) => {
         btn.addEventListener('click', () => {
-          openExamWorkspace(btn.dataset.qex, { tab: state.wsTab });
+          openExamWorkspace(btn.dataset.qex, { tab: state.wsTab, typeFilter: 'all' });
         });
       });
     }
@@ -493,7 +625,7 @@
 
     if (dom.wsStartFullBtn) {
       const fullOfficialTest = tests.find((t) => t.id.includes('-full-official-1')) || tests[0];
-      dom.wsStartFullBtn.textContent = `Start Full Mock (${fullOfficialTest.questions.length} Qs)`;
+      dom.wsStartFullBtn.textContent = `Start Full Mock (${fullCount} Qs)`;
       dom.wsStartFullBtn.onclick = () => startCbt(fullOfficialTest);
     }
 
@@ -510,24 +642,14 @@
     renderUnlockedSolutionsList(exam, examAttempts, tests);
   }
 
-  function renderSeriesList(exam, tests) {
-    if (!dom.mockTestGrid) return;
-
-    const searchQ = (state.testSearch || '').trim().toLowerCase();
-    const visibleTests = searchQ
-      ? tests.filter((t) => `${t.title} ${t.typeLabel} ${t.syllabus}`.toLowerCase().includes(searchQ))
-      : tests;
-
-    if (!visibleTests.length) {
-      dom.mockTestGrid.innerHTML = `<div class="tb-qa-card"><p class="tb-qa-stem">No mock tests match "${escapeHtml(state.testSearch)}" in ${escapeHtml(exam.shortLabel)}.</p></div>`;
-      return;
-    }
-
-    dom.mockTestGrid.innerHTML = visibleTests.map((t, idx) => `
-      <article class="tb-test-row ${t.featured && idx === 0 && (state.wsFocusTag || state.wsFocusSubject) ? 'is-highlighted' : ''}">
+  function renderTestRowCard(t, isHighlighted) {
+    const catClass = `cat-${t.category || 'sectional'}`;
+    return `
+      <article class="tb-test-row ${isHighlighted ? 'is-highlighted' : ''}">
         <div class="tb-row-info">
           <div class="tb-row-badges">
             <span class="tb-free-badge">FREE</span>
+            <span class="tb-cat-badge ${catClass}">${escapeHtml(t.catTag || 'MOCK')}</span>
             <span class="tb-row-type">${escapeHtml(t.typeLabel)}</span>
           </div>
           <h3 class="tb-row-title">${escapeHtml(t.title)}</h3>
@@ -542,7 +664,141 @@
           <button type="button" class="tb-btn-cyan-sm" data-starttest="${escapeHtml(t.id)}">Start Now</button>
         </div>
       </article>
-    `).join('');
+    `;
+  }
+
+  function renderSeriesList(exam, tests) {
+    if (!dom.mockTestGrid) return;
+
+    const counts = {
+      all: tests.length,
+      full: tests.filter((t) => t.category === 'full').length,
+      marathon: tests.filter((t) => t.category === 'marathon').length,
+      cadre: tests.filter((t) => t.category === 'cadre').length,
+      sectional: tests.filter((t) => t.category === 'sectional').length
+    };
+
+    const filterTabs = [
+      { key: 'all', label: 'All Tests', count: counts.all },
+      { key: 'full', label: 'Full Mocks', count: counts.full },
+      { key: 'marathon', label: 'Marathons & Shifts', count: counts.marathon },
+      ...(counts.cadre > 0 ? [{ key: 'cadre', label: 'Cadre Wise', count: counts.cadre }] : []),
+      { key: 'sectional', label: 'Sectional Tests', count: counts.sectional }
+    ];
+
+    if (!filterTabs.some((ft) => ft.key === state.wsTypeFilter)) {
+      state.wsTypeFilter = 'all';
+    }
+
+    if (dom.wsTypeFilterBar) {
+      dom.wsTypeFilterBar.innerHTML = filterTabs.map((ft) => `
+        <button type="button" class="tb-cat-tab ${state.wsTypeFilter === ft.key ? 'is-active active' : ''}" data-wscat="${ft.key}">
+          ${escapeHtml(ft.label)} <span>${ft.count}</span>
+        </button>
+      `).join('');
+
+      dom.wsTypeFilterBar.querySelectorAll('[data-wscat]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          state.wsTypeFilter = btn.dataset.wscat;
+          renderSeriesList(exam, tests);
+        });
+      });
+    }
+
+    const searchQ = (state.testSearch || '').trim().toLowerCase();
+    const searchedTests = searchQ
+      ? tests.filter((t) => `${t.title} ${t.typeLabel} ${t.syllabus} ${t.catTag}`.toLowerCase().includes(searchQ))
+      : tests;
+
+    const visibleTests = state.wsTypeFilter === 'all'
+      ? searchedTests
+      : searchedTests.filter((t) => t.category === state.wsTypeFilter);
+
+    if (!visibleTests.length) {
+      dom.mockTestGrid.innerHTML = `<div class="tb-qa-card"><p class="tb-qa-stem">No mock tests match your current filter in ${escapeHtml(exam.shortLabel)}.</p></div>`;
+      return;
+    }
+
+    const hasTargetFocus = Boolean(state.wsFocusTag || state.wsFocusSubject);
+
+    if (state.wsTypeFilter !== 'all') {
+      const groupNames = {
+        full: { title: 'Official Full-Length Mock Tests', sub: 'Exact exam blueprint timing & full syllabus papers' },
+        marathon: { title: 'Marathon & Shift Special Tests', sub: 'Multi-subject combo marathons & balanced 30Q/50Q sets' },
+        cadre: { title: 'Separated Cadre-Wise Mock Sets', sub: 'Dedicated post-specific mock papers' },
+        sectional: { title: 'Subject-Wise Sectional Tests', sub: 'Single-subject timed practice modules' }
+      };
+      const meta = groupNames[state.wsTypeFilter] || { title: 'Mock Tests', sub: '' };
+      dom.mockTestGrid.innerHTML = `
+        <div class="tb-series-group">
+          <div class="tb-series-group-head">
+            <div class="tb-group-title-wrap">
+              <h3 class="tb-group-title">${escapeHtml(meta.title)} (${visibleTests.length})</h3>
+              <span class="tb-group-sub">${escapeHtml(meta.sub)}</span>
+            </div>
+            <button type="button" class="tb-group-filter-btn" data-resetcat="all">Show All Categories &rsaquo;</button>
+          </div>
+          ${visibleTests.map((t, idx) => renderTestRowCard(t, t.featured && idx === 0 && hasTargetFocus)).join('')}
+        </div>
+      `;
+    } else {
+      const groups = [];
+      const consumedIds = new Set();
+
+      if (hasTargetFocus) {
+        const focusedTests = visibleTests.filter((t) => t.featured);
+        if (focusedTests.length) {
+          focusedTests.forEach((t) => consumedIds.add(t.id));
+          groups.push({
+            key: 'featured',
+            title: `Recommended Match (${focusedTests.length})`,
+            sub: `Focused for ${state.wsFocusSubject || state.wsFocusTag}`,
+            items: focusedTests,
+            showFilterLink: false
+          });
+        }
+      }
+
+      const defs = [
+        { key: 'full', title: 'Full-Length Official Mock Tests', sub: 'Full paper pattern & timer simulation' },
+        { key: 'cadre', title: 'Cadre-Wise Separated Mocks', sub: 'Dedicated paper per notification post' },
+        { key: 'marathon', title: 'Marathons & Shift Archives', sub: 'Multi-subject mega marathons & PYQ shift papers' },
+        { key: 'sectional', title: 'Subject-Wise Sectional Tests', sub: 'Targeted single-subject drills' }
+      ];
+
+      defs.forEach((def) => {
+        const items = visibleTests.filter((t) => t.category === def.key && !consumedIds.has(t.id));
+        if (items.length) {
+          groups.push({
+            key: def.key,
+            title: `${def.title} (${items.length})`,
+            sub: def.sub,
+            items,
+            showFilterLink: true
+          });
+        }
+      });
+
+      dom.mockTestGrid.innerHTML = groups.map((g) => `
+        <div class="tb-series-group">
+          <div class="tb-series-group-head">
+            <div class="tb-group-title-wrap">
+              <h3 class="tb-group-title">${escapeHtml(g.title)}</h3>
+              <span class="tb-group-sub">${escapeHtml(g.sub)}</span>
+            </div>
+            ${g.showFilterLink ? `<button type="button" class="tb-group-filter-btn" data-resetcat="${g.key}">Open Separate View &rsaquo;</button>` : ''}
+          </div>
+          ${g.items.map((t, idx) => renderTestRowCard(t, g.key === 'featured' && idx === 0)).join('')}
+        </div>
+      `).join('');
+    }
+
+    dom.mockTestGrid.querySelectorAll('[data-resetcat]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        state.wsTypeFilter = btn.dataset.resetcat;
+        renderSeriesList(exam, tests);
+      });
+    });
 
     dom.mockTestGrid.querySelectorAll('[data-starttest]').forEach((btn) => {
       btn.addEventListener('click', () => {
@@ -1359,7 +1615,7 @@
       'wsCommissionName', 'wsExamTitle', 'wsExamSub', 'wsCadreTags', 'wsQCount',
       'wsMarking', 'wsTimer', 'markingOverride', 'wsStartFullBtn',
       'tabTestSeries', 'mockCountTab', 'tabPyqExplorer', 'pyqCountTab',
-      'seriesPanel', 'mockTestGrid', 'explorerPanel', 'explorerSubjectPills',
+      'seriesPanel', 'wsTypeFilterBar', 'mockTestGrid', 'explorerPanel', 'explorerSubjectPills',
       'explorerCountLabel', 'revealAllSolBtn', 'pyqExplorerList',
       'cbtExitBtn', 'cbtExamBadge', 'cbtTestTitle', 'cbtTimerBox', 'cbtTimerDisplay',
       'cbtPauseBtn', 'mobilePaletteBtn', 'cbtSectionsBar', 'cbtQNumber', 'cbtQTotal',

@@ -1005,6 +1005,148 @@ body {
   color: var(--tb-cyan-text);
 }
 
+/* SEPARATED MOCK CATEGORY TABS & GROUP SECTIONS */
+.tb-type-filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.tb-cat-tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--tb-border-strong);
+  background: var(--tb-white);
+  color: var(--tb-ink);
+  font-family: inherit;
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background 0.15s ease, color 0.15s ease;
+}
+
+.tb-cat-tab:hover {
+  border-color: var(--tb-cyan);
+  color: var(--tb-cyan-text);
+}
+
+.tb-cat-tab.active,
+.tb-cat-tab.is-active {
+  background: var(--tb-cyan-btn);
+  border-color: var(--tb-cyan-btn);
+  color: #fff;
+}
+
+.tb-cat-tab span {
+  font-size: 11px;
+  padding: 1px 6px;
+  border-radius: 999px;
+  background: rgba(15, 23, 42, 0.08);
+}
+
+.tb-cat-tab.active span,
+.tb-cat-tab.is-active span {
+  background: rgba(255, 255, 255, 0.24);
+  color: #fff;
+}
+
+.tb-series-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 22px;
+}
+
+.tb-series-group:last-child {
+  margin-bottom: 0;
+}
+
+.tb-series-group-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  padding: 4px 2px 8px;
+  border-bottom: 1px dashed var(--tb-border-strong);
+}
+
+.tb-group-title-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.tb-group-title {
+  margin: 0;
+  font-size: 14.5px;
+  font-weight: 800;
+  color: var(--tb-ink);
+}
+
+.tb-group-sub {
+  font-size: 12px;
+  color: var(--tb-muted);
+}
+
+.tb-group-filter-btn {
+  background: transparent;
+  border: none;
+  padding: 2px 4px;
+  color: var(--tb-cyan-text);
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.tb-group-filter-btn:hover {
+  text-decoration: underline;
+}
+
+.tb-cat-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 7px;
+  border-radius: 4px;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.tb-cat-badge.cat-full {
+  background: #e0f7fc;
+  color: #0369a1;
+}
+
+.tb-cat-badge.cat-marathon {
+  background: #f3e8ff;
+  color: #6b21a8;
+}
+
+.tb-cat-badge.cat-sectional {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.tb-cat-badge.cat-cadre {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.tb-test-row.is-highlighted {
+  border-color: var(--tb-cyan);
+  background: linear-gradient(90deg, #f0fcff 0%, #ffffff 35%);
+  box-shadow: 0 4px 14px rgba(11, 194, 234, 0.14);
+}
+
 /* SOLVED PYQS FEED */
 .tb-exp-toolbar {
   display: flex;
