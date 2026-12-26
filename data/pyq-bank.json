@@ -2,9 +2,9 @@
   "meta": {
     "title": "Odisha Mock",
     "subtitle": "Separated Mock Tests for OPSC OCS, OPSC ASO, OSSC CGL, Other OSSC & OSSSC Exams",
-    "totalQuestions": 1260,
+    "totalQuestions": 1270,
     "verifiedFromSearch": true,
-    "lastUpdated": "2026-12-25"
+    "lastUpdated": "2026-12-26"
   },
   "exams": [
     {
@@ -3811,6 +3811,36 @@
           ],
           "answerIndex": 2,
           "explanation": "The 61st Constitutional Amendment Act (effective March 1989) amended Article 326 to lower voting age to 18.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-daily-20261226-253",
+          "examTag": "OPSC OCS Daily Drop (26 Dec 2026)",
+          "subject": "History",
+          "question": "Under whose leadership did the Prajamandal movement in Talcher demand responsible government in 1938-39?",
+          "options": [
+            "Pabitra Mohan Pradhan",
+            "Gopabandhu Das",
+            "Madhusudan Das",
+            "Surendra Sai"
+          ],
+          "answerIndex": 0,
+          "explanation": "Pabitra Mohan Pradhan led the Talcher Prajamandal agitation alongside Nabakrushna Choudhury and Malati Devi.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-daily-20261226-254",
+          "examTag": "OPSC OCS Daily Drop (26 Dec 2026)",
+          "subject": "Economy",
+          "question": "Which agency compiles and releases the Consumer Price Index for Industrial Workers (CPI-IW) in India?",
+          "options": [
+            "Reserve Bank of India",
+            "Labour Bureau (Ministry of Labour)",
+            "NITI Aayog",
+            "NSO (MoSPI)"
+          ],
+          "answerIndex": 1,
+          "explanation": "CPI-IW is compiled and released monthly by the Labour Bureau under the Ministry of Labour & Employment.",
           "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
         }
       ],
@@ -7620,6 +7650,36 @@
           ],
           "answerIndex": 0,
           "explanation": "Simple past active ('reviewed') transforms to 'was reviewed' in passive voice.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-daily-20261226-253",
+          "examTag": "OPSC ASO Daily Drop (26 Dec 2026)",
+          "subject": "Odia Grammar",
+          "question": "'କଳହଂସ' ପଦଟି କେଉଁ ସମାସ ଅନ୍ତର୍ଗତ ଅଟେ?",
+          "options": [
+            "ଦ୍ୱିଗୁ",
+            "କର୍ମଧାରୟ",
+            "ବହୁବ୍ରୀହି",
+            "ଅବ୍ୟୟୀଭାବ"
+          ],
+          "answerIndex": 1,
+          "explanation": "ଉପମାନ ଓ ଉପମେୟ ସମ୍ବନ୍ଧ ଥିବାରୁ ଏହା କର୍ମଧାରୟ ସମାସ ଅଟେ।",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-daily-20261226-254",
+          "examTag": "OPSC ASO Daily Drop (26 Dec 2026)",
+          "subject": "Reasoning",
+          "question": "In a certain code, ODISHA is coded as PEJTIB. How is CUTTACK written in that code?",
+          "options": [
+            "DVUUBDL",
+            "DVUUBCL",
+            "DUVVBDL",
+            "EVUUBDL"
+          ],
+          "answerIndex": 0,
+          "explanation": "Each letter shifts +1 forward: C->D, U->V, T->U, T->U, A->B, C->D, K->L (DVUUBDL).",
           "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
         }
       ],
@@ -12180,6 +12240,36 @@
           "answerIndex": 1,
           "explanation": "CP = 1140 / 0.95 = ₹1,200; desired SP = 1200 × 1.05 = ₹1,260.",
           "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc_cgl-daily-20261226-303",
+          "examTag": "OSSC CGL Daily Drop (26 Dec 2026)",
+          "subject": "Reasoning",
+          "question": "Pointing to a girl's photo, Ravi says, 'She is the daughter of the only son of my paternal grandfather.' How is the girl related to Ravi?",
+          "options": [
+            "Mother",
+            "Aunt",
+            "Sister",
+            "Niece"
+          ],
+          "answerIndex": 2,
+          "explanation": "The only son of Ravi's paternal grandfather is Ravi's father; his daughter is Ravi's sister.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc_cgl-daily-20261226-304",
+          "examTag": "OSSC CGL Daily Drop (26 Dec 2026)",
+          "subject": "Current Affairs",
+          "question": "Birsa Munda International Hockey Stadium, co-host of the FIH Men's Hockey World Cup, is situated in:",
+          "options": [
+            "Cuttack",
+            "Rourkela",
+            "Bhubaneswar",
+            "Sambalpur"
+          ],
+          "answerIndex": 1,
+          "explanation": "Birsa Munda International Hockey Stadium (one of India's largest seated hockey venues) is in Rourkela.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
         }
       ],
       "officialFullCount": 150
@@ -15616,6 +15706,36 @@
           "answerIndex": 0,
           "explanation": "Combined rate = 1/15 + 1/20 = 7/60 per hour; total time = 60/7 = 8 4/7 hours.",
           "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc_other-daily-20261226-228",
+          "examTag": "OSSC Junior Assistant Daily (26 Dec 2026)",
+          "subject": "Computer Awareness",
+          "question": "Which application/network protocol dynamically assigns IPv4 addresses to hosts joining a LAN?",
+          "options": [
+            "DNS",
+            "DHCP",
+            "SMTP",
+            "FTP"
+          ],
+          "answerIndex": 1,
+          "explanation": "DHCP (Dynamic Host Configuration Protocol) leases IP addresses automatically to clients.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc_other-daily-20261226-229",
+          "examTag": "OSSC Combined Daily Drop (26 Dec 2026)",
+          "subject": "English",
+          "question": "Identify the correctly spelt English word:",
+          "options": [
+            "Accommodate",
+            "Acomodate",
+            "Accomodate",
+            "Acommodate"
+          ],
+          "answerIndex": 0,
+          "explanation": "Accommodate uses double 'c' and double 'm' (a-c-c-o-m-m-o-d-a-t-e).",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
         }
       ],
       "officialFullCount": 100
@@ -19051,12 +19171,42 @@
           "answerIndex": 0,
           "explanation": "ଗୁଣ ସ୍ୱର ସନ୍ଧି ଅନୁସାରେ 'ପର + ଉପକାର = ପରୋପକାର' (ଅ + ଉ = ଓ)।",
           "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "osssc-daily-20261226-228",
+          "examTag": "OSSSC Forest Guard Daily (26 Dec 2026)",
+          "subject": "Mathematics",
+          "question": "Calculate the simple interest earned on ₹4,800 for 2.5 years at 8% per annum.",
+          "options": [
+            "₹920",
+            "₹960",
+            "₹880",
+            "₹1,040"
+          ],
+          "answerIndex": 1,
+          "explanation": "SI = (4800 × 8 × 2.5) / 100 = ₹960.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "osssc-daily-20261226-229",
+          "examTag": "OSSSC Livestock / FG Daily (26 Dec 2026)",
+          "subject": "English",
+          "question": "Choose the right preposition: 'He has been residing in Berhampur ___ 2018.'",
+          "options": [
+            "for",
+            "since",
+            "from",
+            "by"
+          ],
+          "answerIndex": 1,
+          "explanation": "A definite starting point of time ('2018') in present perfect continuous uses 'since'.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
         }
       ],
       "officialFullCount": 100
     }
   ],
-  "totalQuestions": 1260,
-  "updatedAt": "2026-12-25",
-  "lastUpdated": "2026-12-25"
+  "totalQuestions": 1270,
+  "updatedAt": "2026-12-26",
+  "lastUpdated": "2026-12-26"
 }

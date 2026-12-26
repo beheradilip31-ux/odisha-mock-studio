@@ -1,8 +1,186 @@
 {
   "timezone": "Asia/Kolkata",
   "schedule": "Daily 06:00 AM IST",
-  "latestDate": "2026-12-25",
+  "latestDate": "2026-12-26",
   "drops": [
+    {
+      "date": "2026-12-26",
+      "displayDate": "26 Dec 2026",
+      "publishedAtUtc": "2026-12-26T00:31:15.552Z",
+      "addedQuestionCount": 10,
+      "tracks": {
+        "opsc": {
+          "focusSubject": "Indian Economy",
+          "newQuestionIds": [
+            "opsc-daily-20261226-253",
+            "opsc-daily-20261226-254"
+          ],
+          "tests": [
+            {
+              "idSuffix": "daily-full-2026-12-26",
+              "title": "OPSC OCS: Daily Live Full Mock (26 Dec 2026)",
+              "subType": "Daily Full Mock",
+              "totalCount": 100,
+              "minutes": 120,
+              "marks": 200
+            },
+            {
+              "idSuffix": "daily-marathon-2026-12-26",
+              "title": "OPSC OCS: Daily Speed Marathon (26 Dec 2026)",
+              "subType": "Daily Speed Marathon",
+              "totalCount": 50,
+              "minutes": 45,
+              "marks": 50
+            },
+            {
+              "idSuffix": "daily-sectional-2026-12-26",
+              "title": "OPSC OCS: Daily Sectional — Indian Economy (26 Dec 2026)",
+              "subType": "Daily Focus Sectional",
+              "focusSubject": "Indian Economy",
+              "totalCount": 25,
+              "minutes": 25,
+              "marks": 25
+            }
+          ]
+        },
+        "aso": {
+          "focusSubject": "General Awareness",
+          "newQuestionIds": [
+            "aso-daily-20261226-253",
+            "aso-daily-20261226-254"
+          ],
+          "tests": [
+            {
+              "idSuffix": "daily-full-2026-12-26",
+              "title": "OPSC ASO: Daily Live Full Mock (26 Dec 2026)",
+              "subType": "Daily Full Mock",
+              "totalCount": 100,
+              "minutes": 90,
+              "marks": 100
+            },
+            {
+              "idSuffix": "daily-marathon-2026-12-26",
+              "title": "OPSC ASO: Daily Speed Marathon (26 Dec 2026)",
+              "subType": "Daily Speed Marathon",
+              "totalCount": 50,
+              "minutes": 45,
+              "marks": 50
+            },
+            {
+              "idSuffix": "daily-sectional-2026-12-26",
+              "title": "OPSC ASO: Daily Sectional — General Awareness (26 Dec 2026)",
+              "subType": "Daily Focus Sectional",
+              "focusSubject": "General Awareness",
+              "totalCount": 25,
+              "minutes": 25,
+              "marks": 25
+            }
+          ]
+        },
+        "ossc_cgl": {
+          "focusSubject": "Computer Awareness",
+          "newQuestionIds": [
+            "ossc_cgl-daily-20261226-303",
+            "ossc_cgl-daily-20261226-304"
+          ],
+          "tests": [
+            {
+              "idSuffix": "daily-full-2026-12-26",
+              "title": "OSSC CGL: Daily Live Full Mock (26 Dec 2026)",
+              "subType": "Daily Full Mock",
+              "totalCount": 150,
+              "minutes": 150,
+              "marks": 150
+            },
+            {
+              "idSuffix": "daily-marathon-2026-12-26",
+              "title": "OSSC CGL: Daily Speed Marathon (26 Dec 2026)",
+              "subType": "Daily Speed Marathon",
+              "totalCount": 50,
+              "minutes": 45,
+              "marks": 50
+            },
+            {
+              "idSuffix": "daily-sectional-2026-12-26",
+              "title": "OSSC CGL: Daily Sectional — Computer Awareness (26 Dec 2026)",
+              "subType": "Daily Focus Sectional",
+              "focusSubject": "Computer Awareness",
+              "totalCount": 25,
+              "minutes": 25,
+              "marks": 25
+            }
+          ]
+        },
+        "ossc_other": {
+          "focusSubject": "Traffic SI GS",
+          "newQuestionIds": [
+            "ossc_other-daily-20261226-228",
+            "ossc_other-daily-20261226-229"
+          ],
+          "tests": [
+            {
+              "idSuffix": "daily-full-2026-12-26",
+              "title": "Other OSSC: Daily Live Full Mock (26 Dec 2026)",
+              "subType": "Daily Full Mock",
+              "totalCount": 100,
+              "minutes": 90,
+              "marks": 100
+            },
+            {
+              "idSuffix": "daily-marathon-2026-12-26",
+              "title": "Other OSSC: Daily Speed Marathon (26 Dec 2026)",
+              "subType": "Daily Speed Marathon",
+              "totalCount": 50,
+              "minutes": 45,
+              "marks": 50
+            },
+            {
+              "idSuffix": "daily-sectional-2026-12-26",
+              "title": "Other OSSC: Daily Sectional — Traffic SI GS (26 Dec 2026)",
+              "subType": "Daily Focus Sectional",
+              "focusSubject": "Traffic SI GS",
+              "totalCount": 25,
+              "minutes": 25,
+              "marks": 25
+            }
+          ]
+        },
+        "osssc": {
+          "focusSubject": "Mathematics",
+          "newQuestionIds": [
+            "osssc-daily-20261226-228",
+            "osssc-daily-20261226-229"
+          ],
+          "tests": [
+            {
+              "idSuffix": "daily-full-2026-12-26",
+              "title": "OSSSC Exams: Daily Live Full Mock (26 Dec 2026)",
+              "subType": "Daily Full Mock",
+              "totalCount": 100,
+              "minutes": 90,
+              "marks": 100
+            },
+            {
+              "idSuffix": "daily-marathon-2026-12-26",
+              "title": "OSSSC Exams: Daily Speed Marathon (26 Dec 2026)",
+              "subType": "Daily Speed Marathon",
+              "totalCount": 50,
+              "minutes": 45,
+              "marks": 50
+            },
+            {
+              "idSuffix": "daily-sectional-2026-12-26",
+              "title": "OSSSC Exams: Daily Sectional — Mathematics (26 Dec 2026)",
+              "subType": "Daily Focus Sectional",
+              "focusSubject": "Mathematics",
+              "totalCount": 25,
+              "minutes": 25,
+              "marks": 25
+            }
+          ]
+        }
+      }
+    },
     {
       "date": "2026-12-25",
       "displayDate": "25 Dec 2026",
