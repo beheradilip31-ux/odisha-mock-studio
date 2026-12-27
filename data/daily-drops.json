@@ -1,8 +1,186 @@
 {
   "timezone": "Asia/Kolkata",
   "schedule": "Daily 06:00 AM IST",
-  "latestDate": "2026-12-26",
+  "latestDate": "2026-12-27",
   "drops": [
+    {
+      "date": "2026-12-27",
+      "displayDate": "27 Dec 2026",
+      "publishedAtUtc": "2026-12-27T00:31:11.099Z",
+      "addedQuestionCount": 10,
+      "tracks": {
+        "opsc": {
+          "focusSubject": "Current Affairs & Schemes",
+          "newQuestionIds": [
+            "opsc-daily-20261227-255",
+            "opsc-daily-20261227-256"
+          ],
+          "tests": [
+            {
+              "idSuffix": "daily-full-2026-12-27",
+              "title": "OPSC OCS: Daily Live Full Mock (27 Dec 2026)",
+              "subType": "Daily Full Mock",
+              "totalCount": 100,
+              "minutes": 120,
+              "marks": 200
+            },
+            {
+              "idSuffix": "daily-marathon-2026-12-27",
+              "title": "OPSC OCS: Daily Speed Marathon (27 Dec 2026)",
+              "subType": "Daily Speed Marathon",
+              "totalCount": 50,
+              "minutes": 45,
+              "marks": 50
+            },
+            {
+              "idSuffix": "daily-sectional-2026-12-27",
+              "title": "OPSC OCS: Daily Sectional — Current Affairs & Schemes (27 Dec 2026)",
+              "subType": "Daily Focus Sectional",
+              "focusSubject": "Current Affairs & Schemes",
+              "totalCount": 25,
+              "minutes": 25,
+              "marks": 25
+            }
+          ]
+        },
+        "aso": {
+          "focusSubject": "Odisha GK",
+          "newQuestionIds": [
+            "aso-daily-20261227-255",
+            "aso-daily-20261227-256"
+          ],
+          "tests": [
+            {
+              "idSuffix": "daily-full-2026-12-27",
+              "title": "OPSC ASO: Daily Live Full Mock (27 Dec 2026)",
+              "subType": "Daily Full Mock",
+              "totalCount": 100,
+              "minutes": 90,
+              "marks": 100
+            },
+            {
+              "idSuffix": "daily-marathon-2026-12-27",
+              "title": "OPSC ASO: Daily Speed Marathon (27 Dec 2026)",
+              "subType": "Daily Speed Marathon",
+              "totalCount": 50,
+              "minutes": 45,
+              "marks": 50
+            },
+            {
+              "idSuffix": "daily-sectional-2026-12-27",
+              "title": "OPSC ASO: Daily Sectional — Odisha GK (27 Dec 2026)",
+              "subType": "Daily Focus Sectional",
+              "focusSubject": "Odisha GK",
+              "totalCount": 25,
+              "minutes": 25,
+              "marks": 25
+            }
+          ]
+        },
+        "ossc_cgl": {
+          "focusSubject": "Arithmetic",
+          "newQuestionIds": [
+            "ossc_cgl-daily-20261227-305",
+            "ossc_cgl-daily-20261227-306"
+          ],
+          "tests": [
+            {
+              "idSuffix": "daily-full-2026-12-27",
+              "title": "OSSC CGL: Daily Live Full Mock (27 Dec 2026)",
+              "subType": "Daily Full Mock",
+              "totalCount": 150,
+              "minutes": 150,
+              "marks": 150
+            },
+            {
+              "idSuffix": "daily-marathon-2026-12-27",
+              "title": "OSSC CGL: Daily Speed Marathon (27 Dec 2026)",
+              "subType": "Daily Speed Marathon",
+              "totalCount": 50,
+              "minutes": 45,
+              "marks": 50
+            },
+            {
+              "idSuffix": "daily-sectional-2026-12-27",
+              "title": "OSSC CGL: Daily Sectional — Arithmetic (27 Dec 2026)",
+              "subType": "Daily Focus Sectional",
+              "focusSubject": "Arithmetic",
+              "totalCount": 25,
+              "minutes": 25,
+              "marks": 25
+            }
+          ]
+        },
+        "ossc_other": {
+          "focusSubject": "JEO Arithmetic",
+          "newQuestionIds": [
+            "ossc_other-daily-20261227-230",
+            "ossc_other-daily-20261227-231"
+          ],
+          "tests": [
+            {
+              "idSuffix": "daily-full-2026-12-27",
+              "title": "Other OSSC: Daily Live Full Mock (27 Dec 2026)",
+              "subType": "Daily Full Mock",
+              "totalCount": 100,
+              "minutes": 90,
+              "marks": 100
+            },
+            {
+              "idSuffix": "daily-marathon-2026-12-27",
+              "title": "Other OSSC: Daily Speed Marathon (27 Dec 2026)",
+              "subType": "Daily Speed Marathon",
+              "totalCount": 50,
+              "minutes": 45,
+              "marks": 50
+            },
+            {
+              "idSuffix": "daily-sectional-2026-12-27",
+              "title": "Other OSSC: Daily Sectional — JEO Arithmetic (27 Dec 2026)",
+              "subType": "Daily Focus Sectional",
+              "focusSubject": "JEO Arithmetic",
+              "totalCount": 25,
+              "minutes": 25,
+              "marks": 25
+            }
+          ]
+        },
+        "osssc": {
+          "focusSubject": "Computer Awareness",
+          "newQuestionIds": [
+            "osssc-daily-20261227-230",
+            "osssc-daily-20261227-231"
+          ],
+          "tests": [
+            {
+              "idSuffix": "daily-full-2026-12-27",
+              "title": "OSSSC Exams: Daily Live Full Mock (27 Dec 2026)",
+              "subType": "Daily Full Mock",
+              "totalCount": 100,
+              "minutes": 90,
+              "marks": 100
+            },
+            {
+              "idSuffix": "daily-marathon-2026-12-27",
+              "title": "OSSSC Exams: Daily Speed Marathon (27 Dec 2026)",
+              "subType": "Daily Speed Marathon",
+              "totalCount": 50,
+              "minutes": 45,
+              "marks": 50
+            },
+            {
+              "idSuffix": "daily-sectional-2026-12-27",
+              "title": "OSSSC Exams: Daily Sectional — Computer Awareness (27 Dec 2026)",
+              "subType": "Daily Focus Sectional",
+              "focusSubject": "Computer Awareness",
+              "totalCount": 25,
+              "minutes": 25,
+              "marks": 25
+            }
+          ]
+        }
+      }
+    },
     {
       "date": "2026-12-26",
       "displayDate": "26 Dec 2026",

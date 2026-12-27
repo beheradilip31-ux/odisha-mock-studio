@@ -2,9 +2,9 @@
   "meta": {
     "title": "Odisha Mock",
     "subtitle": "Separated Mock Tests for OPSC OCS, OPSC ASO, OSSC CGL, Other OSSC & OSSSC Exams",
-    "totalQuestions": 1270,
+    "totalQuestions": 1280,
     "verifiedFromSearch": true,
-    "lastUpdated": "2026-12-26"
+    "lastUpdated": "2026-12-27"
   },
   "exams": [
     {
@@ -3841,6 +3841,36 @@
           ],
           "answerIndex": 1,
           "explanation": "CPI-IW is compiled and released monthly by the Labour Bureau under the Ministry of Labour & Employment.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-daily-20261227-255",
+          "examTag": "OPSC OCS Daily Drop (27 Dec 2026)",
+          "subject": "Environment & Ecology",
+          "question": "Gahirmatha Marine Sanctuary in Kendrapara district is globally famous as the largest mass nesting rookery of:",
+          "options": [
+            "Gharial",
+            "Olive Ridley Sea Turtle",
+            "Irrawaddy Dolphin",
+            "Fishing Cat"
+          ],
+          "answerIndex": 1,
+          "explanation": "Over 500,000 Olive Ridley turtles visit Gahirmatha beach annually for mass nesting (arribada).",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-daily-20261227-256",
+          "examTag": "OPSC OCS Daily Drop (27 Dec 2026)",
+          "subject": "Geography",
+          "question": "Where do the Eastern Ghats and Western Ghats geographically converge in southern India?",
+          "options": [
+            "Vindhya Hills",
+            "Nilgiri Hills",
+            "Satpura Range",
+            "Maikal Hills"
+          ],
+          "answerIndex": 1,
+          "explanation": "The Nilgiri Hills form the tri-junction mountain knot uniting the Eastern and Western Ghats.",
           "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
         }
       ],
@@ -7680,6 +7710,36 @@
           ],
           "answerIndex": 0,
           "explanation": "Each letter shifts +1 forward: C->D, U->V, T->U, T->U, A->B, C->D, K->L (DVUUBDL).",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-daily-20261227-255",
+          "examTag": "OPSC ASO Daily Drop (27 Dec 2026)",
+          "subject": "Mathematics",
+          "question": "A train 180 metres long crosses a standing pole in 9 seconds. What is its speed in km/h?",
+          "options": [
+            "64 km/h",
+            "72 km/h",
+            "60 km/h",
+            "80 km/h"
+          ],
+          "answerIndex": 1,
+          "explanation": "Speed = 180 / 9 = 20 m/s = 20 × 18/5 = 72 km/h.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-daily-20261227-256",
+          "examTag": "OPSC ASO Daily Drop (27 Dec 2026)",
+          "subject": "General Awareness",
+          "question": "Who authored the classic social-realist Odia novel 'Chha Mana Atha Guntha'?",
+          "options": [
+            "Gopinath Mohanty",
+            "Fakir Mohan Senapati",
+            "Kalindi Charan Panigrahi",
+            "Surendra Mohanty"
+          ],
+          "answerIndex": 1,
+          "explanation": "Vyasakabi Fakir Mohan Senapati wrote Chha Mana Atha Guntha (serialised 1897–1899).",
           "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
         }
       ],
@@ -12270,6 +12330,36 @@
           "answerIndex": 1,
           "explanation": "Birsa Munda International Hockey Stadium (one of India's largest seated hockey venues) is in Rourkela.",
           "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc_cgl-daily-20261227-305",
+          "examTag": "OSSC CGL Daily Drop (27 Dec 2026)",
+          "subject": "Data Interpretation",
+          "question": "In a budget pie chart, Education receives 25% share. What central angle corresponds to Education?",
+          "options": [
+            "60°",
+            "75°",
+            "90°",
+            "108°"
+          ],
+          "answerIndex": 2,
+          "explanation": "25% of 360° = 0.25 × 360° = 90°.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc_cgl-daily-20261227-306",
+          "examTag": "OSSC CGL Daily Drop (27 Dec 2026)",
+          "subject": "Computer Awareness",
+          "question": "Which MS Excel shortcut inserts the current static system date inside the selected cell?",
+          "options": [
+            "Ctrl + ; (Semicolon)",
+            "Ctrl + Shift + D",
+            "Alt + Date",
+            "F9"
+          ],
+          "answerIndex": 0,
+          "explanation": "Ctrl + ; inserts the current date; Ctrl + Shift + ; inserts current time.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
         }
       ],
       "officialFullCount": 150
@@ -15736,6 +15826,36 @@
           "answerIndex": 0,
           "explanation": "Accommodate uses double 'c' and double 'm' (a-c-c-o-m-m-o-d-a-t-e).",
           "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc_other-daily-20261227-230",
+          "examTag": "OSSC Junior Steno Daily (27 Dec 2026)",
+          "subject": "General Awareness",
+          "question": "Who served as Odisha's first Chief Minister/Premier leading into the post-independence era (1946–1950)?",
+          "options": [
+            "Harekrushna Mahatab",
+            "Biju Patnaik",
+            "Nabakrushna Choudhury",
+            "Rajendra Narayan Singh Deo"
+          ],
+          "answerIndex": 0,
+          "explanation": "Dr. Harekrushna Mahatab was elected Premier/CM in April 1946 until May 1950.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc_other-daily-20261227-231",
+          "examTag": "OSSC Traffic SI Daily (27 Dec 2026)",
+          "subject": "Reasoning",
+          "question": "A walker moves 12 m North, turns right, and walks 5 m East. Find the straight-line distance from start.",
+          "options": [
+            "17 m",
+            "13 m",
+            "15 m",
+            "14 m"
+          ],
+          "answerIndex": 1,
+          "explanation": "Right triangle hypotenuse = sqrt(12^2 + 5^2) = sqrt(169) = 13 m.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
         }
       ],
       "officialFullCount": 100
@@ -19201,12 +19321,42 @@
           "answerIndex": 1,
           "explanation": "A definite starting point of time ('2018') in present perfect continuous uses 'since'.",
           "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "osssc-daily-20261227-230",
+          "examTag": "OSSSC PEO / RI Daily Drop (27 Dec 2026)",
+          "subject": "Computer Awareness",
+          "question": "Which keyboard shortcut reverses/undoes the immediately preceding edit in MS Word and Windows?",
+          "options": [
+            "Ctrl + Y",
+            "Ctrl + U",
+            "Ctrl + Z",
+            "Ctrl + R"
+          ],
+          "answerIndex": 2,
+          "explanation": "Ctrl + Z performs Undo, while Ctrl + Y performs Redo.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "osssc-daily-20261227-231",
+          "examTag": "OSSSC Amin / ARI Daily Drop (27 Dec 2026)",
+          "subject": "Odisha GK",
+          "question": "Which traditional three-day June festival in Odisha celebrates womanhood and Bhudevi (Mother Earth) ahead of monsoon sowing?",
+          "options": [
+            "Dhanu Yatra",
+            "Raja Parba",
+            "Nuakhai",
+            "Bali Yatra"
+          ],
+          "answerIndex": 1,
+          "explanation": "Raja Parba celebrates Mother Earth (Vasumati) across coastal & central Odisha every mid-June.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
         }
       ],
       "officialFullCount": 100
     }
   ],
-  "totalQuestions": 1270,
-  "updatedAt": "2026-12-26",
-  "lastUpdated": "2026-12-26"
+  "totalQuestions": 1280,
+  "updatedAt": "2026-12-27",
+  "lastUpdated": "2026-12-27"
 }
