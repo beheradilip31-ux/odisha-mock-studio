@@ -2,9 +2,9 @@
   "meta": {
     "title": "Odisha Mock",
     "subtitle": "Separated Mock Tests for OPSC OCS, OPSC ASO, OSSC CGL, Other OSSC & OSSSC Exams",
-    "totalQuestions": 1280,
+    "totalQuestions": 1290,
     "verifiedFromSearch": true,
-    "lastUpdated": "2026-12-27"
+    "lastUpdated": "2026-12-28"
   },
   "exams": [
     {
@@ -3871,6 +3871,36 @@
           ],
           "answerIndex": 1,
           "explanation": "The Nilgiri Hills form the tri-junction mountain knot uniting the Eastern and Western Ghats.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-daily-20261228-257",
+          "examTag": "OPSC OCS Daily Drop (28 Dec 2026)",
+          "subject": "Science & Tech",
+          "question": "Which Indian space mission successfully entered Martian orbit on its maiden attempt in September 2014?",
+          "options": [
+            "Chandrayaan-1",
+            "Mangalyaan (MOM)",
+            "Aditya-L1",
+            "Astrosat"
+          ],
+          "answerIndex": 1,
+          "explanation": "ISRO's Mars Orbiter Mission (Mangalyaan) entered Mars orbit on September 24, 2014.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-daily-20261228-258",
+          "examTag": "OPSC OCS Daily Drop (28 Dec 2026)",
+          "subject": "Odisha GK",
+          "question": "Gotipua dance, considered a classical precursor to Odissi, is traditionally performed by:",
+          "options": [
+            "Young boys dressed in feminine attire",
+            "Temple devadasis only",
+            "Santhali harvest choirs",
+            "Masked royal soldiers"
+          ],
+          "answerIndex": 0,
+          "explanation": "Gotipua ('single boy') is an ancient acrobatic devotional tradition preserved in Raghurajpur and Puri akhadas.",
           "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
         }
       ],
@@ -7740,6 +7770,36 @@
           ],
           "answerIndex": 1,
           "explanation": "Vyasakabi Fakir Mohan Senapati wrote Chha Mana Atha Guntha (serialised 1897–1899).",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-daily-20261228-257",
+          "examTag": "OPSC ASO Daily Drop (28 Dec 2026)",
+          "subject": "English",
+          "question": "Choose the exact meaning of the idiom 'to burn the midnight oil':",
+          "options": [
+            "To waste fuel unnecessarily",
+            "To work or study late into the night",
+            "To destroy old records",
+            "To get angry quickly"
+          ],
+          "answerIndex": 1,
+          "explanation": "'Burn the midnight oil' means studying or working diligently late at night.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-daily-20261228-258",
+          "examTag": "OPSC ASO Daily Drop (28 Dec 2026)",
+          "subject": "Odia Grammar",
+          "question": "'ଶ୍ରାବଣ' ଶବ୍ଦର ସଠିକ୍ ସନ୍ଧି ବିଚ୍ଛେଦ କ’ଣ?",
+          "options": [
+            "ଶ୍ର + ଅନ",
+            "ଶ୍ରୌ + ଅନ",
+            "ଶ୍ରୀ + ଅନ",
+            "ଶ୍ରବ + ଅନ"
+          ],
+          "answerIndex": 1,
+          "explanation": "ଅୟାଦି ସ୍ୱର ସନ୍ଧି ଅନୁସାରେ 'ଶ୍ରୌ + ଅନ = ଶ୍ରାବଣ' (ଔ + ଅ = ଆବ୍)।",
           "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
         }
       ],
@@ -12360,6 +12420,36 @@
           "answerIndex": 0,
           "explanation": "Ctrl + ; inserts the current date; Ctrl + Shift + ; inserts current time.",
           "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc_cgl-daily-20261228-307",
+          "examTag": "OSSC CGL Daily Drop (28 Dec 2026)",
+          "subject": "Arithmetic",
+          "question": "In how many years will ₹5,000 grow to ₹6,050 at 10% per annum compounded annually?",
+          "options": [
+            "1.5 years",
+            "2 years",
+            "2.5 years",
+            "3 years"
+          ],
+          "answerIndex": 1,
+          "explanation": "6050 / 5000 = 1.21 = (1.10)^2, so time = 2 years.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc_cgl-daily-20261228-308",
+          "examTag": "OSSC CGL Daily Drop (28 Dec 2026)",
+          "subject": "General Awareness",
+          "question": "Which multipurpose river project in Odisha features the world's longest earthen dam structure?",
+          "options": [
+            "Rengali Dam",
+            "Hirakud Dam",
+            "Upper Indravati Dam",
+            "Mandira Dam"
+          ],
+          "answerIndex": 1,
+          "explanation": "Hirakud Dam across the Mahanadi near Sambalpur spans ~25.8 km including side dykes.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
         }
       ],
       "officialFullCount": 150
@@ -15856,6 +15946,36 @@
           "answerIndex": 1,
           "explanation": "Right triangle hypotenuse = sqrt(12^2 + 5^2) = sqrt(169) = 13 m.",
           "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc_other-daily-20261228-232",
+          "examTag": "OSSC WEO Daily Drop (28 Dec 2026)",
+          "subject": "Mathematics",
+          "question": "Given A : B = 2 : 3 and B : C = 4 : 5, what is the combined ratio A : B : C?",
+          "options": [
+            "8 : 12 : 15",
+            "6 : 12 : 15",
+            "8 : 10 : 15",
+            "4 : 6 : 10"
+          ],
+          "answerIndex": 0,
+          "explanation": "Scaling B to 12 gives A:B = 8:12 and B:C = 12:15 => 8:12:15.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc_other-daily-20261228-233",
+          "examTag": "OSSC Amin / Clerk Daily (28 Dec 2026)",
+          "subject": "Odia Grammar",
+          "question": "'ନୀଳୋତ୍ପଳ' ପଦଟିର ସଠିକ୍ ବିଗ୍ରହ ବାକ୍ୟ କ’ଣ?",
+          "options": [
+            "ନୀଳ ଅଟେ ଯେ ଉତ୍ପଳ",
+            "ନୀଳର ଉତ୍ପଳ",
+            "ନୀଳ ଓ ଉତ୍ପଳ",
+            "ନୀଳ ଠାରୁ ଉତ୍ପଳ"
+          ],
+          "answerIndex": 0,
+          "explanation": "'ନୀଳ ଅଟେ ଯେ ଉତ୍ପଳ = ନୀଳୋତ୍ପଳ' (କର୍ମଧାରୟ ସମାସ)।",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
         }
       ],
       "officialFullCount": 100
@@ -19351,12 +19471,42 @@
           "answerIndex": 1,
           "explanation": "Raja Parba celebrates Mother Earth (Vasumati) across coastal & central Odisha every mid-June.",
           "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "osssc-daily-20261228-232",
+          "examTag": "OSSSC SFS / FG Daily Drop (28 Dec 2026)",
+          "subject": "Mathematics",
+          "question": "A square field has a total perimeter of 64 metres. What is its surface area in square metres?",
+          "options": [
+            "196 sq m",
+            "225 sq m",
+            "256 sq m",
+            "324 sq m"
+          ],
+          "answerIndex": 2,
+          "explanation": "Side = 64 / 4 = 16 m; Area = 16 × 16 = 256 sq m.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "osssc-daily-20261228-233",
+          "examTag": "OSSSC CRE Daily Drop (28 Dec 2026)",
+          "subject": "Odia Grammar",
+          "question": "'ମୟୂର' ଶବ୍ଦର ପ୍ରତିଶବ୍ଦ ନିମ୍ନଲିଖିତ ମଧ୍ୟରୁ କେଉଁଟି ଅଟେ?",
+          "options": [
+            "କୋକିଳ",
+            "ଶିଖୀ / କଳାପୀ",
+            "କପୋତ",
+            "ହଂସ"
+          ],
+          "answerIndex": 1,
+          "explanation": "'ଶିଖୀ', 'ବର୍ହୀ', 'କଳାପୀ', 'ନୀଳକଣ୍ଠ' ମୟୂରର ପ୍ରତିଶବ୍ଦ।",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
         }
       ],
       "officialFullCount": 100
     }
   ],
-  "totalQuestions": 1280,
-  "updatedAt": "2026-12-27",
-  "lastUpdated": "2026-12-27"
+  "totalQuestions": 1290,
+  "updatedAt": "2026-12-28",
+  "lastUpdated": "2026-12-28"
 }
