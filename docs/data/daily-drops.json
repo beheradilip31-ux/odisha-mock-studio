@@ -1,8 +1,186 @@
 {
   "timezone": "Asia/Kolkata",
   "schedule": "Daily 06:00 AM IST",
-  "latestDate": "2026-12-28",
+  "latestDate": "2026-12-29",
   "drops": [
+    {
+      "date": "2026-12-29",
+      "displayDate": "29 Dec 2026",
+      "publishedAtUtc": "2026-12-29T00:31:03.813Z",
+      "addedQuestionCount": 10,
+      "tracks": {
+        "opsc": {
+          "focusSubject": "Polity",
+          "newQuestionIds": [
+            "opsc-daily-20261229-259",
+            "opsc-daily-20261229-260"
+          ],
+          "tests": [
+            {
+              "idSuffix": "daily-full-2026-12-29",
+              "title": "OPSC OCS: Daily Live Full Mock (29 Dec 2026)",
+              "subType": "Daily Full Mock",
+              "totalCount": 100,
+              "minutes": 120,
+              "marks": 200
+            },
+            {
+              "idSuffix": "daily-marathon-2026-12-29",
+              "title": "OPSC OCS: Daily Speed Marathon (29 Dec 2026)",
+              "subType": "Daily Speed Marathon",
+              "totalCount": 50,
+              "minutes": 45,
+              "marks": 50
+            },
+            {
+              "idSuffix": "daily-sectional-2026-12-29",
+              "title": "OPSC OCS: Daily Sectional — Polity (29 Dec 2026)",
+              "subType": "Daily Focus Sectional",
+              "focusSubject": "Polity",
+              "totalCount": 25,
+              "minutes": 25,
+              "marks": 25
+            }
+          ]
+        },
+        "aso": {
+          "focusSubject": "Mathematics",
+          "newQuestionIds": [
+            "aso-daily-20261229-259",
+            "aso-daily-20261229-260"
+          ],
+          "tests": [
+            {
+              "idSuffix": "daily-full-2026-12-29",
+              "title": "OPSC ASO: Daily Live Full Mock (29 Dec 2026)",
+              "subType": "Daily Full Mock",
+              "totalCount": 100,
+              "minutes": 90,
+              "marks": 100
+            },
+            {
+              "idSuffix": "daily-marathon-2026-12-29",
+              "title": "OPSC ASO: Daily Speed Marathon (29 Dec 2026)",
+              "subType": "Daily Speed Marathon",
+              "totalCount": 50,
+              "minutes": 45,
+              "marks": 50
+            },
+            {
+              "idSuffix": "daily-sectional-2026-12-29",
+              "title": "OPSC ASO: Daily Sectional — Mathematics (29 Dec 2026)",
+              "subType": "Daily Focus Sectional",
+              "focusSubject": "Mathematics",
+              "totalCount": 25,
+              "minutes": 25,
+              "marks": 25
+            }
+          ]
+        },
+        "ossc_cgl": {
+          "focusSubject": "Odisha GK & CA",
+          "newQuestionIds": [
+            "ossc_cgl-daily-20261229-309",
+            "ossc_cgl-daily-20261229-310"
+          ],
+          "tests": [
+            {
+              "idSuffix": "daily-full-2026-12-29",
+              "title": "OSSC CGL: Daily Live Full Mock (29 Dec 2026)",
+              "subType": "Daily Full Mock",
+              "totalCount": 150,
+              "minutes": 150,
+              "marks": 150
+            },
+            {
+              "idSuffix": "daily-marathon-2026-12-29",
+              "title": "OSSC CGL: Daily Speed Marathon (29 Dec 2026)",
+              "subType": "Daily Speed Marathon",
+              "totalCount": 50,
+              "minutes": 45,
+              "marks": 50
+            },
+            {
+              "idSuffix": "daily-sectional-2026-12-29",
+              "title": "OSSC CGL: Daily Sectional — Odisha GK & CA (29 Dec 2026)",
+              "subType": "Daily Focus Sectional",
+              "focusSubject": "Odisha GK & CA",
+              "totalCount": 25,
+              "minutes": 25,
+              "marks": 25
+            }
+          ]
+        },
+        "ossc_other": {
+          "focusSubject": "Computer & Odia Essentials",
+          "newQuestionIds": [
+            "ossc_other-daily-20261229-234",
+            "ossc_other-daily-20261229-235"
+          ],
+          "tests": [
+            {
+              "idSuffix": "daily-full-2026-12-29",
+              "title": "Other OSSC: Daily Live Full Mock (29 Dec 2026)",
+              "subType": "Daily Full Mock",
+              "totalCount": 100,
+              "minutes": 90,
+              "marks": 100
+            },
+            {
+              "idSuffix": "daily-marathon-2026-12-29",
+              "title": "Other OSSC: Daily Speed Marathon (29 Dec 2026)",
+              "subType": "Daily Speed Marathon",
+              "totalCount": 50,
+              "minutes": 45,
+              "marks": 50
+            },
+            {
+              "idSuffix": "daily-sectional-2026-12-29",
+              "title": "Other OSSC: Daily Sectional — Computer & Odia Essentials (29 Dec 2026)",
+              "subType": "Daily Focus Sectional",
+              "focusSubject": "Computer & Odia Essentials",
+              "totalCount": 25,
+              "minutes": 25,
+              "marks": 25
+            }
+          ]
+        },
+        "osssc": {
+          "focusSubject": "Odisha & India GK",
+          "newQuestionIds": [
+            "osssc-daily-20261229-234",
+            "osssc-daily-20261229-235"
+          ],
+          "tests": [
+            {
+              "idSuffix": "daily-full-2026-12-29",
+              "title": "OSSSC Exams: Daily Live Full Mock (29 Dec 2026)",
+              "subType": "Daily Full Mock",
+              "totalCount": 100,
+              "minutes": 90,
+              "marks": 100
+            },
+            {
+              "idSuffix": "daily-marathon-2026-12-29",
+              "title": "OSSSC Exams: Daily Speed Marathon (29 Dec 2026)",
+              "subType": "Daily Speed Marathon",
+              "totalCount": 50,
+              "minutes": 45,
+              "marks": 50
+            },
+            {
+              "idSuffix": "daily-sectional-2026-12-29",
+              "title": "OSSSC Exams: Daily Sectional — Odisha & India GK (29 Dec 2026)",
+              "subType": "Daily Focus Sectional",
+              "focusSubject": "Odisha & India GK",
+              "totalCount": 25,
+              "minutes": 25,
+              "marks": 25
+            }
+          ]
+        }
+      }
+    },
     {
       "date": "2026-12-28",
       "displayDate": "28 Dec 2026",

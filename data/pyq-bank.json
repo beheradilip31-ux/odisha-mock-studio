@@ -2,9 +2,9 @@
   "meta": {
     "title": "Odisha Mock",
     "subtitle": "Separated Mock Tests for OPSC OCS, OPSC ASO, OSSC CGL, Other OSSC & OSSSC Exams",
-    "totalQuestions": 1290,
+    "totalQuestions": 1300,
     "verifiedFromSearch": true,
-    "lastUpdated": "2026-12-28"
+    "lastUpdated": "2026-12-29"
   },
   "exams": [
     {
@@ -3901,6 +3901,36 @@
           ],
           "answerIndex": 0,
           "explanation": "Gotipua ('single boy') is an ancient acrobatic devotional tradition preserved in Raghurajpur and Puri akhadas.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-daily-20261229-259",
+          "examTag": "OPSC OCS Daily Drop (29 Dec 2026)",
+          "subject": "Polity",
+          "question": "Under Article 80(3), how many members can the President nominate to the Rajya Sabha for literature, science, art and social service?",
+          "options": [
+            "2",
+            "10",
+            "12",
+            "14"
+          ],
+          "answerIndex": 2,
+          "explanation": "The President nominates 12 distinguished members to the Council of States (Rajya Sabha).",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-daily-20261229-260",
+          "examTag": "OPSC OCS Daily Drop (29 Dec 2026)",
+          "subject": "History",
+          "question": "The Ilbert Bill controversy of 1883–84 erupted during the tenure of which British Viceroy of India?",
+          "options": [
+            "Lord Lytton",
+            "Lord Ripon",
+            "Lord Curzon",
+            "Lord Dufferin"
+          ],
+          "answerIndex": 1,
+          "explanation": "Lord Ripon supported the Ilbert Bill seeking to allow Indian judges to try European British subjects.",
           "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
         }
       ],
@@ -7800,6 +7830,36 @@
           ],
           "answerIndex": 1,
           "explanation": "ଅୟାଦି ସ୍ୱର ସନ୍ଧି ଅନୁସାରେ 'ଶ୍ରୌ + ଅନ = ଶ୍ରାବଣ' (ଔ + ଅ = ଆବ୍)।",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-daily-20261229-259",
+          "examTag": "OPSC ASO Daily Drop (29 Dec 2026)",
+          "subject": "Mathematics",
+          "question": "If two numbers are in the ratio 4 : 5 and their HCF is 7, what is their LCM?",
+          "options": [
+            "140",
+            "120",
+            "105",
+            "175"
+          ],
+          "answerIndex": 0,
+          "explanation": "Numbers are 28 and 35; LCM = 4 × 5 × 7 = 140.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-daily-20261229-260",
+          "examTag": "OPSC ASO Daily Drop (29 Dec 2026)",
+          "subject": "Reasoning",
+          "question": "Pick the odd number pair out: (4, 64), (5, 125), (6, 216), (7, 349).",
+          "options": [
+            "(4, 64)",
+            "(5, 125)",
+            "(6, 216)",
+            "(7, 349)"
+          ],
+          "answerIndex": 3,
+          "explanation": "First three follow n : n^3; 7^3 is 343, whereas the pair lists 349.",
           "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
         }
       ],
@@ -12450,6 +12510,36 @@
           "answerIndex": 1,
           "explanation": "Hirakud Dam across the Mahanadi near Sambalpur spans ~25.8 km including side dykes.",
           "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc_cgl-daily-20261229-309",
+          "examTag": "OSSC CGL Daily Drop (29 Dec 2026)",
+          "subject": "Computer Awareness",
+          "question": "In computer systems, what does the acronym BIOS expand to?",
+          "options": [
+            "Basic Input Output System",
+            "Binary Internal Operating Setup",
+            "Built-In Operating Software",
+            "Boot Integrated Output Service"
+          ],
+          "answerIndex": 0,
+          "explanation": "BIOS stands for Basic Input Output System stored on motherboard firmware.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc_cgl-daily-20261229-310",
+          "examTag": "OSSC CGL Daily Drop (29 Dec 2026)",
+          "subject": "Reasoning",
+          "question": "Complete the number series: 7, 15, 31, 63, 127, ?",
+          "options": [
+            "245",
+            "255",
+            "251",
+            "263"
+          ],
+          "answerIndex": 1,
+          "explanation": "Each step doubles the previous term and adds 1 (127 × 2 + 1 = 255).",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
         }
       ],
       "officialFullCount": 150
@@ -15976,6 +16066,36 @@
           "answerIndex": 0,
           "explanation": "'ନୀଳ ଅଟେ ଯେ ଉତ୍ପଳ = ନୀଳୋତ୍ପଳ' (କର୍ମଧାରୟ ସମାସ)।",
           "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc_other-daily-20261229-234",
+          "examTag": "29 Dec 2026 Daily Drop",
+          "subject": "Mathematics",
+          "question": "[Daily Drop 29 Dec 2026] A merchant purchases stock for ₹750 and sells it at a 12% profit margin. Find the selling price.",
+          "options": [
+            "₹865",
+            "₹820",
+            "₹890",
+            "₹840"
+          ],
+          "answerIndex": 3,
+          "explanation": "Selling Price = ₹750 × (1 + 12/100) = ₹840.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc_other-daily-20261229-235",
+          "examTag": "29 Dec 2026 Daily Drill",
+          "subject": "Reasoning",
+          "question": "[Daily Drill 29 Dec 2026] If a candidate scores 20% of maximum 240 marks in a rapid drill, how many marks is that?",
+          "options": [
+            "44",
+            "60",
+            "48",
+            "54"
+          ],
+          "answerIndex": 2,
+          "explanation": "20% of 240 = (20 / 100) × 240 = 48.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
         }
       ],
       "officialFullCount": 100
@@ -19501,12 +19621,42 @@
           "answerIndex": 1,
           "explanation": "'ଶିଖୀ', 'ବର୍ହୀ', 'କଳାପୀ', 'ନୀଳକଣ୍ଠ' ମୟୂରର ପ୍ରତିଶବ୍ଦ।",
           "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "osssc-daily-20261229-234",
+          "examTag": "29 Dec 2026 Daily Drop",
+          "subject": "Mathematics",
+          "question": "[Daily Drop 29 Dec 2026] A merchant purchases stock for ₹550 and sells it at a 12% profit margin. Find the selling price.",
+          "options": [
+            "₹666",
+            "₹616",
+            "₹641",
+            "₹596"
+          ],
+          "answerIndex": 1,
+          "explanation": "Selling Price = ₹550 × (1 + 12/100) = ₹616.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "osssc-daily-20261229-235",
+          "examTag": "29 Dec 2026 Daily Drill",
+          "subject": "Reasoning",
+          "question": "[Daily Drill 29 Dec 2026] If a candidate scores 10% of maximum 290 marks in a rapid drill, how many marks is that?",
+          "options": [
+            "29",
+            "35",
+            "25",
+            "41"
+          ],
+          "answerIndex": 0,
+          "explanation": "10% of 290 = (10 / 100) × 290 = 29.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
         }
       ],
       "officialFullCount": 100
     }
   ],
-  "totalQuestions": 1290,
-  "updatedAt": "2026-12-28",
-  "lastUpdated": "2026-12-28"
+  "totalQuestions": 1300,
+  "updatedAt": "2026-12-29",
+  "lastUpdated": "2026-12-29"
 }
