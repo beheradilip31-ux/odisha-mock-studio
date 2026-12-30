@@ -2,9 +2,9 @@
   "meta": {
     "title": "Odisha Mock",
     "subtitle": "Separated Mock Tests for OPSC OCS, OPSC ASO, OSSC CGL, Other OSSC & OSSSC Exams",
-    "totalQuestions": 1300,
+    "totalQuestions": 1310,
     "verifiedFromSearch": true,
-    "lastUpdated": "2026-12-29"
+    "lastUpdated": "2026-12-30"
   },
   "exams": [
     {
@@ -3931,6 +3931,36 @@
           ],
           "answerIndex": 1,
           "explanation": "Lord Ripon supported the Ilbert Bill seeking to allow Indian judges to try European British subjects.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-daily-20261230-261",
+          "examTag": "30 Dec 2026 Daily Drop",
+          "subject": "Economy",
+          "question": "[Daily Drop 30 Dec 2026] A merchant purchases stock for ₹550 and sells it at a 12% profit margin. Find the selling price.",
+          "options": [
+            "₹666",
+            "₹616",
+            "₹641",
+            "₹596"
+          ],
+          "answerIndex": 1,
+          "explanation": "Selling Price = ₹550 × (1 + 12/100) = ₹616.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "opsc-daily-20261230-262",
+          "examTag": "30 Dec 2026 Daily Drill",
+          "subject": "Geography",
+          "question": "[Daily Drill 30 Dec 2026] If a candidate scores 10% of maximum 140 marks in a rapid drill, how many marks is that?",
+          "options": [
+            "14",
+            "20",
+            "10",
+            "26"
+          ],
+          "answerIndex": 0,
+          "explanation": "10% of 140 = (10 / 100) × 140 = 14.",
           "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
         }
       ],
@@ -7860,6 +7890,36 @@
           ],
           "answerIndex": 3,
           "explanation": "First three follow n : n^3; 7^3 is 343, whereas the pair lists 349.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-daily-20261230-261",
+          "examTag": "30 Dec 2026 Daily Drop",
+          "subject": "Mathematics",
+          "question": "[Daily Drop 30 Dec 2026] A merchant purchases stock for ₹950 and sells it at a 20% profit margin. Find the selling price.",
+          "options": [
+            "₹1165",
+            "₹1120",
+            "₹1190",
+            "₹1140"
+          ],
+          "answerIndex": 3,
+          "explanation": "Selling Price = ₹950 × (1 + 20/100) = ₹1140.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "aso-daily-20261230-262",
+          "examTag": "30 Dec 2026 Daily Drill",
+          "subject": "Reasoning",
+          "question": "[Daily Drill 30 Dec 2026] If a candidate scores 20% of maximum 260 marks in a rapid drill, how many marks is that?",
+          "options": [
+            "48",
+            "64",
+            "52",
+            "58"
+          ],
+          "answerIndex": 2,
+          "explanation": "20% of 260 = (20 / 100) × 260 = 52.",
           "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
         }
       ],
@@ -12540,6 +12600,36 @@
           "answerIndex": 1,
           "explanation": "Each step doubles the previous term and adds 1 (127 × 2 + 1 = 255).",
           "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc_cgl-daily-20261230-311",
+          "examTag": "30 Dec 2026 Daily Drop",
+          "subject": "Mathematics",
+          "question": "[Daily Drop 30 Dec 2026] A merchant purchases stock for ₹1050 and sells it at a 20% profit margin. Find the selling price.",
+          "options": [
+            "₹1310",
+            "₹1260",
+            "₹1285",
+            "₹1240"
+          ],
+          "answerIndex": 1,
+          "explanation": "Selling Price = ₹1050 × (1 + 20/100) = ₹1260.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc_cgl-daily-20261230-312",
+          "examTag": "30 Dec 2026 Daily Drill",
+          "subject": "Reasoning",
+          "question": "[Daily Drill 30 Dec 2026] If a candidate scores 10% of maximum 160 marks in a rapid drill, how many marks is that?",
+          "options": [
+            "16",
+            "22",
+            "12",
+            "28"
+          ],
+          "answerIndex": 0,
+          "explanation": "10% of 160 = (10 / 100) × 160 = 16.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
         }
       ],
       "officialFullCount": 150
@@ -16096,6 +16186,36 @@
           "answerIndex": 2,
           "explanation": "20% of 240 = (20 / 100) × 240 = 48.",
           "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc_other-daily-20261230-236",
+          "examTag": "30 Dec 2026 Daily Drop",
+          "subject": "Mathematics",
+          "question": "[Daily Drop 30 Dec 2026] A merchant purchases stock for ₹650 and sells it at a 15% profit margin. Find the selling price.",
+          "options": [
+            "₹797",
+            "₹747",
+            "₹772",
+            "₹727"
+          ],
+          "answerIndex": 1,
+          "explanation": "Selling Price = ₹650 × (1 + 15/100) = ₹747.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "ossc_other-daily-20261230-237",
+          "examTag": "30 Dec 2026 Daily Drill",
+          "subject": "Reasoning",
+          "question": "[Daily Drill 30 Dec 2026] If a candidate scores 10% of maximum 150 marks in a rapid drill, how many marks is that?",
+          "options": [
+            "15",
+            "21",
+            "11",
+            "27"
+          ],
+          "answerIndex": 0,
+          "explanation": "10% of 150 = (10 / 100) × 150 = 15.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
         }
       ],
       "officialFullCount": 100
@@ -19651,12 +19771,42 @@
           "answerIndex": 0,
           "explanation": "10% of 290 = (10 / 100) × 290 = 29.",
           "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "osssc-daily-20261230-236",
+          "examTag": "30 Dec 2026 Daily Drop",
+          "subject": "Mathematics",
+          "question": "[Daily Drop 30 Dec 2026] A merchant purchases stock for ₹750 and sells it at a 15% profit margin. Find the selling price.",
+          "options": [
+            "₹887",
+            "₹842",
+            "₹912",
+            "₹862"
+          ],
+          "answerIndex": 3,
+          "explanation": "Selling Price = ₹750 × (1 + 15/100) = ₹862.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
+        },
+        {
+          "id": "osssc-daily-20261230-237",
+          "examTag": "30 Dec 2026 Daily Drill",
+          "subject": "Reasoning",
+          "question": "[Daily Drill 30 Dec 2026] If a candidate scores 20% of maximum 350 marks in a rapid drill, how many marks is that?",
+          "options": [
+            "66",
+            "82",
+            "70",
+            "76"
+          ],
+          "answerIndex": 2,
+          "explanation": "20% of 350 = (20 / 100) × 350 = 70.",
+          "sourceUrl": "https://beheradilip31-ux.github.io/odisha-mock-studio/"
         }
       ],
       "officialFullCount": 100
     }
   ],
-  "totalQuestions": 1300,
-  "updatedAt": "2026-12-29",
-  "lastUpdated": "2026-12-29"
+  "totalQuestions": 1310,
+  "updatedAt": "2026-12-30",
+  "lastUpdated": "2026-12-30"
 }
